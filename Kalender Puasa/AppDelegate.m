@@ -15,7 +15,6 @@
 
 @implementation AppDelegate {
     int spaceToNextFasting;
-    BOOL wasInactive;
     
     EKEventStore *eventStore;
 }
@@ -32,20 +31,6 @@
 
 - (void)applicationDidEnterBackground:(UIApplication *)application {
     
-}
-
-- (void)applicationWillEnterForeground:(UIApplication *)application {
-    wasInactive = YES;
-}
-
-- (void)applicationDidBecomeActive:(UIApplication *)application {
-    wasInactive = NO;
-    
-    @try {
-        [(ViewController *)self.window.rootViewController prepareForCurrentDay];
-    } @catch (NSException *exception) {
-        NSLog(@"error adding current day sign %@", exception);
-    }
 }
 
 - (void)applicationWillTerminate:(UIApplication *)application {

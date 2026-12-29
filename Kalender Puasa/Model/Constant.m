@@ -15,123 +15,123 @@
 }
 
 + (int)getCurrentYear {
-    return 2026;
+    return 2027;
 }
 
 + (NSArray *)getYearsHijriyah {
-    return @[@1447, @1448];
+    return @[@1448, @1449];
 }
 
 + (NSDictionary *)getMonthsMapping {
     NSMutableDictionary *months = [[NSMutableDictionary alloc] init];
     [months setObject:@{@"name": @"JANUARI",
                         @"iname": @[
-                            @"12 Rajab",
-                            [NSString stringWithFormat:@"12 Sya'ban %@H", [self getYearsHijriyah][0]]
-                        ],
-                        @"left": @4,
-                        @"length": @31,
-                        @"prevhijriyahstart": @10,
-                        @"hijriyahday1": @[@20]} forKey:@"JANUARI"];
-    
-    [months setObject:@{@"name": @"FEBRUARI",
-                        @"iname": @[
-                            @"13 Sya'ban",
-                            [NSString stringWithFormat:@"10 Ramadhan %@H", [self getYearsHijriyah][0]]
-                        ],
-                        @"left": @0,
-                        @"length": @28,
-                        @"hijriyahday1": @[@19]} forKey:@"FEBRUARI"];
-    
-    [months setObject:@{@"name": @"MARET",
-                        @"iname": @[
-                            @"11 Ramadhan",
-                            [NSString stringWithFormat:@"11 Syawal %@H", [self getYearsHijriyah][0]]
-                        ],
-                        @"left": @0,
-                        @"length": @31,
-                        @"hijriyahday1": @[@21]} forKey:@"MARET"];
-    
-    [months setObject:@{@"name": @"APRIL",
-                        @"iname": @[
-                            @"12 Syawal",
-                            [NSString stringWithFormat:@"12 Dzulqa'dah %@H", [self getYearsHijriyah][0]]
-                        ],
-                        @"left": @3,
-                        @"length": @30,
-                        @"hijriyahday1": @[@19]} forKey:@"APRIL"];
-    
-    [months setObject:@{@"name": @"MEI",
-                        @"iname": @[
-                            @"13 Dzulqa'dah",
-                            [NSString stringWithFormat:@"14 Dzulhijjah %@H", [self getYearsHijriyah][0]]
+                            @"23 Rajab",
+                            [NSString stringWithFormat:@"23 Sya'ban %@H", [self getYearsHijriyah][0]]
                         ],
                         @"left": @5,
                         @"length": @31,
-                        @"hijriyahday1": @[@18]} forKey:@"MEI"];
+                        @"prevhijriyahstart": @21,
+                        @"hijriyahday1": @[@9]} forKey:@"JANUARI"];
     
-    [months setObject:@{@"name": @"JUNI",
+    [months setObject:@{@"name": @"FEBRUARI",
                         @"iname": @[
-                            [NSString stringWithFormat:@"15 Dzulhijjah %@H", [self getYearsHijriyah][0]],
-                            [NSString stringWithFormat:@"15 Muharram %@H", [self getYearsHijriyah][1]]
+                            @"24 Sya'ban",
+                            [NSString stringWithFormat:@"21 Ramadhan %@H", [self getYearsHijriyah][0]]
                         ],
                         @"left": @1,
-                        @"length": @30,
-                        @"hijriyahday1": @[@16]} forKey:@"JUNI"];
+                        @"length": @28,
+                        @"hijriyahday1": @[@8]} forKey:@"FEBRUARI"];
     
-    [months setObject:@{@"name": @"JULI",
+    [months setObject:@{@"name": @"MARET",
                         @"iname": @[
-                            @"16 Muharram",
-                            [NSString stringWithFormat:@"@16 Shafar %@H", [self getYearsHijriyah][1]]
+                            @"22 Ramadhan",
+                            [NSString stringWithFormat:@"22 Syawal %@H", [self getYearsHijriyah][0]]
                         ],
-                        @"left": @3,
+                        @"left": @1,
                         @"length": @31,
-                        @"hijriyahday1": @[@16]} forKey:@"JULI"];
+                        @"hijriyahday1": @[@10]} forKey:@"MARET"];
     
-    [months setObject:@{@"name": @"AGUSTUS",
+    [months setObject:@{@"name": @"APRIL",
                         @"iname": @[
-                            @"17 Shafar",
-                            [NSString stringWithFormat:@"18 Rabi'ul Awal %@H", [self getYearsHijriyah][1]]
+                            @"23 Syawal",
+                            [NSString stringWithFormat:@"23 Dzulqa'dah %@H", [self getYearsHijriyah][0]]
+                        ],
+                        @"left": @4,
+                        @"length": @30,
+                        @"hijriyahday1": @[@8]} forKey:@"APRIL"];
+    
+    [months setObject:@{@"name": @"MEI",
+                        @"iname": @[
+                            @"24 Dzulqa'dah",
+                            [NSString stringWithFormat:@"24 Dzulhijjah %@H", [self getYearsHijriyah][0]]
                         ],
                         @"left": @6,
                         @"length": @31,
-                        @"hijriyahday1": @[@14]} forKey:@"AGUSTUS"];
+                        @"hijriyahday1": @[@8]} forKey:@"MEI"];
     
-    [months setObject:@{@"name": @"SEPTEMBER",
+    [months setObject:@{@"name": @"JUNI",
                         @"iname": @[
-                            @"19 Rabi'ul Awal",
-                            [NSString stringWithFormat:@"18 Rabi'ul Akhir %@H", [self getYearsHijriyah][1]]
+                            [NSString stringWithFormat:@"25 Dzulhijjah %@H", [self getYearsHijriyah][0]],
+                            [NSString stringWithFormat:@"25 Muharram %@H", [self getYearsHijriyah][1]]
                         ],
                         @"left": @2,
                         @"length": @30,
-                        @"hijriyahday1": @[@13]} forKey:@"SEPTEMBER"];
+                        @"hijriyahday1": @[@6]} forKey:@"JUNI"];
     
-    [months setObject:@{@"name": @"OKTOBER",
+    [months setObject:@{@"name": @"JULI",
                         @"iname": @[
-                            @"19 Rabi'ul Akhir",
-                            [NSString stringWithFormat:@"20 Jumadil Awal %@H", [self getYearsHijriyah][1]]
+                            @"26 Muharram",
+                            [NSString stringWithFormat:@"26 Shafar %@H", [self getYearsHijriyah][1]]
                         ],
                         @"left": @4,
                         @"length": @31,
-                        @"hijriyahday1": @[@12]} forKey:@"OKTOBER"];
+                        @"hijriyahday1": @[@6]} forKey:@"JULI"];
+    
+    [months setObject:@{@"name": @"AGUSTUS",
+                        @"iname": @[
+                            @"27 Shafar",
+                            [NSString stringWithFormat:@"28 Rabi'ul Awal %@H", [self getYearsHijriyah][1]]
+                        ],
+                        @"left": @0,
+                        @"length": @31,
+                        @"hijriyahday1": @[@4]} forKey:@"AGUSTUS"];
+    
+    [months setObject:@{@"name": @"SEPTEMBER",
+                        @"iname": @[
+                            @"29 Rabi'ul Awal",
+                            [NSString stringWithFormat:@"29 Rabi'ul Akhir %@H", [self getYearsHijriyah][1]]
+                        ],
+                        @"left": @3,
+                        @"length": @30,
+                        @"hijriyahday1": @[@2]} forKey:@"SEPTEMBER"];
+    
+    [months setObject:@{@"name": @"OKTOBER",
+                        @"iname": @[
+                            @"30 Rabi'ul Akhir",
+                            [NSString stringWithFormat:@"1 Jumadil Akhir %@H", [self getYearsHijriyah][1]]
+                        ],
+                        @"left": @5,
+                        @"length": @31,
+                        @"hijriyahday1": @[@2, @31]} forKey:@"OKTOBER"];
     
     [months setObject:@{@"name": @"NOVEMBER",
                         @"iname": @[
-                            @"21 Jumadil Awal",
-                            [NSString stringWithFormat:@"20 Jumadil Akhir %@H", [self getYearsHijriyah][1]]
+                            @"2 Jumadil Akhir",
+                            [NSString stringWithFormat:@"1 Rajab %@H", [self getYearsHijriyah][1]]
                         ],
-                        @"left": @0,
+                        @"left": @1,
                         @"length": @30,
-                        @"hijriyahday1": @[@11]} forKey:@"NOVEMBER"];
+                        @"hijriyahday1": @[@30]} forKey:@"NOVEMBER"];
     
     [months setObject:@{@"name": @"DESEMBER",
                         @"iname": @[
-                            @"21 Jumadil Akhir",
-                            [NSString stringWithFormat:@"22 Rajab %@H", [self getYearsHijriyah][1]]
+                            @"2 Rajab",
+                            [NSString stringWithFormat:@"3 Sya'ban %@H", [self getYearsHijriyah][1]]
                         ],
-                        @"left": @2,
+                        @"left": @3,
                         @"length": @31,
-                        @"hijriyahday1": @[@10]} forKey:@"DESEMBER"];
+                        @"hijriyahday1": @[@29]} forKey:@"DESEMBER"];
     
     
     return months;
@@ -140,31 +140,31 @@
 + (NSDictionary *)getFastingDates {
     NSMutableDictionary *f = [[NSMutableDictionary alloc] init];
     [f setObject:@{@"category": @"Puasa Ramadhan",
-                   @"month": @{@"FEBRUARI": @[@19, @28],
-                               @"MARET": @[@1, @20]}} forKey:@"Puasa Ramadhan"];
+                   @"month": @{@"FEBRUARI": @[@8, @28],
+                               @"MARET": @[@1, @9]}} forKey:@"Puasa Ramadhan"];
 
     [f setObject:@{@"category": @"Haram Berpuasa",
-                   @"month": @{@"MARET": @21,
-                               @"MEI": @[@27, @30]}} forKey:@"Haram Berpuasa"];
+                   @"month": @{@"MARET": @10,
+                               @"MEI": @[@17, @20]}} forKey:@"Haram Berpuasa"];
    
     [f setObject:@{@"category": @"Puasa Arafah",
-                   @"month": @{@"MEI": @26}} forKey:@"Puasa Arafah"];
+                   @"month": @{@"MEI": @16}} forKey:@"Puasa Arafah"];
     
     [f setObject:@{@"category": @"Puasa Asyura & Tasu'a",
-                   @"month": @{@"JUNI": @[@24, @25]}} forKey:@"Puasa Asyura & Tasu'a"];
+                   @"month": @{@"JUNI": @[@14, @15]}} forKey:@"Puasa Asyura & Tasu'a"];
 
     [f setObject:@{@"category": @"Puasa Ayyamul Bidh",
-                   @"month": @{@"JANUARI": @[@2, @4],
-                               @"FEBRUARI": @[@1, @3],
-                               @"APRIL": @[@2, @4],
-                               @"MEI": @[@1, @2, @3, @31],
-                               @"JUNI": @[@1, @28, @29, @30],
-                               @"JULI": @[@28, @30],
-                               @"AGUSTUS": @[@26, @28],
-                               @"SEPTEMBER": @[@25, @27],
-                               @"OKTOBER": @[@24, @26],
-                               @"NOVEMBER": @[@23, @25],
-                               @"DESEMBER": @[@22, @24]}} forKey:@"Puasa Ayyamul Bidh"];
+                   @"month": @{@"JANUARI": @[@21, @23],
+                               @"MARET": @[@22, @24],
+                               @"APRIL": @[@20, @22],
+                               @"MEI": @[@21, @22],
+                               @"JUNI": @[@18, @20],
+                               @"JULI": @[@18, @20],
+                               @"AGUSTUS": @[@16, @18],
+                               @"SEPTEMBER": @[@14, @16],
+                               @"OKTOBER": @[@14, @16],
+                               @"NOVEMBER": @[@12, @14],
+                               @"DESEMBER": @[@12, @14]}} forKey:@"Puasa Ayyamul Bidh"];
     
     return f;
 }
