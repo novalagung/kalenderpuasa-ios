@@ -19,7 +19,8 @@ Source code aplikasi ios Kalender Puasa. Tersedia **gratis** di AppStore untuk i
     <td><b>2023 ✅</b></td>
     <td><b>2024 ✅</b></td>
     <td><b>2025 ✅</b></td>
-    <td colspan="5"><b>2026 ✅</b></td>
+    <td><b>2026 ✅</b></td>
+    <td colspan="4"><b>2027 ✅</b></td>
   </tr>
 </table>
 
