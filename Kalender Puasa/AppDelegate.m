@@ -334,9 +334,6 @@
     
     NSString *message = [NSString stringWithFormat:@"Reminder: Besuk hari %@ tanggal %d %@ %d %@", [nextFasting valueForKey:@"dayName"], [[nextFasting valueForKey:@"day"] intValue], [nextFasting valueForKey:@"monthName"], [Constant getCurrentYear], whatFast];
     
-    // hack, test notification now
-    date = [[[NSDate alloc] init] dateByAddingTimeInterval:5];
-    
     UNUserNotificationCenter *center = [UNUserNotificationCenter currentNotificationCenter];
     
     UNMutableNotificationContent *content = [[UNMutableNotificationContent alloc] init];

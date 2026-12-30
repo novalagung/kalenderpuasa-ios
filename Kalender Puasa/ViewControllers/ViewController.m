@@ -23,7 +23,7 @@
 #define WIDTH_IPHONE6 375
 #define WIDTH_IPHONE6P 414
 
-@interface ViewController ()<UIGestureRecognizerDelegate, UIScrollViewDelegate, MonthPickerDelegate, UIAlertViewDelegate> {
+@interface ViewController ()<UIGestureRecognizerDelegate, UIScrollViewDelegate, MonthPickerDelegate> {
     NSMutableDictionary *_fastings;
     NSArray *_fastingBaseColors;
     NSArray *_fastingBaseColorsForToolbar;
@@ -59,6 +59,7 @@
     MonthPickerViewController *_picker;
     
     UIView *currentDay;
+    NSMutableArray<UIView *> *_monthViews;
     
     CGPoint startTapPoint;
     BOOL fromTop;
@@ -95,12 +96,14 @@
                                      _fastingBaseColors[2],
                                      _fastingBaseColors[3]];
     _fastDateAll = [NSMutableArray array];
+    _monthViews = [NSMutableArray array];
 
     if (![UIDevice isIPad]) {
         [self prepareFastingViewForIphone];
     } else {
         [self prepareFastingViewForIpad];
     }
+    [self prepareForCurrentDay];
 
     long currentMonthIndex = ([[self getDateComponents] month] - 1);
     if ([UIDevice isIPad]) currentMonthIndex = floor(currentMonthIndex / 4);
@@ -145,13 +148,13 @@
     
     long year = [[NVDate alloc] initUsingToday].year;
     if (year > [Constant getCurrentYear]) {
-        NSString *alertTitle = [NSString stringWithFormat:@"Update %d belum tersedia", year];
-        NSString *alertMessage = [NSString stringWithFormat:@"Kalender Puasa untuk tahun %d belum tersedia. Aplikasi ini tidak bisa digunakan hingga update selanjutnya ready. Silakan tunggu.", year];
-        [[[UIAlertView alloc] initWithTitle:alertTitle
-                                    message:alertMessage
-                                   delegate:self
-                          cancelButtonTitle:@"OK"
-                          otherButtonTitles:nil, nil] show];
+        NSString *alertTitle = [NSString stringWithFormat:@"Update %ld belum tersedia", year];
+        NSString *alertMessage = [NSString stringWithFormat:@"Kalender Puasa untuk tahun %ld belum tersedia. Aplikasi ini tidak bisa digunakan hingga update selanjutnya ready. Silakan tunggu.", year];
+        UIAlertController *alert = [UIAlertController alertControllerWithTitle:alertTitle message:alertMessage preferredStyle:UIAlertControllerStyleAlert];
+        [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:^(UIAlertAction *action) {
+            exit(0);
+        }]];
+        [self presentViewController:alert animated:YES completion:nil];
     }
 }
     
@@ -659,6 +662,7 @@
     
     view.tag = [[Constant getMonthsName] indexOfObject:monthName] + 1;
     view.backgroundColor = [UIColor clearColor];
+    [_monthViews addObject:view];
     
     return view;
 }
@@ -750,7 +754,9 @@
         message = [message stringByReplacingOccurrencesOfString:[NSString stringWithFormat:@"Tanggal %@", [(UILabel *)recognizer.view text]] withString:[NSString stringWithFormat:@"Tanggal %@", [(UILabel *)recognizer.view text]]];
     }
     
-    [[[UIAlertView alloc] initWithTitle:title message:message delegate:nil cancelButtonTitle:@"OK" otherButtonTitles:nil, nil] show];
+    UIAlertController *alert = [UIAlertController alertControllerWithTitle:title message:message preferredStyle:UIAlertControllerStyleAlert];
+    [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil]];
+    [self presentViewController:alert animated:YES completion:nil];
 }
     
 - (NSDateComponents *)getDateComponents {
@@ -1002,16 +1008,18 @@
 #pragma mark - current day
     
 - (void)prepareForCurrentDay {
-    long currentMonth = [[self getDateComponents] month];
-    long currentday   = [[self getDateComponents] day];
+    NSDateComponents *today = [self getDateComponents];
+    long currentday = today.day;
     
-    UIView *currentMonthView;
-    if ([UIDevice isIPad]) {
-        currentMonthView = [[[_calendarScrollView.subviews[currentMonth - 1] subviews].lastObject subviews][0] subviews][0];
-    } else {
-        currentMonthView = [[_calendarScrollView.subviews[(currentMonth - 1) * 4 + 3] subviews][0] subviews][0];
+    if (currentDay) {
+        [currentDay removeFromSuperview];
+    }
+    // Only mark today when this year's calendar is built and shown, e.g. not on the 2027 calendar in late 2026.
+    if (today.year != [Constant getCurrentYear] || _monthViews.count != 12) {
+        return;
     }
     
+    UIView *currentMonthView = _monthViews[today.month - 1];
     UILabel *selectedLabel;
     
     for (int i = 1; i <= currentMonthView.subviews.count; i++) {
@@ -1021,9 +1029,6 @@
         }
     }
     
-    if (currentDay) {
-        [currentDay removeFromSuperview];
-    }
     if (!selectedLabel) {
         return;
     }
@@ -1046,12 +1051,6 @@
     [RateHelper rateNow:^{
         self->viewRate.superview.hidden = true;
     }];
-}
-
-#pragma mark - alertView delegate
-
-- (void)alertView:(UIAlertView *)alertView clickedButtonAtIndex:(NSInteger)buttonIndex {
-    exit(0);
 }
 
 @end
