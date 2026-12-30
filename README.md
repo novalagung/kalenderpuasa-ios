@@ -19,7 +19,8 @@ Source code aplikasi ios Kalender Puasa. Tersedia **gratis** di AppStore untuk i
     <td><b>2023 ✅</b></td>
     <td><b>2024 ✅</b></td>
     <td><b>2025 ✅</b></td>
-    <td colspan="5"><b>2026 ✅</b></td>
+    <td><b>2026 ✅</b></td>
+    <td colspan="4"><b>2027 ✅</b></td>
   </tr>
 </table>
 
@@ -44,7 +45,7 @@ Fitur:
 
 - Notifikasi yang akan selalu mengingatkan pengguna mengenai puasa terdekat di hari esok
 - Integrasi dengan aplikasi kalender iOS & MacOS
-- Kompatibel dengan semua jenis *Apple devices* dengan minimal versi iOS 12.0, iPadOS 12.0, macOS 10.15, dan visionOS 1.0
+- Kompatibel dengan semua jenis *Apple devices* dengan minimal versi iOS 15.0, iPadOS 15.0, macOS 10.15, dan visionOS 1.0
 
 Catatan ℹ️ :
 
