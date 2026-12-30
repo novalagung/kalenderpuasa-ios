@@ -8,6 +8,7 @@
 
 #import "Constant.h"
 #import "CalendarDataLoader.h"
+#import "Localizer.h"
 
 @implementation Constant
 
@@ -125,13 +126,11 @@
 }
 
 + (NSArray *)getDaysName {
-    return @[@"Ahad",
-             @"Senin",
-             @"Selasa",
-             @"Rabu",
-             @"Kamis",
-             @"Jum'at",
-             @"Sabtu"];
+    NSMutableArray *days = [NSMutableArray arrayWithCapacity:7];
+    for (NSInteger weekday = 0; weekday < 7; weekday++) {
+        [days addObject:[Localizer dayName:weekday]];
+    }
+    return days;
 }
 
 @end

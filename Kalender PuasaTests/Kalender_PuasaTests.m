@@ -8,6 +8,7 @@
 
 #import <XCTest/XCTest.h>
 #import "../Kalender Puasa/Model/Constant.h"
+#import "../Kalender Puasa/Utility/Localizer.h"
 
 @interface Kalender_PuasaTests : XCTestCase
 @end
@@ -199,6 +200,96 @@
     NSArray *years = [Constant getYearsHijriyah];
     XCTAssertEqual(years.count, 2);
     XCTAssertEqual([years[1] intValue], [years[0] intValue] + 1);
+}
+
+#pragma mark - localization
+
+- (NSDictionary<NSString *, NSString *> *)strings:(NSString *)table language:(NSString *)code {
+    NSString *path = [NSBundle.mainBundle pathForResource:table ofType:@"strings" inDirectory:nil forLocalization:code];
+    XCTAssertNotNil(path, @"%@.lproj/%@.strings is missing", code, table);
+    return path ? [NSDictionary dictionaryWithContentsOfFile:path] : @{};
+}
+
+// "%1$@ on %2$d" -> {"1$@", "2$d"}
+- (NSCountedSet<NSString *> *)placeholdersIn:(NSString *)text {
+    NSRegularExpression *pattern = [NSRegularExpression regularExpressionWithPattern:@"%(\\d+\\$)?[@dDiuf]" options:0 error:nil];
+    NSCountedSet *result = [NSCountedSet set];
+    for (NSTextCheckingResult *match in [pattern matchesInString:text options:0 range:NSMakeRange(0, text.length)]) {
+        [result addObject:[[text substringWithRange:match.range] substringFromIndex:1]];
+    }
+    return result;
+}
+
+- (void)withLanguage:(NSString *)code run:(void (^)(void))block {
+    NSString *saved = [NSUserDefaults.standardUserDefaults stringForKey:@"app_language"];
+    [Localizer setCurrentLanguageCode:code];
+    block();
+    if (saved) [Localizer setCurrentLanguageCode:saved];
+    else [NSUserDefaults.standardUserDefaults removeObjectForKey:@"app_language"];
+}
+
+- (void)testEveryLanguageHasTheSameKeysAndPlaceholdersAsIndonesian {
+    for (NSString *table in @[@"Localizable", @"InfoPlist"]) {
+        NSDictionary *base = [self strings:table language:@"id"];
+        XCTAssertGreaterThan(base.count, 0);
+        for (NSDictionary *language in [Localizer availableLanguages]) {
+            NSString *code = language[@"code"];
+            NSDictionary *other = [self strings:table language:code];
+            XCTAssertEqualObjects([NSSet setWithArray:other.allKeys], [NSSet setWithArray:base.allKeys], @"%@ %@ keys", code, table);
+            for (NSString *key in base) {
+                if (!other[key]) continue;
+                XCTAssertGreaterThan([other[key] length], 0, @"%@ %@ is empty", code, key);
+                XCTAssertEqualObjects([self placeholdersIn:other[key]], [self placeholdersIn:base[key]], @"%@ %@ placeholders", code, key);
+            }
+        }
+    }
+}
+
+- (void)testEveryReasonInTheDataHasAText {
+    NSDictionary *base = [self strings:@"Localizable" language:@"id"];
+    NSDictionary *fastingDates = [Constant getFastingDates];
+    for (NSString *fastingName in fastingDates) {
+        NSDictionary *months = fastingDates[fastingName][@"month"];
+        for (NSString *monthName in months) {
+            id options = months[monthName];
+            if (![options isKindOfClass:[NSDictionary class]]) continue;
+            for (NSString *day in options) {
+                XCTAssertNotNil(base[options[day]], @"%@ %@ %@: no text for %@", fastingName, monthName, day, options[day]);
+            }
+        }
+    }
+}
+
+- (void)testFastingMessagesReadCorrectlyInEachLanguage {
+    // 4 January 2027 is a Monday; 10 March 2027 (a Wednesday) is Idul Fitri.
+    NSDictionary *monday = @{@"day": @"4", @"month": @1, @"weekday": @1, @"categoryKey": @"fasting_category_monday_thursday"};
+    NSDictionary *eid = @{@"day": @"10", @"month": @3, @"weekday": @3, @"categoryKey": @"fasting_category_prohibited", @"reasonKey": @"haram_reason_idul_fitri"};
+
+    [self withLanguage:@"id" run:^{
+        XCTAssertEqualObjects([Localizer fastingMessageFor:monday year:2027], @"Disunnahkan berpuasa Senin Kamis, pada Senin tanggal 4 Januari 2027.");
+        XCTAssertEqualObjects([Localizer fastingMessageFor:eid year:2027], @"Diharamkan berpuasa karena hari raya Idul Fitri, pada Rabu tanggal 10 Maret 2027.");
+        XCTAssertEqualObjects([Localizer hijriLabel:@"23 Sya'ban 1448H"], @"23 Sya'ban 1448H");
+    }];
+    [self withLanguage:@"en" run:^{
+        XCTAssertEqualObjects([Localizer fastingMessageFor:monday year:2027], @"The Monday & Thursday fast is Sunnah on Monday, January 4, 2027.");
+        XCTAssertEqualObjects([Localizer fastingMessageFor:eid year:2027], @"Fasting is prohibited because it is Eid al-Fitr on Wednesday, March 10, 2027.");
+        XCTAssertEqualObjects([Localizer hijriLabel:@"23 Sya'ban 1448H"], @"23 Sha'ban 1448 AH");
+        XCTAssertEqualObjects([Localizer hijriLabel:@"1 Rabi'ul Awal"], @"1 Rabi al-Awwal");
+    }];
+}
+
+- (void)testEveryHijriLabelInTheDataIsTranslated {
+    NSArray *indonesianOnly = @[@"Shafar", @"Rabi'ul", @"Jumadil", @"Sya'ban", @"Ramadhan", @"Syawal", @"Dzul", @"1448H", @"1449H"];
+    [self withLanguage:@"en" run:^{
+        for (NSString *monthName in [Constant getMonthsName]) {
+            for (NSString *label in [Constant getMonthsMapping][monthName][@"iname"]) {
+                NSString *translated = [Localizer hijriLabel:label];
+                for (NSString *word in indonesianOnly) {
+                    XCTAssertFalse([translated containsString:word], @"%@: \"%@\" became \"%@\"", monthName, label, translated);
+                }
+            }
+        }
+    }];
 }
 
 @end

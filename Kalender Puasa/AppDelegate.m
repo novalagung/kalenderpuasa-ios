@@ -21,19 +21,6 @@
     EKEventStore *eventStore;
 }
 
-- (NSString *)localizedFastingNameFromData:(NSDictionary *)fastDate {
-    NSString *categoryKey = [fastDate valueForKey:@"categoryKey"];
-    if (categoryKey.length > 0) {
-        return [Localizer string:categoryKey];
-    }
-    
-    if ([[fastDate valueForKey:@"fastingName"] isEqualToString:@"Puasa Senin Kamis"]) {
-        return [Localizer string:@"fasting_category_monday_thursday"];
-    }
-    
-    return [fastDate valueForKey:@"fastingName"];
-}
-
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     [FIRApp configure];
 
@@ -230,8 +217,6 @@
         NVDate *currentDate = [[NVDate alloc] initUsingToday];
         
         for (NSDictionary *fastDate in fastDateAll) {
-            NSString *monthName = [fastDate valueForKey:@"monthName"];
-            NSString *dayName = [fastDate valueForKey:@"dayName"];
             int month = [[fastDate valueForKey:@"month"] intValue];
             int day = [[fastDate valueForKey:@"day"] intValue];
             NVDate *dueDate = [[NVDate alloc] initUsingYear:[Constant getCurrentYear] month:month day:day hour:0 minute:0 second:0];
@@ -239,19 +224,7 @@
             NSComparisonResult dateComparison = [dueDate.date compare:currentDate.date];
             if (dateComparison == NSOrderedAscending || dateComparison == NSOrderedSame) continue;
             
-            NSString *whatFast;
-            NSString *reasonKey = [fastDate valueForKey:@"reasonKey"];
-            if (reasonKey.length > 0) {
-                whatFast = [Localizer string:reasonKey];
-            } else if ([[fastDate valueForKey:@"fastingName"] isEqualToString:@"Haram Berpuasa"]) {
-                whatFast = [Localizer string:@"calendar_event_prohibited_generic"];
-            } else if ([[fastDate valueForKey:@"fastingName"] isEqualToString:@"Puasa Ramadhan"]) {
-                whatFast = [Localizer string:@"calendar_event_ramadan"];
-            } else {
-                NSString *fastingName = [[self localizedFastingNameFromData:fastDate] stringByReplacingOccurrencesOfString:@"Puasa" withString:@"Berpuasa"];
-                whatFast = [NSString stringWithFormat:[Localizer string:@"calendar_event_sunnah"], fastingName];
-            }
-            NSString *message = [NSString stringWithFormat:[Localizer string:@"calendar_event_message"], whatFast, dayName, day, monthName, [Constant getCurrentYear]];
+            NSString *message = [NSString stringWithFormat:[Localizer string:@"calendar_event_message"], [Localizer fastingMessageFor:fastDate year:[Constant getCurrentYear]]];
             
             NVDate *dueDateStart = [[NVDate alloc] initUsingDate:dueDate.date];
             [dueDateStart setHour:3];
@@ -347,21 +320,7 @@
 }
 
 - (void)scheduledNotificationAt:(NSDate *)date withData:(NSDictionary *)nextFasting {
-    NSString *whatFast;
-    
-    NSString *reasonKey = [nextFasting valueForKey:@"reasonKey"];
-    if (reasonKey.length > 0) {
-        whatFast = [[Localizer string:reasonKey] lowercaseString];
-    } else if ([[nextFasting valueForKey:@"fastingName"] isEqualToString:@"Haram Berpuasa"]) {
-        whatFast = [Localizer string:@"notification_prohibited_generic"];
-    } else if ([[nextFasting valueForKey:@"fastingName"] isEqualToString:@"Puasa Ramadhan"]) {
-        whatFast = [Localizer string:@"notification_ramadan"];
-    } else {
-        NSString *fastingName = [[self localizedFastingNameFromData:nextFasting] stringByReplacingOccurrencesOfString:@"Puasa" withString:@"berpuasa"];
-        whatFast = [NSString stringWithFormat:[Localizer string:@"notification_sunnah"], fastingName];
-    }
-    
-    NSString *message = [NSString stringWithFormat:[Localizer string:@"notification_message"], [nextFasting valueForKey:@"dayName"], [[nextFasting valueForKey:@"day"] intValue], [nextFasting valueForKey:@"monthName"], [Constant getCurrentYear], whatFast];
+    NSString *message = [NSString stringWithFormat:[Localizer string:@"notification_message"], [Localizer fastingMessageFor:nextFasting year:[Constant getCurrentYear]]];
     
     UNUserNotificationCenter *center = [UNUserNotificationCenter currentNotificationCenter];
     

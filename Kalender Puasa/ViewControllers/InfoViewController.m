@@ -124,7 +124,7 @@
     [self dismissViewControllerAnimated:YES completion:^{
         if (!message) return;
         UIAlertController *alert = [UIAlertController alertControllerWithTitle:[Localizer string:@"notification_title"] message:message preferredStyle:UIAlertControllerStyleAlert];
-        [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil]];
+        [alert addAction:[UIAlertAction actionWithTitle:[Localizer string:@"common_ok"] style:UIAlertActionStyleDefault handler:nil]];
         [self presentViewController:alert animated:YES completion:nil];
     }];
 }

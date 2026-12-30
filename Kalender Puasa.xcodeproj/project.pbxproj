@@ -53,6 +53,7 @@
 		F109A867276862F4009EC0CF /* OpenSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F109A861276862F3009EC0CF /* OpenSans-Bold.ttf */; };
 		F109A868276862F4009EC0CF /* OpenSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F109A862276862F3009EC0CF /* OpenSans-Italic.ttf */; };
 		F109A869276862F4009EC0CF /* Lato-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F109A863276862F4009EC0CF /* Lato-Black.ttf */; };
+		F109A8A62768631B009EC0CF /* FontAwesome6Free-Solid-900.otf in Resources */ = {isa = PBXBuildFile; fileRef = F109A8A72768631B009EC0CF /* FontAwesome6Free-Solid-900.otf */; };
 		F109A88627686319009EC0CF /* FastingViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A86B27686317009EC0CF /* FastingViewController.m */; };
 		F109A88727686319009EC0CF /* Constant.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A86D27686317009EC0CF /* Constant.m */; };
 		F109A88827686319009EC0CF /* RateHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A86E27686317009EC0CF /* RateHelper.m */; };
@@ -65,6 +66,13 @@
 		F109A89627686363009EC0CF /* Main_iPhone.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F109A89427686363009EC0CF /* Main_iPhone.storyboard */; };
 		F109A89727686363009EC0CF /* Main_iPad.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F109A89527686363009EC0CF /* Main_iPad.storyboard */; };
 		F1A0C0DE2027000000000003 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F1A0C0DE2027000000000002 /* SceneDelegate.m */; };
+		F109A89B27686319009EC0CF /* Localizer.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A89C27686317009EC0CF /* Localizer.m */; };
+		F1A0C0DE2027000000000022 /* UIView+Localization.m in Sources */ = {isa = PBXBuildFile; fileRef = F1A0C0DE2027000000000021 /* UIView+Localization.m */; };
+		F109A89D27686319009EC0CF /* CalendarDataLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A89F27686317009EC0CF /* CalendarDataLoader.m */; };
+		F109A8A127686319009EC0CF /* 2026.json in Resources */ = {isa = PBXBuildFile; fileRef = F109A8A427686319009EC0CF /* 2026.json */; };
+		F1A0C0DE2027000000000011 /* 2027.json in Resources */ = {isa = PBXBuildFile; fileRef = F1A0C0DE2027000000000010 /* 2027.json */; };
+		F109A8A82768631C009EC0CF /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F109A8AB2768631C009EC0CF /* Localizable.strings */; };
+		F1A0C0DE2027000000000031 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = F1A0C0DE2027000000000030 /* InfoPlist.strings */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -94,6 +102,10 @@
 		F109A7F72768619C009EC0CF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		F109A7F92768619C009EC0CF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		F109A7FA2768619C009EC0CF /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		F109A8A92768631C009EC0CF /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F109A8AA2768631C009EC0CF /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = id.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F1A0C0DE2027000000000032 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		F1A0C0DE2027000000000033 /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = id.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		F109A8002768619D009EC0CF /* Kalender PuasaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Kalender PuasaTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		F109A8042768619D009EC0CF /* Kalender_PuasaTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Kalender_PuasaTests.m; sourceTree = "<group>"; };
 		F109A80A2768619D009EC0CF /* Kalender PuasaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Kalender PuasaUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -135,6 +147,7 @@
 		F109A861276862F3009EC0CF /* OpenSans-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "OpenSans-Bold.ttf"; sourceTree = "<group>"; };
 		F109A862276862F3009EC0CF /* OpenSans-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "OpenSans-Italic.ttf"; sourceTree = "<group>"; };
 		F109A863276862F4009EC0CF /* Lato-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Lato-Black.ttf"; sourceTree = "<group>"; };
+		F109A8A72768631B009EC0CF /* FontAwesome6Free-Solid-900.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "FontAwesome6Free-Solid-900.otf"; sourceTree = "<group>"; };
 		F109A86B27686317009EC0CF /* FastingViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FastingViewController.m; sourceTree = "<group>"; };
 		F109A86D27686317009EC0CF /* Constant.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Constant.m; sourceTree = "<group>"; };
 		F109A86E27686317009EC0CF /* RateHelper.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RateHelper.m; sourceTree = "<group>"; };
@@ -156,6 +169,14 @@
 		F109A89527686363009EC0CF /* Main_iPad.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = Main_iPad.storyboard; sourceTree = "<group>"; };
 		F1A0C0DE2027000000000001 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
 		F1A0C0DE2027000000000002 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		F109A89C27686317009EC0CF /* Localizer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Localizer.m; sourceTree = "<group>"; };
+		F109A89E27686318009EC0CF /* Localizer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Localizer.h; sourceTree = "<group>"; };
+		F1A0C0DE2027000000000020 /* UIView+Localization.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIView+Localization.h"; sourceTree = "<group>"; };
+		F1A0C0DE2027000000000021 /* UIView+Localization.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIView+Localization.m"; sourceTree = "<group>"; };
+		F109A89F27686317009EC0CF /* CalendarDataLoader.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CalendarDataLoader.m; sourceTree = "<group>"; };
+		F109A8A027686318009EC0CF /* CalendarDataLoader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CalendarDataLoader.h; sourceTree = "<group>"; };
+		F109A8A427686319009EC0CF /* 2026.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = 2026.json; sourceTree = "<group>"; };
+		F1A0C0DE2027000000000010 /* 2027.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = 2027.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -219,8 +240,11 @@
 			isa = PBXGroup;
 			children = (
 				19F1144E296B03F5000B1BCF /* Kalender Puasa.entitlements */,
+				F109A8A227686319009EC0CF /* Data */,
 				F109A85D276862D6009EC0CF /* Images */,
 				F109A86A276862FA009EC0CF /* Fonts */,
+				F109A8AB2768631C009EC0CF /* Localizable.strings */,
+				F1A0C0DE2027000000000030 /* InfoPlist.strings */,
 				F109A89A276885D7009EC0CF /* ViewControllers */,
 				F109A899276885BB009EC0CF /* Model */,
 				F109A89827688599009EC0CF /* Utility */,
@@ -296,6 +320,7 @@
 		F109A86A276862FA009EC0CF /* Fonts */ = {
 			isa = PBXGroup;
 			children = (
+				F109A8A72768631B009EC0CF /* FontAwesome6Free-Solid-900.otf */,
 				F109A863276862F4009EC0CF /* Lato-Black.ttf */,
 				F109A85E276862F3009EC0CF /* Lato-Medium.ttf */,
 				F109A860276862F3009EC0CF /* Lobster.ttf */,
@@ -309,6 +334,10 @@
 		F109A89827688599009EC0CF /* Utility */ = {
 			isa = PBXGroup;
 			children = (
+				F109A89E27686318009EC0CF /* Localizer.h */,
+				F109A89C27686317009EC0CF /* Localizer.m */,
+				F1A0C0DE2027000000000020 /* UIView+Localization.h */,
+				F1A0C0DE2027000000000021 /* UIView+Localization.m */,
 				F109A87D27686318009EC0CF /* RateHelper.h */,
 				F109A86E27686317009EC0CF /* RateHelper.m */,
 				F109A87727686318009EC0CF /* UIColor+Extends.h */,
@@ -322,6 +351,8 @@
 		F109A899276885BB009EC0CF /* Model */ = {
 			isa = PBXGroup;
 			children = (
+				F109A8A027686318009EC0CF /* CalendarDataLoader.h */,
+				F109A89F27686317009EC0CF /* CalendarDataLoader.m */,
 				F109A88127686318009EC0CF /* Constant.h */,
 				F109A86D27686317009EC0CF /* Constant.m */,
 			);
@@ -341,6 +372,23 @@
 				F109A86B27686317009EC0CF /* FastingViewController.m */,
 			);
 			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		F109A8A227686319009EC0CF /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F109A8A327686319009EC0CF /* calendar */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		F109A8A327686319009EC0CF /* calendar */ = {
+			isa = PBXGroup;
+			children = (
+				F109A8A427686319009EC0CF /* 2026.json */,
+				F1A0C0DE2027000000000010 /* 2027.json */,
+			);
+			path = calendar;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -412,7 +460,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastUpgradeCheck = 2610;
+				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					F109A7E42768619B009EC0CF = {
 						CreatedOnToolsVersion = 13.1;
@@ -433,6 +481,7 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
+				id,
 				Base,
 			);
 			mainGroup = F109A7DC2768619B009EC0CF;
@@ -480,6 +529,11 @@
 				F109A857276862CE009EC0CF /* book-active.png in Resources */,
 				F109A84E276862CE009EC0CF /* cover.png in Resources */,
 				F109A89727686363009EC0CF /* Main_iPad.storyboard in Resources */,
+				F109A8A127686319009EC0CF /* 2026.json in Resources */,
+				F1A0C0DE2027000000000011 /* 2027.json in Resources */,
+				F109A8A82768631C009EC0CF /* Localizable.strings in Resources */,
+				F1A0C0DE2027000000000031 /* InfoPlist.strings in Resources */,
+				F109A8A62768631B009EC0CF /* FontAwesome6Free-Solid-900.otf in Resources */,
 				F109A867276862F4009EC0CF /* OpenSans-Bold.ttf in Resources */,
 				F109A83D276862CE009EC0CF /* date.png in Resources */,
 				F109A849276862CE009EC0CF /* right.png in Resources */,
@@ -550,9 +604,12 @@
 			files = (
 				F109A7EA2768619B009EC0CF /* AppDelegate.m in Sources */,
 				F1A0C0DE2027000000000003 /* SceneDelegate.m in Sources */,
+				F109A89D27686319009EC0CF /* CalendarDataLoader.m in Sources */,
 				F109A89127686319009EC0CF /* UIDevice+Extends.m in Sources */,
 				F109A88C27686319009EC0CF /* InfoViewController.m in Sources */,
 				F109A88627686319009EC0CF /* FastingViewController.m in Sources */,
+				F109A89B27686319009EC0CF /* Localizer.m in Sources */,
+				F1A0C0DE2027000000000022 /* UIView+Localization.m in Sources */,
 				F109A89327686319009EC0CF /* MonthPickerViewController.m in Sources */,
 				F109A88827686319009EC0CF /* RateHelper.m in Sources */,
 				F109A89227686319009EC0CF /* ViewController.m in Sources */,
@@ -603,6 +660,24 @@
 			name = LaunchScreen.storyboard;
 			sourceTree = "<group>";
 		};
+		F109A8AB2768631C009EC0CF /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F109A8A92768631C009EC0CF /* en */,
+				F109A8AA2768631C009EC0CF /* id */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		F1A0C0DE2027000000000030 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F1A0C0DE2027000000000032 /* en */,
+				F1A0C0DE2027000000000033 /* id */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
@@ -610,6 +685,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
@@ -672,6 +748,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
