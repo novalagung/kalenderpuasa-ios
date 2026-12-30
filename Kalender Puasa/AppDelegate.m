@@ -12,16 +12,22 @@
 #import <NVDate.h>
 
 @import FirebaseCore;
+@import FirebaseCrashlytics;
 
 @implementation AppDelegate {
     int spaceToNextFasting;
-    BOOL wasInactive;
     
     EKEventStore *eventStore;
 }
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     [FIRApp configure];
+
+#if DEBUG
+    [[FIRCrashlytics crashlytics] setCrashlyticsCollectionEnabled:NO];
+#else
+    [[FIRCrashlytics crashlytics] setCrashlyticsCollectionEnabled:YES];
+#endif
 
     return YES;
 }
@@ -32,20 +38,6 @@
 
 - (void)applicationDidEnterBackground:(UIApplication *)application {
     
-}
-
-- (void)applicationWillEnterForeground:(UIApplication *)application {
-    wasInactive = YES;
-}
-
-- (void)applicationDidBecomeActive:(UIApplication *)application {
-    wasInactive = NO;
-    
-    @try {
-        [(ViewController *)self.window.rootViewController prepareForCurrentDay];
-    } @catch (NSException *exception) {
-        NSLog(@"error adding current day sign %@", exception);
-    }
 }
 
 - (void)applicationWillTerminate:(UIApplication *)application {
@@ -348,9 +340,6 @@
     }
     
     NSString *message = [NSString stringWithFormat:@"Reminder: Besuk hari %@ tanggal %d %@ %d %@", [nextFasting valueForKey:@"dayName"], [[nextFasting valueForKey:@"day"] intValue], [nextFasting valueForKey:@"monthName"], [Constant getCurrentYear], whatFast];
-    
-    // hack, test notification now
-    date = [[[NSDate alloc] init] dateByAddingTimeInterval:5];
     
     UNUserNotificationCenter *center = [UNUserNotificationCenter currentNotificationCenter];
     

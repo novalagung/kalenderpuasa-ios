@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		C4192FA62FE3B18D00291FF3 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = F1REBA5E2F5E0003004DEA4F /* FirebaseAnalytics */; };
 		C4192FA72FE3B18D00291FF3 /* NVDate in Frameworks */ = {isa = PBXBuildFile; productRef = F1REBA5E2F5E0004004DEA4F /* NVDate */; };
+		C4C8FB1C2FCB23F400D793AB /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = F1CR4SH2F5E0003004DEA4F /* FirebaseCrashlytics */; };
 		F109A7EA2768619B009EC0CF /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A7E92768619B009EC0CF /* AppDelegate.m */; };
 		F109A7F52768619C009EC0CF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F109A7F42768619C009EC0CF /* Assets.xcassets */; };
 		F109A7F82768619C009EC0CF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F109A7F62768619C009EC0CF /* LaunchScreen.storyboard */; };
@@ -63,6 +64,7 @@
 		F109A89327686319009EC0CF /* MonthPickerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A88527686318009EC0CF /* MonthPickerViewController.m */; };
 		F109A89627686363009EC0CF /* Main_iPhone.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F109A89427686363009EC0CF /* Main_iPhone.storyboard */; };
 		F109A89727686363009EC0CF /* Main_iPad.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F109A89527686363009EC0CF /* Main_iPad.storyboard */; };
+		F1A0C0DE2027000000000003 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F1A0C0DE2027000000000002 /* SceneDelegate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -152,6 +154,8 @@
 		F109A88527686318009EC0CF /* MonthPickerViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MonthPickerViewController.m; sourceTree = "<group>"; };
 		F109A89427686363009EC0CF /* Main_iPhone.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = Main_iPhone.storyboard; sourceTree = "<group>"; };
 		F109A89527686363009EC0CF /* Main_iPad.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = Main_iPad.storyboard; sourceTree = "<group>"; };
+		F1A0C0DE2027000000000001 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		F1A0C0DE2027000000000002 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -161,6 +165,7 @@
 			files = (
 				C4192FA72FE3B18D00291FF3 /* NVDate in Frameworks */,
 				C4192FA62FE3B18D00291FF3 /* FirebaseAnalytics in Frameworks */,
+				C4C8FB1C2FCB23F400D793AB /* FirebaseCrashlytics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -222,6 +227,8 @@
 				F109A7FA2768619C009EC0CF /* main.m */,
 				F109A7E82768619B009EC0CF /* AppDelegate.h */,
 				F109A7E92768619B009EC0CF /* AppDelegate.m */,
+				F1A0C0DE2027000000000001 /* SceneDelegate.h */,
+				F1A0C0DE2027000000000002 /* SceneDelegate.m */,
 				F109A89527686363009EC0CF /* Main_iPad.storyboard */,
 				F109A89427686363009EC0CF /* Main_iPhone.storyboard */,
 				F109A7F62768619C009EC0CF /* LaunchScreen.storyboard */,
@@ -346,6 +353,7 @@
 				F109A7E12768619B009EC0CF /* Sources */,
 				F109A7E22768619B009EC0CF /* Frameworks */,
 				F109A7E32768619B009EC0CF /* Resources */,
+				F1CR4SH2F5E0005004DEA4F /* Upload Crashlytics dSYMs */,
 			);
 			buildRules = (
 			);
@@ -354,6 +362,7 @@
 			name = "Kalender Puasa";
 			packageProductDependencies = (
 				F1REBA5E2F5E0003004DEA4F /* FirebaseAnalytics */,
+				F1CR4SH2F5E0003004DEA4F /* FirebaseCrashlytics */,
 				F1REBA5E2F5E0004004DEA4F /* NVDate */,
 			);
 			productName = "Kalender Puasa";
@@ -507,12 +516,40 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		F1CR4SH2F5E0005004DEA4F /* Upload Crashlytics dSYMs */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist",
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist",
+				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)",
+			);
+			name = "Upload Crashlytics dSYMs";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+			shellPath = /bin/sh;
+			shellScript = "\"${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run\" -gsp \"${PROJECT_DIR}/Kalender Puasa/GoogleService-Info.plist\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		F109A7E12768619B009EC0CF /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				F109A7EA2768619B009EC0CF /* AppDelegate.m in Sources */,
+				F1A0C0DE2027000000000003 /* SceneDelegate.m in Sources */,
 				F109A89127686319009EC0CF /* UIDevice+Extends.m in Sources */,
 				F109A88C27686319009EC0CF /* InfoViewController.m in Sources */,
 				F109A88627686319009EC0CF /* FastingViewController.m in Sources */,
@@ -621,7 +658,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -677,7 +714,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -697,7 +734,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 62;
+				CURRENT_PROJECT_VERSION = 64;
 				DEVELOPMENT_TEAM = 8KLL93A755;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_BITCODE = NO;
@@ -709,24 +746,24 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Kalender Puasa/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Kalender Puasa";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSCalendarsUsageDescription = "Ini opsional. Aplikasi Kalender Puasa membutuhkan akses ke \"Calendar\" untuk penambahan jadwal puasa.";
 				INFOPLIST_KEY_NSRemindersUsageDescription = "Aplikasi Kalender Puasa membutuhkan akses \"Reminder\" untuk penambahan jadwal puasa.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main_iPhone;
 				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.5;
-				MARKETING_VERSION = 1.2026.1;
+				MARKETING_VERSION = 1.2027.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
@@ -754,7 +791,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 62;
+				CURRENT_PROJECT_VERSION = 64;
 				DEVELOPMENT_TEAM = 8KLL93A755;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_BITCODE = NO;
@@ -766,24 +803,24 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Kalender Puasa/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Kalender Puasa";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSCalendarsUsageDescription = "Ini opsional. Aplikasi Kalender Puasa membutuhkan akses ke \"Calendar\" untuk penambahan jadwal puasa.";
 				INFOPLIST_KEY_NSRemindersUsageDescription = "Aplikasi Kalender Puasa membutuhkan akses \"Reminder\" untuk penambahan jadwal puasa.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main_iPhone;
 				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.5;
-				MARKETING_VERSION = 1.2026.1;
+				MARKETING_VERSION = 1.2027.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
@@ -946,6 +983,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		F1CR4SH2F5E0003004DEA4F /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F1REBA5E2F5E0001004DEA4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
 		F1REBA5E2F5E0003004DEA4F /* FirebaseAnalytics */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = F1REBA5E2F5E0001004DEA4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
