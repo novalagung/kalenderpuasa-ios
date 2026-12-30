@@ -10,7 +10,6 @@
 		C4192FA62FE3B18D00291FF3 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = F1REBA5E2F5E0003004DEA4F /* FirebaseAnalytics */; };
 		C4192FA72FE3B18D00291FF3 /* NVDate in Frameworks */ = {isa = PBXBuildFile; productRef = F1REBA5E2F5E0004004DEA4F /* NVDate */; };
 		F109A7EA2768619B009EC0CF /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A7E92768619B009EC0CF /* AppDelegate.m */; };
-		F1A0C0DE2027000000000003 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F1A0C0DE2027000000000002 /* SceneDelegate.m */; };
 		F109A7F52768619C009EC0CF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F109A7F42768619C009EC0CF /* Assets.xcassets */; };
 		F109A7F82768619C009EC0CF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F109A7F62768619C009EC0CF /* LaunchScreen.storyboard */; };
 		F109A7FB2768619C009EC0CF /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A7FA2768619C009EC0CF /* main.m */; };
@@ -64,6 +63,7 @@
 		F109A89327686319009EC0CF /* MonthPickerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A88527686318009EC0CF /* MonthPickerViewController.m */; };
 		F109A89627686363009EC0CF /* Main_iPhone.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F109A89427686363009EC0CF /* Main_iPhone.storyboard */; };
 		F109A89727686363009EC0CF /* Main_iPad.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F109A89527686363009EC0CF /* Main_iPad.storyboard */; };
+		F1A0C0DE2027000000000003 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F1A0C0DE2027000000000002 /* SceneDelegate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -89,8 +89,6 @@
 		F109A7E52768619B009EC0CF /* Kalender Puasa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Kalender Puasa.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		F109A7E82768619B009EC0CF /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		F109A7E92768619B009EC0CF /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		F1A0C0DE2027000000000001 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
-		F1A0C0DE2027000000000002 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
 		F109A7F42768619C009EC0CF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F109A7F72768619C009EC0CF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		F109A7F92768619C009EC0CF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -155,6 +153,8 @@
 		F109A88527686318009EC0CF /* MonthPickerViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MonthPickerViewController.m; sourceTree = "<group>"; };
 		F109A89427686363009EC0CF /* Main_iPhone.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = Main_iPhone.storyboard; sourceTree = "<group>"; };
 		F109A89527686363009EC0CF /* Main_iPad.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = Main_iPad.storyboard; sourceTree = "<group>"; };
+		F1A0C0DE2027000000000001 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		F1A0C0DE2027000000000002 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -703,7 +703,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 62;
+				CURRENT_PROJECT_VERSION = 63;
 				DEVELOPMENT_TEAM = 8KLL93A755;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_BITCODE = NO;
@@ -715,6 +715,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Kalender Puasa/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Kalender Puasa";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSCalendarsUsageDescription = "Ini opsional. Aplikasi Kalender Puasa membutuhkan akses ke \"Calendar\" untuk penambahan jadwal puasa.";
 				INFOPLIST_KEY_NSRemindersUsageDescription = "Aplikasi Kalender Puasa membutuhkan akses \"Reminder\" untuk penambahan jadwal puasa.";
@@ -731,7 +732,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.5;
-				MARKETING_VERSION = 1.2026.1;
+				MARKETING_VERSION = 1.2027.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
@@ -759,7 +760,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 62;
+				CURRENT_PROJECT_VERSION = 63;
 				DEVELOPMENT_TEAM = 8KLL93A755;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_BITCODE = NO;
@@ -771,6 +772,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Kalender Puasa/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Kalender Puasa";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSCalendarsUsageDescription = "Ini opsional. Aplikasi Kalender Puasa membutuhkan akses ke \"Calendar\" untuk penambahan jadwal puasa.";
 				INFOPLIST_KEY_NSRemindersUsageDescription = "Aplikasi Kalender Puasa membutuhkan akses \"Reminder\" untuk penambahan jadwal puasa.";
@@ -787,7 +789,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.5;
-				MARKETING_VERSION = 1.2026.1;
+				MARKETING_VERSION = 1.2027.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
