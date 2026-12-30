@@ -245,6 +245,25 @@
     }
 }
 
+- (void)testUsersOfEarlierVersionsStayInIndonesian {
+    // Earlier versions were Indonesian only and never saved a language; RateHelper's keys mark them.
+    NSUserDefaults *defaults = NSUserDefaults.standardUserDefaults;
+    NSArray *keys = @[@"app_language", @"install-date", @"rate-time", @"rate"];
+    NSDictionary *saved = [defaults dictionaryWithValuesForKeys:keys];
+
+    for (NSString *key in @[@"install-date", @"rate-time", @"rate"]) {
+        for (NSString *k in keys) [defaults removeObjectForKey:k];
+        [defaults setObject:[key isEqualToString:@"install-date"] ? [NSDate date] : @"2026-01-01" forKey:key];
+        XCTAssertEqualObjects([Localizer currentLanguageCode], @"id", @"existing user marked by %@", key);
+        XCTAssertEqualObjects([defaults stringForKey:@"app_language"], @"id", @"choice is kept for later launches");
+    }
+
+    for (NSString *k in keys) {
+        if (saved[k] == NSNull.null) [defaults removeObjectForKey:k];
+        else [defaults setObject:saved[k] forKey:k];
+    }
+}
+
 - (void)testEveryReasonInTheDataHasAText {
     NSDictionary *base = [self strings:@"Localizable" language:@"id"];
     NSDictionary *fastingDates = [Constant getFastingDates];

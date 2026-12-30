@@ -356,7 +356,7 @@ static char FastDateKey;
         title.textColor = currentColor;
         title.font = [UIFont fontWithName:@"Lato-Black" size:42];
         
-        if (!([UIDevice isIphones_4_4s] || [UIDevice isIphones_5_5s_5c_SE])) {
+        if (!([UIDevice isIphones_4_4s] || [UIDevice isIphones_5_5s_5c_SE]) && [self isLatinText:title.text]) {
             title.attributedText = [[NSAttributedString alloc] initWithString:title.text
                                                                    attributes:@{ NSKernAttributeName : @(2.8) }];
         }
@@ -446,8 +446,10 @@ static char FastDateKey;
         title.minimumScaleFactor = .5;
         title.textColor = currentColor;
         title.font = [UIFont fontWithName:@"Lato-Black" size:42];
-        title.attributedText = [[NSAttributedString alloc] initWithString:title.text
-                                                               attributes:@{ NSKernAttributeName : @(2.8) }];
+        if ([self isLatinText:title.text]) {
+            title.attributedText = [[NSAttributedString alloc] initWithString:title.text
+                                                                   attributes:@{ NSKernAttributeName : @(2.8) }];
+        }
         [block addSubview:title];
         
         UIView *monthView = [self prepareFastingForMonth:month];
@@ -511,6 +513,11 @@ static char FastDateKey;
     
 - (void)tapFastingHelp:(UIButton *)sender {
     
+}
+    
+// Letter spacing suits Latin capitals but pulls apart joined scripts such as Arabic and Bengali.
+- (BOOL)isLatinText:(NSString *)text {
+    return [text rangeOfString:@"^[\\p{Latin}\\s]+$" options:NSRegularExpressionSearch].location != NSNotFound;
 }
     
 - (UIView *)getDayHeaderWithBackgroundColor:(UIColor *)backgroundColor forIndex:(int)index withRect:(CGRect)frame {

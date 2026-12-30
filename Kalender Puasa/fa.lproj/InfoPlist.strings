@@ -1,0 +1,6 @@
+/* App name on the Home Screen. */
+"CFBundleDisplayName" = "تقویم روزه";
+
+/* Permission prompts. iOS shows these in the device language, not the in-app language. */
+"NSCalendarsUsageDescription" = "این مورد اختیاری است. تقویم روزه برای افزودن برنامهٔ روزه‌ها به دسترسی به «تقویم» نیاز دارد.";
+"NSRemindersUsageDescription" = "تقویم روزه برای افزودن برنامهٔ روزه‌ها به دسترسی به «یادآورها» نیاز دارد.";

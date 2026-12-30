@@ -16,7 +16,31 @@ static NSString *defaultLanguageCode = @"id";
         return languageCode;
     }
     
-    return defaultLanguageCode;
+    // Decided once, then kept, so the app does not switch language by itself later.
+    languageCode = [self firstLaunchLanguageCode];
+    [self setCurrentLanguageCode:languageCode];
+    return languageCode;
+}
+
++ (NSString *)firstLaunchLanguageCode {
+    // Versions before the language picker were Indonesian only; their users stay in Indonesian.
+    // RateHelper has written one of these keys on every launch since the first release.
+    NSUserDefaults *defaults = NSUserDefaults.standardUserDefaults;
+    for (NSString *key in @[@"install-date", @"rate-time", @"rate"]) {
+        if ([defaults objectForKey:key]) return defaultLanguageCode;
+    }
+    
+    // A new install in Indonesia gets Indonesian even on an English iPhone, as before.
+    if ([[NSLocale.currentLocale objectForKey:NSLocaleCountryCode] isEqualToString:@"ID"]) {
+        return defaultLanguageCode;
+    }
+    
+    NSArray *codes = [[self availableLanguages] valueForKey:@"code"];
+    for (NSString *preferred in NSLocale.preferredLanguages) {
+        NSString *code = [NSLocale localeWithLocaleIdentifier:preferred].languageCode;
+        if ([codes containsObject:code]) return code;
+    }
+    return @"en";
 }
 
 + (void)setCurrentLanguageCode:(NSString *)languageCode {
@@ -24,11 +48,28 @@ static NSString *defaultLanguageCode = @"id";
     [NSUserDefaults.standardUserDefaults synchronize];
 }
 
++ (void)applyLanguageToSystem {
+    // Makes iOS use the app language for layout direction, the Home Screen name and permission
+    // prompts. iOS reads AppleLanguages when the app starts, so main() calls this first.
+    [NSUserDefaults.standardUserDefaults setObject:@[[self currentLanguageCode]] forKey:@"AppleLanguages"];
+}
+
 + (NSArray<NSDictionary *> *)availableLanguages {
     // Each language is listed in its own name, so people can find theirs whatever the current language is.
+    // After Indonesian and English, ordered by number of Muslim speakers.
     return @[
         @{@"code": @"id", @"name": @"Bahasa Indonesia"},
-        @{@"code": @"en", @"name": @"English"}
+        @{@"code": @"en", @"name": @"English"},
+        @{@"code": @"ar", @"name": @"العربية"},
+        @{@"code": @"bn", @"name": @"বাংলা"},
+        @{@"code": @"ur", @"name": @"اردو"},
+        @{@"code": @"fa", @"name": @"فارسی"},
+        @{@"code": @"tr", @"name": @"Türkçe"},
+        @{@"code": @"ha", @"name": @"Hausa"},
+        @{@"code": @"ps", @"name": @"پښتو"},
+        @{@"code": @"uz", @"name": @"Oʻzbekcha"},
+        @{@"code": @"ms", @"name": @"Bahasa Melayu"},
+        @{@"code": @"sw", @"name": @"Kiswahili"}
     ];
 }
 

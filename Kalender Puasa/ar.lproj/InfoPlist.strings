@@ -1,0 +1,6 @@
+/* App name on the Home Screen. */
+"CFBundleDisplayName" = "تقويم الصيام";
+
+/* Permission prompts. iOS shows these in the device language, not the in-app language. */
+"NSCalendarsUsageDescription" = "هذا اختياري. يحتاج تطبيق تقويم الصيام إلى الوصول إلى \"التقويم\" لإضافة مواعيد الصيام.";
+"NSRemindersUsageDescription" = "يحتاج تطبيق تقويم الصيام إلى الوصول إلى \"التذكيرات\" لإضافة مواعيد الصيام.";

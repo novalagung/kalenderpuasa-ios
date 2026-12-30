@@ -1,0 +1,135 @@
+/*
+ Swahili. Must have exactly the keys and placeholders of id.lproj/Localizable.strings.
+*/
+
+/* MARK: Common */
+"common_ok" = "Sawa";
+"common_cancel" = "Ghairi";
+"notification_title" = "Arifa";
+
+/* MARK: Language picker */
+"language_setting_title" = "Lugha / Language";
+"language_setting_message" = "Chagua lugha ya programu";
+"language_restart_title" = "Lugha imesasishwa";
+"language_restart_message" = "Mabadiliko ya lugha yataanza kutumika baada ya kufungua programu upya";
+
+/* MARK: Info screen */
+"info_developed_by" = "Imetengenezwa na:";
+"info_feedback_button" = "Maoni";
+"info_share_button" = "Shiriki";
+"info_copyright_format" = "© %1$d - Kalenda ya Saumu";
+"feedback_email_subject" = "Maoni kuhusu Kalenda ya Saumu";
+"email_sent_message" = "Barua pepe imetumwa!";
+"email_failed_message" = "Imeshindwa kutuma barua pepe!";
+"share_caption" = "Kalenda ya Saumu kwa iPhone na iPad\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
+
+/* MARK: Rate popup */
+"rate_question" = "Je, programu hii ina manufaa?";
+"rate_message" = "Kadiria Kalenda ya Saumu kwenye App Store";
+"rate_yes_button" = "Ndiyo, Kadiria Sasa";
+"rate_no_button" = "Hapana";
+
+/* MARK: Year not available. %1$d is the year. */
+"update_unavailable_title" = "Sasisho la %1$d bado halipatikani";
+"update_unavailable_message" = "Kalenda ya Saumu ya mwaka %1$d bado haipatikani. Programu haiwezi kutumika hadi sasisho lijalo liwe tayari. Tafadhali subiri";
+
+/* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
+"year_gregorian_format" = "%1$d Miladi";
+"year_hijri_range_format" = "%1$@ - %2$@ Hijria";
+"hijri_method_kemenag" = "Kemenag Indonesia";
+"isbat_note" = "(*) Tarehe ni za Kemenag ya Indonesia. 1 Ramadhani, 1 Shawwal na 1 Dhul Hijja zaweza kutofautiana nchini kwenu";
+
+/* MARK: Fasting types, used as legend titles */
+"fasting_category_ramadan" = "Saumu ya Ramadhani";
+"fasting_category_prohibited" = "Haramu Kufunga";
+"fasting_category_arafah" = "Saumu ya Arafa";
+"fasting_category_asyura_tasua" = "Saumu ya Ashura na Tasua";
+"fasting_category_ayyamul_bidh" = "Saumu ya Ayyamul Bidh";
+"fasting_category_monday_thursday" = "Saumu ya Jumatatu na Alhamisi";
+
+/* MARK: Fasting legend */
+"legend_ramadan" = "Saumu ya faradhi wanayofunga Waislamu katika mwezi wa Ramadhani*";
+"legend_prohibited" = "Idd el-Fitr, Idd el-Hajj, na siku za Tashriq (11, 12, 13 Dhul Hijja)";
+"legend_arafah" = "Saumu ya sunna tarehe 9 Dhul Hijja (kwa wasiohiji)*";
+"legend_asyura_tasua" = "Saumu ya sunna tarehe 10 Muharram, bora pamoja na tarehe 9 Muharram";
+"legend_ayyamul_bidh" = "Kufunga siku 3 katikati ya kila mwezi wa Hijria (13, 14, 15)";
+"legend_monday_thursday" = "Kufunga siku za Jumatatu na Alhamisi";
+"legend_other_title" = "Saumu Nyingine za Sunna:";
+"legend_other" = "Kufunga mwezi wa Shaaban, siku za mwanzo za Dhul Hijja, saumu ya Nabii Daudi, na siku 6 za Shawwal";
+
+/* MARK: Fasting messages (date tap, reminder, calendar event)
+ fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
+"fasting_phrase_ramadan" = "Saumu ya Ramadhani ni faradhi";
+"fasting_phrase_prohibited" = "Kufunga ni haramu";
+"fasting_phrase_arafah" = "Saumu ya Arafa ni sunna";
+"fasting_phrase_asyura_tasua" = "Saumu ya Ashura na Tasua ni sunna";
+"fasting_phrase_ayyamul_bidh" = "Saumu ya Ayyamul Bidh ni sunna";
+"fasting_phrase_monday_thursday" = "Saumu ya Jumatatu na Alhamisi ni sunna";
+"haram_reason_idul_fitri" = "Kufunga ni haramu kwa sababu ni siku ya Idd el-Fitr";
+"haram_reason_idul_adha" = "Kufunga ni haramu kwa sababu ni siku ya Idd el-Hajj";
+"haram_reason_tasyrik" = "Kufunga ni haramu kwa sababu ni siku ya Tashriq";
+"fasting_on_date_format" = "%1$@ siku ya %2$@.";
+"notification_message" = "Kikumbusho: %1$@";
+"calendar_event_message" = "%1$@\n\nTafadhali fuata nyakati za Alfajiri na Magharibi za eneo lako ili kujua hasa saumu inapoanza na kuisha";
+
+/* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
+"date_long_format" = "%1$@, %2$d %3$@ %4$d";
+
+/* MARK: Months. Calendar titles show month_* in capitals. */
+"month_january" = "Januari";
+"month_february" = "Februari";
+"month_march" = "Machi";
+"month_april" = "Aprili";
+"month_may" = "Mei";
+"month_june" = "Juni";
+"month_july" = "Julai";
+"month_august" = "Agosti";
+"month_september" = "Septemba";
+"month_october" = "Oktoba";
+"month_november" = "Novemba";
+"month_december" = "Desemba";
+"month_short_january" = "Jan";
+"month_short_february" = "Feb";
+"month_short_march" = "Mac";
+"month_short_april" = "Apr";
+"month_short_may" = "Mei";
+"month_short_june" = "Jun";
+"month_short_july" = "Jul";
+"month_short_august" = "Ago";
+"month_short_september" = "Sep";
+"month_short_october" = "Okt";
+"month_short_november" = "Nov";
+"month_short_december" = "Des";
+
+/* MARK: Days. day_initial_* is the calendar column header (three letters, because most Swahili day names start with "Juma"). */
+"day_sunday" = "Jumapili";
+"day_monday" = "Jumatatu";
+"day_tuesday" = "Jumanne";
+"day_wednesday" = "Jumatano";
+"day_thursday" = "Alhamisi";
+"day_friday" = "Ijumaa";
+"day_saturday" = "Jumamosi";
+"day_initial_sunday" = "Jpi";
+"day_initial_monday" = "Jtt";
+"day_initial_tuesday" = "Jnn";
+"day_initial_wednesday" = "Jtn";
+"day_initial_thursday" = "Alh";
+"day_initial_friday" = "Iju";
+"day_initial_saturday" = "Jms";
+
+/* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
+"hijri_month_muharram" = "Muharram";
+"hijri_month_safar" = "Safar";
+"hijri_month_rabiul_awal" = "Rabiul Awwal";
+"hijri_month_rabiul_akhir" = "Rabiul Akhir";
+"hijri_month_jumadil_awal" = "Jamadul Awwal";
+"hijri_month_jumadil_akhir" = "Jamadul Akhir";
+"hijri_month_rajab" = "Rajab";
+"hijri_month_syaban" = "Shaaban";
+"hijri_month_ramadhan" = "Ramadhani";
+"hijri_month_syawal" = "Shawwal";
+"hijri_month_dzulqadah" = "Dhul Qaada";
+"hijri_month_dzulhijjah" = "Dhul Hijja";
+"hijri_date_format" = "%1$@ %2$@";
+"hijri_date_with_year_format" = "%1$@ %2$@ %3$@ AH";
+"hijri_range_format" = "%1$@ - %2$@";

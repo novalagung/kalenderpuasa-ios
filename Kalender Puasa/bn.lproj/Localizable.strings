@@ -1,0 +1,135 @@
+/*
+ Bengali (Bangladesh, Muslim usage). Must have exactly the keys and placeholders of id.lproj/Localizable.strings.
+*/
+
+/* MARK: Common */
+"common_ok" = "ঠিক আছে";
+"common_cancel" = "বাতিল";
+"notification_title" = "নোটিফিকেশন";
+
+/* MARK: Language picker */
+"language_setting_title" = "ভাষা / Language";
+"language_setting_message" = "অ্যাপের ভাষা বেছে নিন";
+"language_restart_title" = "ভাষা পরিবর্তন হয়েছে";
+"language_restart_message" = "অ্যাপটি আবার চালু করার পর ভাষার পরিবর্তন কার্যকর হবে";
+
+/* MARK: Info screen */
+"info_developed_by" = "তৈরি করেছেন:";
+"info_feedback_button" = "মতামত";
+"info_share_button" = "শেয়ার";
+"info_copyright_format" = "© %1$d - রোজার ক্যালেন্ডার";
+"feedback_email_subject" = "রোজার ক্যালেন্ডার - মতামত";
+"email_sent_message" = "ইমেইল পাঠানো হয়েছে!";
+"email_failed_message" = "ইমেইল পাঠানো যায়নি!";
+"share_caption" = "iPhone ও iPad-এর জন্য রোজার ক্যালেন্ডার\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
+
+/* MARK: Rate popup */
+"rate_question" = "অ্যাপটি কি আপনার কাজে লাগছে?";
+"rate_message" = "App Store-এ রোজার ক্যালেন্ডার অ্যাপকে রেটিং দিন";
+"rate_yes_button" = "হ্যাঁ, এখনই রেটিং দিন";
+"rate_no_button" = "না";
+
+/* MARK: Year not available. %1$d is the year. */
+"update_unavailable_title" = "%1$d সালের আপডেট এখনো আসেনি";
+"update_unavailable_message" = "%1$d সালের রোজার ক্যালেন্ডার এখনো পাওয়া যাচ্ছে না। পরবর্তী আপডেট না আসা পর্যন্ত অ্যাপটি ব্যবহার করা যাবে না। অনুগ্রহ করে অপেক্ষা করুন";
+
+/* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
+"year_gregorian_format" = "%1$d খ্রিস্টাব্দ";
+"year_hijri_range_format" = "%1$@ - %2$@ হিজরি";
+"hijri_method_kemenag" = "Kemenag ইন্দোনেশিয়া";
+"isbat_note" = "(*) তারিখ ইন্দোনেশিয়ার Kemenag অনুযায়ী। আপনার দেশে 1 রমজান, 1 শাওয়াল ও 1 জিলহজ ভিন্ন হতে পারে";
+
+/* MARK: Fasting types, used as legend titles */
+"fasting_category_ramadan" = "রমজানের রোজা";
+"fasting_category_prohibited" = "রোজা রাখা হারাম";
+"fasting_category_arafah" = "আরাফার রোজা";
+"fasting_category_asyura_tasua" = "আশুরা ও তাসুআর রোজা";
+"fasting_category_ayyamul_bidh" = "আইয়ামে বীযের রোজা";
+"fasting_category_monday_thursday" = "সোম ও বৃহস্পতিবারের রোজা";
+
+/* MARK: Fasting legend */
+"legend_ramadan" = "রমজান মাসে মুসলমানদের পালনীয় ফরজ রোজা*";
+"legend_prohibited" = "ঈদুল ফিতর, ঈদুল আজহা ও তাশরিকের দিনগুলো (11, 12, 13 জিলহজ)";
+"legend_arafah" = "9 জিলহজের সুন্নত রোজা (যারা হজ পালন করছেন না তাদের জন্য)*";
+"legend_asyura_tasua" = "10 মহররমের সুন্নত রোজা, সাথে 9 মহররমেও রাখা উত্তম";
+"legend_ayyamul_bidh" = "প্রতি হিজরি মাসের মাঝামাঝি 3 দিনের রোজা (13, 14, 15)";
+"legend_monday_thursday" = "সোমবার ও বৃহস্পতিবারের রোজা";
+"legend_other_title" = "অন্যান্য সুন্নত রোজা:";
+"legend_other" = "শাবান মাসের রোজা, জিলহজের প্রথম দিনগুলোর রোজা, দাউদ (আ.)-এর রোজা ও শাওয়ালের 6 রোজা";
+
+/* MARK: Fasting messages (date tap, reminder, calendar event)
+ fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
+"fasting_phrase_ramadan" = "রমজানের রোজা ফরজ";
+"fasting_phrase_prohibited" = "রোজা রাখা হারাম";
+"fasting_phrase_arafah" = "আরাফার রোজা সুন্নত";
+"fasting_phrase_asyura_tasua" = "আশুরা ও তাসুআর রোজা সুন্নত";
+"fasting_phrase_ayyamul_bidh" = "আইয়ামে বীযের রোজা সুন্নত";
+"fasting_phrase_monday_thursday" = "সোম ও বৃহস্পতিবারের রোজা সুন্নত";
+"haram_reason_idul_fitri" = "ঈদুল ফিতরের দিন হওয়ায় রোজা রাখা হারাম";
+"haram_reason_idul_adha" = "ঈদুল আজহার দিন হওয়ায় রোজা রাখা হারাম";
+"haram_reason_tasyrik" = "তাশরিকের দিন হওয়ায় রোজা রাখা হারাম";
+"fasting_on_date_format" = "%2$@ তারিখে %1$@।";
+"notification_message" = "রিমাইন্ডার: %1$@";
+"calendar_event_message" = "%1$@\n\nরোজা ঠিক কখন শুরু ও শেষ হবে তা জানতে আপনার এলাকার ফজর ও মাগরিবের সময় অনুসরণ করুন";
+
+/* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
+"date_long_format" = "%1$@, %2$d %3$@ %4$d";
+
+/* MARK: Months. Calendar titles show month_* in capitals. Bengali has no common abbreviations, so short forms are the full names. */
+"month_january" = "জানুয়ারি";
+"month_february" = "ফেব্রুয়ারি";
+"month_march" = "মার্চ";
+"month_april" = "এপ্রিল";
+"month_may" = "মে";
+"month_june" = "জুন";
+"month_july" = "জুলাই";
+"month_august" = "আগস্ট";
+"month_september" = "সেপ্টেম্বর";
+"month_october" = "অক্টোবর";
+"month_november" = "নভেম্বর";
+"month_december" = "ডিসেম্বর";
+"month_short_january" = "জানুয়ারি";
+"month_short_february" = "ফেব্রুয়ারি";
+"month_short_march" = "মার্চ";
+"month_short_april" = "এপ্রিল";
+"month_short_may" = "মে";
+"month_short_june" = "জুন";
+"month_short_july" = "জুলাই";
+"month_short_august" = "আগস্ট";
+"month_short_september" = "সেপ্টেম্বর";
+"month_short_october" = "অক্টোবর";
+"month_short_november" = "নভেম্বর";
+"month_short_december" = "ডিসেম্বর";
+
+/* MARK: Days. day_initial_* is the short calendar column header. */
+"day_sunday" = "রবিবার";
+"day_monday" = "সোমবার";
+"day_tuesday" = "মঙ্গলবার";
+"day_wednesday" = "বুধবার";
+"day_thursday" = "বৃহস্পতিবার";
+"day_friday" = "শুক্রবার";
+"day_saturday" = "শনিবার";
+"day_initial_sunday" = "র";
+"day_initial_monday" = "সো";
+"day_initial_tuesday" = "ম";
+"day_initial_wednesday" = "বু";
+"day_initial_thursday" = "বৃ";
+"day_initial_friday" = "শু";
+"day_initial_saturday" = "শ";
+
+/* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
+"hijri_month_muharram" = "মহররম";
+"hijri_month_safar" = "সফর";
+"hijri_month_rabiul_awal" = "রবিউল আউয়াল";
+"hijri_month_rabiul_akhir" = "রবিউস সানি";
+"hijri_month_jumadil_awal" = "জমাদিউল আউয়াল";
+"hijri_month_jumadil_akhir" = "জমাদিউস সানি";
+"hijri_month_rajab" = "রজব";
+"hijri_month_syaban" = "শাবান";
+"hijri_month_ramadhan" = "রমজান";
+"hijri_month_syawal" = "শাওয়াল";
+"hijri_month_dzulqadah" = "জিলকদ";
+"hijri_month_dzulhijjah" = "জিলহজ";
+"hijri_date_format" = "%1$@ %2$@";
+"hijri_date_with_year_format" = "%1$@ %2$@ %3$@ হিজরি";
+"hijri_range_format" = "%1$@ - %2$@";

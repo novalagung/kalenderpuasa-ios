@@ -1,0 +1,135 @@
+/*
+ Pashto (ps). Must have exactly the keys and placeholders of id.lproj/Localizable.strings.
+*/
+
+/* MARK: Common */
+"common_ok" = "سمه ده";
+"common_cancel" = "لغوه";
+"notification_title" = "خبرتیا";
+
+/* MARK: Language picker */
+"language_setting_title" = "ژبه / Language";
+"language_setting_message" = "د اپلیکېشن ژبه وټاکئ";
+"language_restart_title" = "ژبه بدله شوه";
+"language_restart_message" = "د ژبې بدلون به هغه وخت پلي شي چې اپلیکېشن بیا پرانیزئ";
+
+/* MARK: Info screen */
+"info_developed_by" = "جوړونکی:";
+"info_feedback_button" = "نظر او وړاندیز";
+"info_share_button" = "شریکول";
+"info_copyright_format" = "© %1$d - د روژې کلیز";
+"feedback_email_subject" = "د روژې کلیز په اړه نظر";
+"email_sent_message" = "برېښنالیک په بریالیتوب ولېږل شو!";
+"email_failed_message" = "برېښنالیک ونه لېږل شو!";
+"share_caption" = "د iPhone او iPad لپاره د روژې کلیز\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
+
+/* MARK: Rate popup */
+"rate_question" = "آیا دا اپلیکېشن ګټور دی؟";
+"rate_message" = "په App Store کې د روژې کلیز ته نمره ورکړئ";
+"rate_yes_button" = "هو، اوس نمره ورکوم";
+"rate_no_button" = "نه";
+
+/* MARK: Year not available. %1$d is the year. */
+"update_unavailable_title" = "د %1$d کال اپډېټ لا نه دی راغلی";
+"update_unavailable_message" = "د %1$d کال لپاره د روژې کلیز لا تر اوسه نشته. تر راتلونکي اپډېټ پورې اپلیکېشن نه شي کارول کېدای. مهرباني وکړئ انتظار وکړئ";
+
+/* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
+"year_gregorian_format" = "%1$d میلادي";
+"year_hijri_range_format" = "%1$@ - %2$@ هـ ق";
+"hijri_method_kemenag" = "د اندونیزیا د دیني چارو وزارت";
+"isbat_note" = "(*) نېټې د اندونیزیا د Kemenag له مخې دي. د رمضان، شوال او ذوالحجې 1مه ستاسو په هېواد کې توپیر کولای شي";
+
+/* MARK: Fasting types, used as legend titles */
+"fasting_category_ramadan" = "د رمضان روژه";
+"fasting_category_prohibited" = "روژه حرامه ده";
+"fasting_category_arafah" = "د عرفې روژه";
+"fasting_category_asyura_tasua" = "د تاسوعا او عاشورا روژې";
+"fasting_category_ayyamul_bidh" = "د ایام البیض روژې";
+"fasting_category_monday_thursday" = "د دوشنبې او پنجشنبې روژې";
+
+/* MARK: Fasting legend */
+"legend_ramadan" = "هغه فرضه روژه چې مسلمانان یې د رمضان په میاشت کې نیسي*";
+"legend_prohibited" = "کوچنی اختر، لوی اختر او د تشریق ورځې (11، 12 او 13 ذوالحجه)";
+"legend_arafah" = "د 9 ذوالحجې سنت روژه (د هغو لپاره چې حج نه کوي)*";
+"legend_asyura_tasua" = "د 10 محرم سنت روژه، غوره ده چې ورسره د 9 محرم روژه هم ونیول شي";
+"legend_ayyamul_bidh" = "د هرې قمري میاشتې په منځ کې د 3 ورځو روژه (13، 14 او 15)";
+"legend_monday_thursday" = "د دوشنبې او پنجشنبې په ورځو روژه";
+"legend_other_title" = "نورې سنت روژې:";
+"legend_other" = "د شعبان روژې، د ذوالحجې د لومړیو ورځو روژې، د داود روژه او د شوال شپږ روژې";
+
+/* MARK: Fasting messages (date tap, reminder, calendar event)
+ fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
+"fasting_phrase_ramadan" = "د رمضان روژه فرض ده";
+"fasting_phrase_prohibited" = "روژه نیول حرام دي";
+"fasting_phrase_arafah" = "د عرفې روژه سنت ده";
+"fasting_phrase_asyura_tasua" = "د تاسوعا او عاشورا روژې سنت دي";
+"fasting_phrase_ayyamul_bidh" = "د ایام البیض روژې سنت دي";
+"fasting_phrase_monday_thursday" = "د دوشنبې او پنجشنبې روژې سنت دي";
+"haram_reason_idul_fitri" = "روژه نیول حرام دي، ځکه چې د کوچني اختر ورځ ده";
+"haram_reason_idul_adha" = "روژه نیول حرام دي، ځکه چې د لوی اختر ورځ ده";
+"haram_reason_tasyrik" = "روژه نیول حرام دي، ځکه چې د تشریق ورځ ده";
+"fasting_on_date_format" = "%1$@، په %2$@.";
+"notification_message" = "یادونه: %1$@";
+"calendar_event_message" = "%1$@\n\nد روژې د پیل او پای د دقیق وخت لپاره د خپلې سیمې د سهار او ماښام د لمانځه وختونه وګورئ";
+
+/* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
+"date_long_format" = "%1$@ %2$d %3$@ %4$d";
+
+/* MARK: Months. Calendar titles show month_* in capitals. */
+"month_january" = "جنوري";
+"month_february" = "فبروري";
+"month_march" = "مارچ";
+"month_april" = "اپرېل";
+"month_may" = "مۍ";
+"month_june" = "جون";
+"month_july" = "جولای";
+"month_august" = "اګست";
+"month_september" = "سپتمبر";
+"month_october" = "اکتوبر";
+"month_november" = "نومبر";
+"month_december" = "ډسمبر";
+"month_short_january" = "جنوري";
+"month_short_february" = "فبروري";
+"month_short_march" = "مارچ";
+"month_short_april" = "اپرېل";
+"month_short_may" = "مۍ";
+"month_short_june" = "جون";
+"month_short_july" = "جولای";
+"month_short_august" = "اګست";
+"month_short_september" = "سپتمبر";
+"month_short_october" = "اکتوبر";
+"month_short_november" = "نومبر";
+"month_short_december" = "ډسمبر";
+
+/* MARK: Days. day_initial_* is the one-letter calendar column header. */
+"day_sunday" = "یکشنبه";
+"day_monday" = "دوشنبه";
+"day_tuesday" = "سه‌شنبه";
+"day_wednesday" = "چهارشنبه";
+"day_thursday" = "پنجشنبه";
+"day_friday" = "جمعه";
+"day_saturday" = "شنبه";
+"day_initial_sunday" = "ی";
+"day_initial_monday" = "د";
+"day_initial_tuesday" = "س";
+"day_initial_wednesday" = "چ";
+"day_initial_thursday" = "پ";
+"day_initial_friday" = "ج";
+"day_initial_saturday" = "ش";
+
+/* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
+"hijri_month_muharram" = "محرم";
+"hijri_month_safar" = "صفر";
+"hijri_month_rabiul_awal" = "ربیع الاول";
+"hijri_month_rabiul_akhir" = "ربیع الثاني";
+"hijri_month_jumadil_awal" = "جمادی الاولی";
+"hijri_month_jumadil_akhir" = "جمادی الثانیه";
+"hijri_month_rajab" = "رجب";
+"hijri_month_syaban" = "شعبان";
+"hijri_month_ramadhan" = "رمضان";
+"hijri_month_syawal" = "شوال";
+"hijri_month_dzulqadah" = "ذوالقعده";
+"hijri_month_dzulhijjah" = "ذوالحجه";
+"hijri_date_format" = "%1$@ %2$@";
+"hijri_date_with_year_format" = "%1$@ %2$@ %3$@ هـ ق";
+"hijri_range_format" = "%1$@ - %2$@";

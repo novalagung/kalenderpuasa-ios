@@ -37,7 +37,7 @@
 "year_gregorian_format" = "%1$d CE";
 "year_hijri_range_format" = "%1$@ - %2$@ AH";
 "hijri_method_kemenag" = "Kemenag Indonesia";
-"isbat_note" = "(*) The dates of 1 Ramadan, 1 Shawwal and 1 Dhul Hijjah may change, pending the Indonesian government's isbat session";
+"isbat_note" = "(*) Dates follow Indonesia's Kemenag. 1 Ramadan, 1 Shawwal and 1 Dhul Hijjah may differ in your country";
 
 /* MARK: Fasting types, used as legend titles */
 "fasting_category_ramadan" = "Ramadan Fast";

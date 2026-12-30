@@ -1,0 +1,6 @@
+/* App name on the Home Screen ("Fasting Calendar" in Hausa). */
+"CFBundleDisplayName" = "Kalandar Azumi";
+
+/* Permission prompts. iOS shows these in the device language, not the in-app language. */
+"NSCalendarsUsageDescription" = "Wannan na zaɓi ne. Kalandar Azumi tana buƙatar izinin shiga \"Calendar\" don ƙara jadawalin azumi.";
+"NSRemindersUsageDescription" = "Kalandar Azumi tana buƙatar izinin shiga \"Reminders\" don ƙara jadawalin azumi.";

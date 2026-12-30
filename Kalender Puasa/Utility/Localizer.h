@@ -14,6 +14,7 @@
 
 + (NSString *)currentLanguageCode;
 + (void)setCurrentLanguageCode:(NSString *)languageCode;
++ (void)applyLanguageToSystem;
 + (NSArray<NSDictionary *> *)availableLanguages;
 + (NSString *)string:(NSString *)key;
 

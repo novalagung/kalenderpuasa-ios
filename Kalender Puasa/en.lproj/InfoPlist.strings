@@ -1,3 +1,6 @@
+/* App name on the Home Screen. Indonesian and English keep the original brand. */
+"CFBundleDisplayName" = "Kalender Puasa";
+
 /* Permission prompts. iOS shows these in the device language, not the in-app language. */
 "NSCalendarsUsageDescription" = "This is optional. Kalender Puasa needs access to \"Calendar\" to add the fasting schedule.";
 "NSRemindersUsageDescription" = "Kalender Puasa needs access to \"Reminders\" to add the fasting schedule.";

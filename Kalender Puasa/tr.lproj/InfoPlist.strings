@@ -1,0 +1,6 @@
+/* App name on the Home Screen. Turkish uses a translated name meaning "Fasting Calendar". */
+"CFBundleDisplayName" = "Oruç Takvimi";
+
+/* Permission prompts. iOS shows these in the device language, not the in-app language. */
+"NSCalendarsUsageDescription" = "Bu isteğe bağlıdır. Oruç Takvimi, oruç günlerini eklemek için \"Takvim\" erişimine ihtiyaç duyar.";
+"NSRemindersUsageDescription" = "Oruç Takvimi, oruç günlerini eklemek için \"Anımsatıcılar\" erişimine ihtiyaç duyar.";
