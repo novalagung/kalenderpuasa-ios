@@ -77,7 +77,7 @@ static NSString *installDateKey = @"install-date";
     [self setRateStatus:2];
     
     NSURL *url = [NSURL URLWithString:Constant.getItmsUrl];
-    [UIApplication.sharedApplication openURL:url options:nil completionHandler:nil];
+    [UIApplication.sharedApplication openURL:url options:@{} completionHandler:nil];
     
     completion();
 }

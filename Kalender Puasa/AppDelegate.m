@@ -17,7 +17,6 @@
 
 @implementation AppDelegate {
     int spaceToNextFasting;
-    BOOL wasInactive;
     
     EKEventStore *eventStore;
 }
@@ -53,20 +52,6 @@
 
 - (void)applicationDidEnterBackground:(UIApplication *)application {
     
-}
-
-- (void)applicationWillEnterForeground:(UIApplication *)application {
-    wasInactive = YES;
-}
-
-- (void)applicationDidBecomeActive:(UIApplication *)application {
-    wasInactive = NO;
-    
-    @try {
-        [(ViewController *)self.window.rootViewController prepareForCurrentDay];
-    } @catch (NSException *exception) {
-        NSLog(@"error adding current day sign %@", exception);
-    }
 }
 
 - (void)applicationWillTerminate:(UIApplication *)application {
@@ -377,9 +362,6 @@
     }
     
     NSString *message = [NSString stringWithFormat:[Localizer string:@"notification_message"], [nextFasting valueForKey:@"dayName"], [[nextFasting valueForKey:@"day"] intValue], [nextFasting valueForKey:@"monthName"], [Constant getCurrentYear], whatFast];
-    
-    // hack, test notification now
-    date = [[[NSDate alloc] init] dateByAddingTimeInterval:5];
     
     UNUserNotificationCenter *center = [UNUserNotificationCenter currentNotificationCenter];
     

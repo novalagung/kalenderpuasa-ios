@@ -16,7 +16,7 @@
 }
 
 + (int)getCurrentYear {
-    return 2026;
+    return 2027;
 }
 
 + (NSDictionary *)currentMethodData {

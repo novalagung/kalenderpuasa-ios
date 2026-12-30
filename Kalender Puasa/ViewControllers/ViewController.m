@@ -30,7 +30,7 @@ static NSString * const FontAwesomeCalendarIcon = @"\uf073";
 static NSString * const FontAwesomeLanguageIcon = @"\uf1ab";
 static NSString * const FontAwesomeInfoIcon = @"\uf05a";
 
-@interface ViewController ()<UIGestureRecognizerDelegate, UIScrollViewDelegate, MonthPickerDelegate, UIAlertViewDelegate> {
+@interface ViewController ()<UIGestureRecognizerDelegate, UIScrollViewDelegate, MonthPickerDelegate> {
     NSMutableDictionary *_fastings;
     NSArray *_fastingBaseColors;
     NSArray *_fastingBaseColorsForToolbar;
@@ -69,6 +69,7 @@ static NSString * const FontAwesomeInfoIcon = @"\uf05a";
     MonthPickerViewController *_picker;
     
     UIView *currentDay;
+    NSMutableArray<UIView *> *_monthViews;
     
     CGPoint startTapPoint;
     BOOL fromTop;
@@ -108,6 +109,7 @@ static char FastingCategoryKey;
                                      _fastingBaseColors[2],
                                      _fastingBaseColors[3]];
     _fastDateAll = [NSMutableArray array];
+    _monthViews = [NSMutableArray array];
 
     if (![UIDevice isIPad]) {
         [self prepareFastingViewForIphone];
@@ -116,6 +118,7 @@ static char FastingCategoryKey;
     }
     [self layoutLanguageButton];
     [self configureToolbarIconButtons];
+    [self prepareForCurrentDay];
 
     long currentMonthIndex = ([[self getDateComponents] month] - 1);
     if ([UIDevice isIPad]) currentMonthIndex = floor(currentMonthIndex / 4);
@@ -259,13 +262,13 @@ static char FastingCategoryKey;
     
     long year = [[NVDate alloc] initUsingToday].year;
     if (year > [Constant getCurrentYear]) {
-        NSString *alertTitle = [NSString stringWithFormat:[Localizer string:@"update_unavailable_title"], year];
-        NSString *alertMessage = [NSString stringWithFormat:[Localizer string:@"update_unavailable_message"], year];
-        [[[UIAlertView alloc] initWithTitle:alertTitle
-                                    message:alertMessage
-                                   delegate:self
-                          cancelButtonTitle:@"OK"
-                          otherButtonTitles:nil, nil] show];
+        NSString *alertTitle = [NSString stringWithFormat:[Localizer string:@"update_unavailable_title"], (int)year];
+        NSString *alertMessage = [NSString stringWithFormat:[Localizer string:@"update_unavailable_message"], (int)year];
+        UIAlertController *alert = [UIAlertController alertControllerWithTitle:alertTitle message:alertMessage preferredStyle:UIAlertControllerStyleAlert];
+        [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:^(UIAlertAction *action) {
+            exit(0);
+        }]];
+        [self presentViewController:alert animated:YES completion:nil];
     }
 }
     
@@ -773,6 +776,7 @@ static char FastingCategoryKey;
     
     view.tag = [[Constant getMonthsName] indexOfObject:monthName] + 1;
     view.backgroundColor = [UIColor clearColor];
+    [_monthViews addObject:view];
     
     return view;
 }
@@ -924,7 +928,9 @@ static char FastingCategoryKey;
         message = [message stringByReplacingOccurrencesOfString:[NSString stringWithFormat:@"Tanggal %@", [(UILabel *)recognizer.view text]] withString:[NSString stringWithFormat:@"Tanggal %@", [(UILabel *)recognizer.view text]]];
     }
     
-    [[[UIAlertView alloc] initWithTitle:title message:message delegate:nil cancelButtonTitle:@"OK" otherButtonTitles:nil, nil] show];
+    UIAlertController *alert = [UIAlertController alertControllerWithTitle:title message:message preferredStyle:UIAlertControllerStyleAlert];
+    [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil]];
+    [self presentViewController:alert animated:YES completion:nil];
 }
     
 - (NSDateComponents *)getDateComponents {
@@ -1123,11 +1129,11 @@ static char FastingCategoryKey;
         [controller addAction:[UIAlertAction actionWithTitle:title style:UIAlertActionStyleDefault handler:^(UIAlertAction * _Nonnull action) {
             [Localizer setCurrentLanguageCode:languageCode];
             
-            [[[UIAlertView alloc] initWithTitle:[Localizer string:@"language_restart_title"]
-                                        message:[Localizer string:@"language_restart_message"]
-                                       delegate:nil
-                              cancelButtonTitle:@"OK"
-                              otherButtonTitles:nil, nil] show];
+            UIAlertController *restart = [UIAlertController alertControllerWithTitle:[Localizer string:@"language_restart_title"]
+                                                                             message:[Localizer string:@"language_restart_message"]
+                                                                      preferredStyle:UIAlertControllerStyleAlert];
+            [restart addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil]];
+            [self presentViewController:restart animated:YES completion:nil];
         }]];
     }
     
@@ -1202,16 +1208,18 @@ static char FastingCategoryKey;
 #pragma mark - current day
     
 - (void)prepareForCurrentDay {
-    long currentMonth = [[self getDateComponents] month];
-    long currentday   = [[self getDateComponents] day];
+    NSDateComponents *today = [self getDateComponents];
+    long currentday = today.day;
     
-    UIView *currentMonthView;
-    if ([UIDevice isIPad]) {
-        currentMonthView = [[[_calendarScrollView.subviews[currentMonth - 1] subviews].lastObject subviews][0] subviews][0];
-    } else {
-        currentMonthView = [[_calendarScrollView.subviews[(currentMonth - 1) * 4 + 3] subviews][0] subviews][0];
+    if (currentDay) {
+        [currentDay removeFromSuperview];
+    }
+    // Only mark today when this year's calendar is built and shown, e.g. not on the 2027 calendar in late 2026.
+    if (today.year != [Constant getCurrentYear] || _monthViews.count != 12) {
+        return;
     }
     
+    UIView *currentMonthView = _monthViews[today.month - 1];
     UILabel *selectedLabel;
     
     for (int i = 1; i <= currentMonthView.subviews.count; i++) {
@@ -1221,9 +1229,6 @@ static char FastingCategoryKey;
         }
     }
     
-    if (currentDay) {
-        [currentDay removeFromSuperview];
-    }
     if (!selectedLabel) {
         return;
     }
@@ -1246,12 +1251,6 @@ static char FastingCategoryKey;
     [RateHelper rateNow:^{
         self->viewRate.superview.hidden = true;
     }];
-}
-
-#pragma mark - alertView delegate
-
-- (void)alertView:(UIAlertView *)alertView clickedButtonAtIndex:(NSInteger)buttonIndex {
-    exit(0);
 }
 
 @end

@@ -1,0 +1,291 @@
+{
+  "gregorianYear": 2027,
+  "availableMethods": [
+    "kemenag"
+  ],
+  "defaultMethod": "kemenag",
+  "methods": {
+    "kemenag": {
+      "methodNameKey": "hijri_method_kemenag",
+      "hijriYears": [
+        1448,
+        1449
+      ],
+      "months": [
+        {
+          "id": 1,
+          "name": "JANUARI",
+          "nameKey": "month_january",
+          "iname": [
+            "23 Rajab",
+            "23 Sya'ban 1448H"
+          ],
+          "left": 5,
+          "length": 31,
+          "prevhijriyahstart": 21,
+          "hijriyahday1": [
+            9
+          ]
+        },
+        {
+          "id": 2,
+          "name": "FEBRUARI",
+          "nameKey": "month_february",
+          "iname": [
+            "24 Sya'ban",
+            "21 Ramadhan 1448H"
+          ],
+          "left": 1,
+          "length": 28,
+          "hijriyahday1": [
+            8
+          ]
+        },
+        {
+          "id": 3,
+          "name": "MARET",
+          "nameKey": "month_march",
+          "iname": [
+            "22 Ramadhan",
+            "22 Syawal 1448H"
+          ],
+          "left": 1,
+          "length": 31,
+          "hijriyahday1": [
+            10
+          ]
+        },
+        {
+          "id": 4,
+          "name": "APRIL",
+          "nameKey": "month_april",
+          "iname": [
+            "23 Syawal",
+            "23 Dzulqa'dah 1448H"
+          ],
+          "left": 4,
+          "length": 30,
+          "hijriyahday1": [
+            8
+          ]
+        },
+        {
+          "id": 5,
+          "name": "MEI",
+          "nameKey": "month_may",
+          "iname": [
+            "24 Dzulqa'dah",
+            "24 Dzulhijjah 1448H"
+          ],
+          "left": 6,
+          "length": 31,
+          "hijriyahday1": [
+            8
+          ]
+        },
+        {
+          "id": 6,
+          "name": "JUNI",
+          "nameKey": "month_june",
+          "iname": [
+            "25 Dzulhijjah 1448H",
+            "25 Muharram 1449H"
+          ],
+          "left": 2,
+          "length": 30,
+          "hijriyahday1": [
+            6
+          ]
+        },
+        {
+          "id": 7,
+          "name": "JULI",
+          "nameKey": "month_july",
+          "iname": [
+            "26 Muharram",
+            "26 Shafar 1449H"
+          ],
+          "left": 4,
+          "length": 31,
+          "hijriyahday1": [
+            6
+          ]
+        },
+        {
+          "id": 8,
+          "name": "AGUSTUS",
+          "nameKey": "month_august",
+          "iname": [
+            "27 Shafar",
+            "28 Rabi'ul Awal 1449H"
+          ],
+          "left": 0,
+          "length": 31,
+          "hijriyahday1": [
+            4
+          ]
+        },
+        {
+          "id": 9,
+          "name": "SEPTEMBER",
+          "nameKey": "month_september",
+          "iname": [
+            "29 Rabi'ul Awal",
+            "29 Rabi'ul Akhir 1449H"
+          ],
+          "left": 3,
+          "length": 30,
+          "hijriyahday1": [
+            2
+          ]
+        },
+        {
+          "id": 10,
+          "name": "OKTOBER",
+          "nameKey": "month_october",
+          "iname": [
+            "30 Rabi'ul Akhir",
+            "1 Jumadil Akhir 1449H"
+          ],
+          "left": 5,
+          "length": 31,
+          "hijriyahday1": [
+            2,
+            31
+          ]
+        },
+        {
+          "id": 11,
+          "name": "NOVEMBER",
+          "nameKey": "month_november",
+          "iname": [
+            "2 Jumadil Akhir",
+            "1 Rajab 1449H"
+          ],
+          "left": 1,
+          "length": 30,
+          "hijriyahday1": [
+            30
+          ]
+        },
+        {
+          "id": 12,
+          "name": "DESEMBER",
+          "nameKey": "month_december",
+          "iname": [
+            "2 Rajab",
+            "3 Sya'ban 1449H"
+          ],
+          "left": 3,
+          "length": 31,
+          "hijriyahday1": [
+            29
+          ]
+        }
+      ],
+      "fastingDates": [
+        {
+          "id": "ramadan",
+          "category": "Puasa Ramadhan",
+          "categoryKey": "fasting_category_ramadan",
+          "month": {
+            "FEBRUARI": [
+              8,
+              28
+            ],
+            "MARET": [
+              1,
+              9
+            ]
+          }
+        },
+        {
+          "id": "prohibited_fasting",
+          "category": "Haram Berpuasa",
+          "categoryKey": "fasting_category_prohibited",
+          "month": {
+            "MARET": {
+              "10": "haram_reason_idul_fitri"
+            },
+            "MEI": {
+              "17": "haram_reason_idul_adha",
+              "18": "haram_reason_tasyrik",
+              "19": "haram_reason_tasyrik",
+              "20": "haram_reason_tasyrik"
+            }
+          }
+        },
+        {
+          "id": "arafah",
+          "category": "Puasa Arafah",
+          "categoryKey": "fasting_category_arafah",
+          "month": {
+            "MEI": 16
+          }
+        },
+        {
+          "id": "asyura_tasua",
+          "category": "Puasa Asyura & Tasu'a",
+          "categoryKey": "fasting_category_asyura_tasua",
+          "month": {
+            "JUNI": [
+              14,
+              15
+            ]
+          }
+        },
+        {
+          "id": "ayyamul_bidh",
+          "category": "Puasa Ayyamul Bidh",
+          "categoryKey": "fasting_category_ayyamul_bidh",
+          "month": {
+            "JANUARI": [
+              21,
+              23
+            ],
+            "MARET": [
+              22,
+              24
+            ],
+            "APRIL": [
+              20,
+              22
+            ],
+            "MEI": [
+              21,
+              22
+            ],
+            "JUNI": [
+              18,
+              20
+            ],
+            "JULI": [
+              18,
+              20
+            ],
+            "AGUSTUS": [
+              16,
+              18
+            ],
+            "SEPTEMBER": [
+              14,
+              16
+            ],
+            "OKTOBER": [
+              14,
+              16
+            ],
+            "NOVEMBER": [
+              12,
+              14
+            ],
+            "DESEMBER": [
+              12,
+              14
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

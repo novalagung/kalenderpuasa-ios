@@ -2,35 +2,203 @@
 //  Kalender_PuasaTests.m
 //  Kalender PuasaTests
 //
-//  Created by user210438 on 12/14/21.
+//  Checks the yearly data in Constant.m against rules that hold every year,
+//  so a typo in next year's update fails here instead of on users' phones.
 //
 
 #import <XCTest/XCTest.h>
+#import "../Kalender Puasa/Model/Constant.h"
 
 @interface Kalender_PuasaTests : XCTestCase
-
 @end
 
 @implementation Kalender_PuasaTests
 
-- (void)setUp {
-    // Put setup code here. This method is called before the invocation of each test method in the class.
+#pragma mark - helpers
+
++ (NSArray<NSString *> *)hijriMonths {
+    return @[@"Muharram", @"Shafar", @"Rabi'ul Awal", @"Rabi'ul Akhir", @"Jumadil Awal", @"Jumadil Akhir",
+             @"Rajab", @"Sya'ban", @"Ramadhan", @"Syawal", @"Dzulqa'dah", @"Dzulhijjah"];
 }
 
-- (void)tearDown {
-    // Put teardown code here. This method is called after the invocation of each test method in the class.
+// "23 Sya'ban 1448H" -> day 23, month "Sya'ban"
+- (void)parseHijriLabel:(NSString *)label day:(int *)day month:(NSString **)month {
+    NSMutableArray *parts = [[label componentsSeparatedByString:@" "] mutableCopy];
+    *day = [parts.firstObject intValue];
+    [parts removeObjectAtIndex:0];
+    if ([parts.lastObject hasSuffix:@"H"]) [parts removeLastObject];
+    *month = [parts componentsJoinedByString:@" "];
 }
 
-- (void)testExample {
-    // This is an example of a functional test case.
-    // Use XCTAssert and related functions to verify your tests produce the correct results.
+// Days of a month marked for one fasting type, read the same way ViewController reads them:
+// a number is one day, a 2-element array is an inclusive range, a longer array is a list of days.
+- (NSSet<NSNumber *> *)daysFor:(NSString *)fastingName inMonth:(NSString *)monthName {
+    id options = [Constant getFastingDates][fastingName][@"month"][monthName];
+    NSMutableSet *days = [NSMutableSet set];
+    if (!options) return days;
+    if ([options isKindOfClass:[NSDictionary class]]) {
+        // day -> reason key, e.g. {"10": "haram_reason_idul_fitri"}
+        for (NSString *d in options) [days addObject:@(d.intValue)];
+    } else if ([options isKindOfClass:[NSArray class]]) {
+        NSArray *list = options;
+        if (list.count > 2) {
+            for (NSNumber *d in list) [days addObject:@(d.intValue)];
+        } else if (list.count == 2) {
+            for (int d = [list[0] intValue]; d <= [list[1] intValue]; d++) [days addObject:@(d)];
+        }
+    } else {
+        [days addObject:@([options intValue])];
+    }
+    return days;
 }
 
-- (void)testPerformanceExample {
-    // This is an example of a performance test case.
-    [self measureBlock:^{
-        // Put the code you want to measure the time of here.
-    }];
+// Walks every day of the year and returns, per month, an array of @{ day, hday, hmonth }.
+// The Hijri date starts from January's label and advances by one each day, resetting to 1
+// on the days listed in "hijriyahday1".
+- (NSDictionary<NSString *, NSArray *> *)hijriDatesByMonth {
+    NSArray *hijriMonths = [Kalender_PuasaTests hijriMonths];
+    NSDictionary *mapping = [Constant getMonthsMapping];
+
+    int hday; NSString *hmonthName;
+    [self parseHijriLabel:mapping[@"JANUARI"][@"iname"][0] day:&hday month:&hmonthName];
+    NSUInteger hmonth = [hijriMonths indexOfObject:hmonthName];
+    XCTAssertNotEqual(hmonth, NSNotFound, @"Unknown Hijri month in January label: %@", hmonthName);
+    hday -= 1;
+
+    NSMutableDictionary *result = [NSMutableDictionary dictionary];
+    for (NSString *monthName in [Constant getMonthsName]) {
+        NSDictionary *month = mapping[monthName];
+        NSArray *day1s = month[@"hijriyahday1"];
+        NSMutableArray *days = [NSMutableArray array];
+        for (int d = 1; d <= [month[@"length"] intValue]; d++) {
+            if ([day1s containsObject:@(d)]) {
+                XCTAssertTrue(hday == 29 || hday == 30, @"%@ %d: Hijri month before it has %d days", monthName, d, hday);
+                hday = 1;
+                hmonth = (hmonth + 1) % 12;
+            } else {
+                hday += 1;
+            }
+            [days addObject:@{@"day": @(d), @"hday": @(hday), @"hmonth": hijriMonths[hmonth]}];
+        }
+        result[monthName] = days;
+    }
+    return result;
+}
+
+#pragma mark - tests
+
+- (void)testMonthsStartOnTheRightWeekdayAndHaveTheRightLength {
+    NSCalendar *gregorian = [[NSCalendar alloc] initWithCalendarIdentifier:NSCalendarIdentifierGregorian];
+    NSArray *monthNames = [Constant getMonthsName];
+    XCTAssertEqual(monthNames.count, 12);
+
+    for (NSUInteger i = 0; i < monthNames.count; i++) {
+        NSDictionary *month = [Constant getMonthsMapping][monthNames[i]];
+        XCTAssertNotNil(month, @"No data for %@", monthNames[i]);
+
+        NSDateComponents *c = [NSDateComponents new];
+        c.year = [Constant getCurrentYear];
+        c.month = i + 1;
+        c.day = 1;
+        NSDate *first = [gregorian dateFromComponents:c];
+        long weekdayFromSunday = [gregorian component:NSCalendarUnitWeekday fromDate:first] - 1;
+        NSUInteger length = [gregorian rangeOfUnit:NSCalendarUnitDay inUnit:NSCalendarUnitMonth forDate:first].length;
+
+        XCTAssertEqual([month[@"left"] intValue], weekdayFromSunday, @"%@ starts on the wrong weekday", monthNames[i]);
+        XCTAssertEqual([month[@"length"] intValue], (int)length, @"%@ has the wrong number of days", monthNames[i]);
+    }
+}
+
+- (void)testHijriLabelsMatchTheDayByDayHijriDates {
+    NSDictionary *dates = [self hijriDatesByMonth];
+    for (NSString *monthName in [Constant getMonthsName]) {
+        NSArray *labels = [Constant getMonthsMapping][monthName][@"iname"];
+        NSArray *days = dates[monthName];
+        NSDictionary *first = days.firstObject, *last = days.lastObject;
+
+        int day; NSString *hmonth;
+        [self parseHijriLabel:labels.firstObject day:&day month:&hmonth];
+        XCTAssertEqual(day, [first[@"hday"] intValue], @"%@ start label %@", monthName, labels.firstObject);
+        XCTAssertEqualObjects(hmonth, first[@"hmonth"], @"%@ start label %@", monthName, labels.firstObject);
+
+        [self parseHijriLabel:labels.lastObject day:&day month:&hmonth];
+        XCTAssertEqual(day, [last[@"hday"] intValue], @"%@ end label %@", monthName, labels.lastObject);
+        XCTAssertEqualObjects(hmonth, last[@"hmonth"], @"%@ end label %@", monthName, labels.lastObject);
+    }
+}
+
+- (void)testFastingDataIsReadableByTheApp {
+    NSDictionary *mapping = [Constant getMonthsMapping];
+    NSDictionary *fastings = [Constant getFastingDates];
+    for (NSString *name in fastings) {
+        XCTAssertNotEqual([[Constant getFastingNames] indexOfObject:name], NSNotFound, @"%@ has no name entry", name);
+        NSDictionary *months = fastings[name][@"month"];
+        for (NSString *monthName in months) {
+            XCTAssertNotNil(mapping[monthName], @"%@ uses unknown month %@", name, monthName);
+            id options = months[monthName];
+            if ([options isKindOfClass:[NSArray class]]) {
+                // ViewController reads element 0 and 1, so a 1-element array would crash.
+                XCTAssertGreaterThanOrEqual([options count], 2, @"%@ %@", name, monthName);
+            }
+            for (NSNumber *d in [self daysFor:name inMonth:monthName]) {
+                XCTAssertTrue(d.intValue >= 1 && d.intValue <= [mapping[monthName][@"length"] intValue], @"%@ %@ day %@", name, monthName, d);
+            }
+        }
+    }
+}
+
+- (void)testFastingDaysFollowTheHijriCalendar {
+    NSDictionary *dates = [self hijriDatesByMonth];
+    int ramadhanDays = 0, arafahDays = 0, asyuraDays = 0, idulFitriDays = 0;
+
+    for (NSString *monthName in [Constant getMonthsName]) {
+        NSSet *ramadhan = [self daysFor:@"Puasa Ramadhan" inMonth:monthName];
+        NSSet *haram = [self daysFor:@"Haram Berpuasa" inMonth:monthName];
+        NSSet *arafah = [self daysFor:@"Puasa Arafah" inMonth:monthName];
+        NSSet *asyura = [self daysFor:@"Puasa Asyura & Tasu'a" inMonth:monthName];
+        NSSet *bidh = [self daysFor:@"Puasa Ayyamul Bidh" inMonth:monthName];
+
+        for (NSDictionary *date in dates[monthName]) {
+            NSNumber *d = date[@"day"];
+            int hday = [date[@"hday"] intValue];
+            NSString *hmonth = date[@"hmonth"];
+            NSString *where = [NSString stringWithFormat:@"%@ %@ (%d %@)", d, monthName, hday, hmonth];
+
+            BOOL isRamadhan = [hmonth isEqualToString:@"Ramadhan"];
+            BOOL isIdulFitri = [hmonth isEqualToString:@"Syawal"] && hday == 1;
+            BOOL isIdulAdhaOrTasyrik = [hmonth isEqualToString:@"Dzulhijjah"] && hday >= 10 && hday <= 13;
+            BOOL isArafah = [hmonth isEqualToString:@"Dzulhijjah"] && hday == 9;
+            BOOL isAsyuraTasua = [hmonth isEqualToString:@"Muharram"] && (hday == 9 || hday == 10);
+            BOOL isBidh = hday >= 13 && hday <= 15 && !isRamadhan && !isIdulAdhaOrTasyrik;
+
+            XCTAssertEqual([ramadhan containsObject:d], isRamadhan, @"Ramadhan mismatch on %@", where);
+            XCTAssertEqual([haram containsObject:d], isIdulFitri || isIdulAdhaOrTasyrik, @"Haram mismatch on %@", where);
+            id haramOptions = [Constant getFastingDates][@"Haram Berpuasa"][@"month"][monthName];
+            if ([haramOptions isKindOfClass:[NSDictionary class]] && [haram containsObject:d]) {
+                NSString *expected = isIdulFitri ? @"haram_reason_idul_fitri" : (hday == 10 ? @"haram_reason_idul_adha" : @"haram_reason_tasyrik");
+                XCTAssertEqualObjects(haramOptions[d.stringValue], expected, @"Haram reason mismatch on %@", where);
+            }
+            XCTAssertEqual([arafah containsObject:d], isArafah, @"Arafah mismatch on %@", where);
+            XCTAssertEqual([asyura containsObject:d], isAsyuraTasua, @"Asyura/Tasu'a mismatch on %@", where);
+            XCTAssertEqual([bidh containsObject:d], isBidh, @"Ayyamul Bidh mismatch on %@", where);
+
+            ramadhanDays += isRamadhan;
+            arafahDays += isArafah;
+            asyuraDays += isAsyuraTasua;
+            idulFitriDays += isIdulFitri;
+        }
+    }
+
+    XCTAssertTrue(ramadhanDays == 29 || ramadhanDays == 30, @"Ramadhan has %d days", ramadhanDays);
+    XCTAssertEqual(arafahDays, 1);
+    XCTAssertEqual(asyuraDays, 2);
+    XCTAssertEqual(idulFitriDays, 1);
+}
+
+- (void)testHijriYearsFollowEachOther {
+    NSArray *years = [Constant getYearsHijriyah];
+    XCTAssertEqual(years.count, 2);
+    XCTAssertEqual([years[1] intValue], [years[0] intValue] + 1);
 }
 
 @end

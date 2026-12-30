@@ -20,8 +20,6 @@
     IBOutlet UILabel *_authorLabel;
     IBOutlet UILabel *_author;
     IBOutlet UILabel *_copyright;
-    
-    UIPopoverController *_popover;
 }
 
 @end
@@ -83,13 +81,10 @@
     
     UIActivityViewController *sharer = [[UIActivityViewController alloc] initWithActivityItems:@[image, caption] applicationActivities:nil];
     
-    if (UIDevice.currentDevice.userInterfaceIdiom == UIUserInterfaceIdiomPhone) {
-        [self presentViewController:sharer animated:YES completion:nil];
-    } else {
-        CGRect rect = CGRectMake(self.view.frame.size.width/2, self.view.frame.size.width/2, 100, 100);
-         _popover = [[UIPopoverController alloc] initWithContentViewController:sharer];
-        [_popover presentPopoverFromRect:rect inView:self.view permittedArrowDirections:UIPopoverArrowDirectionAny animated:YES];
-    }
+    // On iPad the share sheet is a popover anchored to the share button; on iPhone this is ignored.
+    sharer.popoverPresentationController.sourceView = _btnShare;
+    sharer.popoverPresentationController.sourceRect = _btnShare.bounds;
+    [self presentViewController:sharer animated:YES completion:nil];
 }
 
 - (IBAction)doFeedback:(id)sender {
@@ -126,9 +121,12 @@
             break;
     }
     
-    if (message) [[[UIAlertView alloc] initWithTitle:[Localizer string:@"notification_title"] message:message delegate:nil cancelButtonTitle:@"OK" otherButtonTitles:nil, nil] show];
-    
-    [self dismissViewControllerAnimated:YES completion:NULL];
+    [self dismissViewControllerAnimated:YES completion:^{
+        if (!message) return;
+        UIAlertController *alert = [UIAlertController alertControllerWithTitle:[Localizer string:@"notification_title"] message:message preferredStyle:UIAlertControllerStyleAlert];
+        [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil]];
+        [self presentViewController:alert animated:YES completion:nil];
+    }];
 }
 
 @end
