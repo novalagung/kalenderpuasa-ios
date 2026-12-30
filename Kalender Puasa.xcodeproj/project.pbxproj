@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		C4192FA62FE3B18D00291FF3 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = F1REBA5E2F5E0003004DEA4F /* FirebaseAnalytics */; };
 		C4192FA72FE3B18D00291FF3 /* NVDate in Frameworks */ = {isa = PBXBuildFile; productRef = F1REBA5E2F5E0004004DEA4F /* NVDate */; };
+		C4C8FB1C2FCB23F400D793AB /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = F1CR4SH2F5E0003004DEA4F /* FirebaseCrashlytics */; };
 		F109A7EA2768619B009EC0CF /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F109A7E92768619B009EC0CF /* AppDelegate.m */; };
 		F109A7F52768619C009EC0CF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F109A7F42768619C009EC0CF /* Assets.xcassets */; };
 		F109A7F82768619C009EC0CF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F109A7F62768619C009EC0CF /* LaunchScreen.storyboard */; };
@@ -164,6 +165,7 @@
 			files = (
 				C4192FA72FE3B18D00291FF3 /* NVDate in Frameworks */,
 				C4192FA62FE3B18D00291FF3 /* FirebaseAnalytics in Frameworks */,
+				C4C8FB1C2FCB23F400D793AB /* FirebaseCrashlytics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -351,6 +353,7 @@
 				F109A7E12768619B009EC0CF /* Sources */,
 				F109A7E22768619B009EC0CF /* Frameworks */,
 				F109A7E32768619B009EC0CF /* Resources */,
+				F1CR4SH2F5E0005004DEA4F /* Upload Crashlytics dSYMs */,
 			);
 			buildRules = (
 			);
@@ -359,6 +362,7 @@
 			name = "Kalender Puasa";
 			packageProductDependencies = (
 				F1REBA5E2F5E0003004DEA4F /* FirebaseAnalytics */,
+				F1CR4SH2F5E0003004DEA4F /* FirebaseCrashlytics */,
 				F1REBA5E2F5E0004004DEA4F /* NVDate */,
 			);
 			productName = "Kalender Puasa";
@@ -511,6 +515,33 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		F1CR4SH2F5E0005004DEA4F /* Upload Crashlytics dSYMs */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist",
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist",
+				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)",
+			);
+			name = "Upload Crashlytics dSYMs";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+			shellPath = /bin/sh;
+			shellScript = "\"${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run\" -gsp \"${PROJECT_DIR}/Kalender Puasa/GoogleService-Info.plist\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		F109A7E12768619B009EC0CF /* Sources */ = {
@@ -952,6 +983,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		F1CR4SH2F5E0003004DEA4F /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F1REBA5E2F5E0001004DEA4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
 		F1REBA5E2F5E0003004DEA4F /* FirebaseAnalytics */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = F1REBA5E2F5E0001004DEA4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
