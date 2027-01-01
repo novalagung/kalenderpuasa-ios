@@ -1,6 +1,6 @@
 # Kalender Puasa App
 
-Source code aplikasi ios Kalender Puasa. Tersedia **gratis** di AppStore untuk iPhone, iPad, Mac, dan Apple Vision.
+Source code of the Kalender Puasa (fasting calendar) app. Available for free on the App Store for iPhone, iPad, Mac and Apple Vision, and on Google Play for Android.
 
 <table>
   <tr>
@@ -24,55 +24,108 @@ Source code aplikasi ios Kalender Puasa. Tersedia **gratis** di AppStore untuk i
   </tr>
 </table>
 
-> _Aplikasi Kalender Puasa pertama kali dirilis di tahun 2013 dan di-_maintain_ hingga sekarang. Source code menggunakan **Objective-C**._
+- iOS App: https://apps.apple.com/app/id796222919
+- Android App: https://play.google.com/store/apps/details?id=com.novalagung.kalenderpuasa
+- Website: https://kalenderpuasa.novalagung.com
 
-## AppStore Link
+## Highlights & Features
 
-https://apps.apple.com/app/id796222919
+Kalender Puasa shows the fasting schedule for the whole year, including:
 
-## Kelebihan & Fitur
+- Monday & Thursday fasting
+- Ayyamul Bidh fasting
+- Ramadan fasting ℹ️
+- Ashura and Tasu'a fasting
+- Arafah fasting
+- Days when fasting is prohibited ℹ️
 
-Aplikasi Kalender Puasa berisi jadwal puasa dalam setahun, meliputi:
+Features:
 
-- Puasa Senin & Kamis
-- Puasa Ayyamul Bidh
-- Puasa Ramadhan ℹ️
-- Puasa Asyura dan Tasu'a
-- Puasa Arafah
-- Haram Berpuasa ℹ️
+- A notification that reminds you of the next fasting day, the day before
+- Integration with the calendar app on iOS, macOS & Android
+- Compatible with every kind of *Apple device* running iOS 15.0, iPadOS 15.0, macOS 10.15 or visionOS 1.0 and later
+- Also available for Android 7.0 and later
 
-Fitur:
+Notes ℹ️ :
 
-- Notifikasi yang akan selalu mengingatkan pengguna mengenai puasa terdekat di hari esok
-- Integrasi dengan aplikasi kalender iOS & MacOS
-- Kompatibel dengan semua jenis *Apple devices* dengan minimal versi iOS 15.0, iPadOS 15.0, macOS 10.15, dan visionOS 1.0
+- The Hijri calendar and the fasting schedule follow the Indonesian Hijri Calendar published by [Kemenag (Bimas Islam)](https://bimasislam.kemenag.go.id/)
+- The Hijri dates of Ramadan, Shawwal and Dhu al-Hijjah can change after Kemenag's isbat session. If they do, we update the app as soon as possible
+- The Hijri calendar and fasting schedule for the next year are released at the end of each year (or every few months)
 
-Catatan ℹ️ :
+## Phone Preview
 
-- Kalender hijriyah dan jadwal puasa sesuai dengan data Kalender Hijriyah Indonesia rilisan [Kemenag (Bimas Islam)](https://bimasislam.kemenag.go.id/)
-- Penanggalan hijriyah bulan Ramadhan, Syawal, dan Dzulhijjah bisa saja berubah sesuai hasil sidang isbat Kemenag. Dan jika ada perubahan, maka akan kami update secepatnya
-- Untuk kalender hijriyah dan jadwal puasa puasa tahun selanjutnya akan ada update di tiap akhir tahun (atau rutin tiap beberapa bulan)
-
-## iPhone Preview
-
-| ![](resources/Screenshots/5/preview%201%20-%20front.jpg) | ![](resources/Screenshots/5/preview%202%20-%20category.jpg) | ![](resources/Screenshots/5/preview%203%20-%20notification.jpg) | ![](resources/Screenshots/5/preview%204%20-%20calendar.jpg) |
+| ![](ios/resources/Screenshots/5/preview%201%20-%20front.jpg) | ![](ios/resources/Screenshots/5/preview%202%20-%20category.jpg) | ![](ios/resources/Screenshots/5/preview%203%20-%20notification.jpg) | ![](ios/resources/Screenshots/5/preview%204%20-%20calendar.jpg) |
 |-|-|-|-|
 
-## iPad Preview
+## Tab/iPad Preview
 
-| ![](resources/Screenshots/ipad/preview%201%20-%20front.jpg) | ![](resources/Screenshots/ipad/preview%202%20-%20category.jpg) | ![](resources/Screenshots/ipad/preview%203%20-%20calendar.jpg) |
+| ![](ios/resources/Screenshots/ipad/preview%201%20-%20front.jpg) | ![](ios/resources/Screenshots/ipad/preview%202%20-%20category.jpg) | ![](ios/resources/Screenshots/ipad/preview%203%20-%20calendar.jpg) |
 |-|-|-|
 
 ## Mac Preview
 
-| ![](resources/Screenshots/mac/preview%201%20-%20front.png) | ![](resources/Screenshots/mac/preview%202%20-%20category.png) |
+| ![](ios/resources/Screenshots/mac/preview%201%20-%20front.png) | ![](ios/resources/Screenshots/mac/preview%202%20-%20category.png) |
 |-|-|
 
-## Lisensi
+## Source Code Structure
 
-CC BY-NC-SA 4.0
+| Folder | Contents | Stack |
+| --- | --- | --- |
+| [`ios/`](ios) | The iPhone, iPad, Mac and Apple Vision app | Objective-C, UIKit, Swift Package Manager |
+| [`react-native/`](react-native) | The Android app | React Native, TypeScript |
+| [`website/`](website) | The [kalenderpuasa.novalagung.com](https://kalenderpuasa.novalagung.com) website | Static HTML, Cloudflare Workers |
+| [`ios/resources/Sources`](ios/resources/Sources) | Kemenag's Hijri calendar PDF for each year, the source of all the data | |
+
+Each folder's README covers how to build and test it, and how its code is organized.
+
+## Running Locally
+
+Both apps use Firebase (Analytics, plus Crashlytics on iOS). The Firebase config files aren't in the repo, so create a free project in the [Firebase console](https://console.firebase.google.com/) for your own builds.
+
+**iOS** (Xcode 26 or later):
+
+1. Put `GoogleService-Info.plist` in `ios/Kalender Puasa/`.
+2. Open `ios/Kalender Puasa.xcodeproj`, pick the **Kalender Puasa** scheme, then Run. Swift Package Manager resolves the dependencies automatically.
+
+**Android** (Node.js 22.11+, JDK 17, Android SDK 36):
+
+```sh
+# put google-services.json in react-native/android/app/ first
+cd react-native
+npm install
+npm start        # Metro, in a separate terminal
+npm run android
+```
+
+**Website**:
+
+```sh
+cd website
+npx wrangler dev
+```
+
+## Yearly Data Update
+
+The calendar data is entered by hand from the Kemenag PDF, and each part keeps its own copy:
+
+| Part | Data file |
+| --- | --- |
+| iOS | `ios/Kalender Puasa/Model/Constant.m` |
+| Android | `react-native/src/constants.ts` |
+| Website | `website/public/assets/calendar-<year>.js`, generated by `website/scripts/build-calendar-data.py` |
+
+The full steps are in [ios/README.md](ios/README.md#yearly-update) and [website/README.md](website/README.md#yearly-update). Every date is checked against the PDF before release, and the unit tests in `ios/Kalender PuasaTests` must pass.
+
+## Contributing
+
+Bug reports and pull requests are welcome. If you find a wrong date, open an issue with the date, what the app shows, and your source. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+Never commit Firebase files, keystores or passwords; they're all gitignored. Report security issues by email, as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+[CC BY-NC-SA 4.0](LICENSE): you may use and adapt it for non-commercial purposes, with credit, under the same license.
 
 ## Author
 
-- [Abdul Rokhman As Syukur](https://linktr.ee/anasyukr)
 - [Noval Agung Prayogo](https://novalagung.com)

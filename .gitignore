@@ -20,4 +20,4 @@ DerivedData
 *.ipa
 
 .env
-Kalender\ Puasa/GoogleService-Info.plist
+ios/Kalender\ Puasa/GoogleService-Info.plist

@@ -1,0 +1,16 @@
+export const Images = {
+  left: require('../../assets/images/left.png'),
+  leftActive: require('../../assets/images/left-active.png'),
+  right: require('../../assets/images/right.png'),
+  rightActive: require('../../assets/images/right-active.png'),
+  date: require('../../assets/images/date.png'),
+  dateActive: require('../../assets/images/date-active.png'),
+  info: require('../../assets/images/info.png'),
+  infoActive: require('../../assets/images/info-active.png'),
+  book: require('../../assets/images/book.png'),
+  bookActive: require('../../assets/images/book-active.png'),
+  cover: require('../../assets/images/cover.png'),
+  motif: require('../../assets/images/motif.png'),
+  pull: require('../../assets/images/pull.png'),
+  logo: require('../../assets/images/logo.png'),
+};
