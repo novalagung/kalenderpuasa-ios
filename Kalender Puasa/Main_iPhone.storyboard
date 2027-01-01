@@ -107,7 +107,7 @@
                                 </connections>
                             </button>
                             <button opaque="NO" alpha="0.80000000000000004" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Bsb-Up-cNL">
-                                <rect key="frame" x="225" y="378" width="30" height="40"/>
+                                <rect key="frame" x="228" y="378" width="30" height="40"/>
                                 <constraints>
                                     <constraint firstAttribute="width" constant="30" id="8Dx-Am-Jak"/>
                                     <constraint firstAttribute="height" constant="40" id="Sgc-1O-dYL"/>
@@ -625,7 +625,7 @@
                         <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <constraints>
                             <constraint firstItem="CAT-aQ-kbc" firstAttribute="leading" secondItem="kh9-bI-dsS" secondAttribute="leading" id="6y8-Ky-mzg"/>
-                            <constraint firstItem="Bsb-Up-cNL" firstAttribute="leading" secondItem="agU-FH-h0V" secondAttribute="trailing" constant="9" id="75g-th-35m"/>
+                            <constraint firstItem="Bsb-Up-cNL" firstAttribute="leading" secondItem="agU-FH-h0V" secondAttribute="trailing" constant="12" id="75g-th-35m"/>
                             <constraint firstAttribute="bottom" secondItem="bWx-8i-xiD" secondAttribute="bottom" constant="150" id="7vY-uT-W7m"/>
                             <constraint firstAttribute="trailing" secondItem="bWx-8i-xiD" secondAttribute="trailing" constant="21" id="8Va-vq-F0k"/>
                             <constraint firstAttribute="bottom" secondItem="AEp-JH-D7e" secondAttribute="bottom" id="9NX-2a-qVt"/>
@@ -633,7 +633,7 @@
                             <constraint firstItem="Bsb-Up-cNL" firstAttribute="centerY" secondItem="bWx-8i-xiD" secondAttribute="centerY" id="F7T-xG-O96"/>
                             <constraint firstItem="CAT-aQ-kbc" firstAttribute="top" secondItem="kh9-bI-dsS" secondAttribute="top" id="J6w-JD-aae"/>
                             <constraint firstItem="agU-FH-h0V" firstAttribute="centerY" secondItem="bWx-8i-xiD" secondAttribute="centerY" id="K7X-xE-Eb2"/>
-                            <constraint firstItem="bWx-8i-xiD" firstAttribute="leading" secondItem="Bsb-Up-cNL" secondAttribute="trailing" constant="14" id="Kvv-5A-iD6"/>
+                            <constraint firstItem="bWx-8i-xiD" firstAttribute="leading" secondItem="Bsb-Up-cNL" secondAttribute="trailing" constant="11" id="Kvv-5A-iD6"/>
                             <constraint firstItem="CAT-aQ-kbc" firstAttribute="leading" secondItem="kh9-bI-dsS" secondAttribute="leading" id="Rbs-DC-CF3"/>
                             <constraint firstAttribute="trailing" secondItem="AEp-JH-D7e" secondAttribute="trailing" id="UiX-ba-Iob"/>
                             <constraint firstAttribute="trailing" secondItem="CAT-aQ-kbc" secondAttribute="trailing" id="Wpp-d0-qF6"/>

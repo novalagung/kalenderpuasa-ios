@@ -4,7 +4,7 @@
 
 /* MARK: Common */
 "common_ok" = "ٹھیک ہے";
-"common_cancel" = "منسوخ";
+"common_cancel" = "منسوخ کریں";
 "notification_title" = "اطلاع";
 
 /* MARK: Language picker */
@@ -30,14 +30,14 @@
 "rate_no_button" = "نہیں";
 
 /* MARK: Year not available. %1$d is the year. */
-"update_unavailable_title" = "%1$d کی اپڈیٹ ابھی دستیاب نہیں";
-"update_unavailable_message" = "سال %1$d کے لیے روزہ کیلنڈر ابھی دستیاب نہیں۔ اگلی اپڈیٹ آنے تک ایپ استعمال نہیں کی جا سکتی۔ براہ کرم انتظار کریں";
+"update_unavailable_title" = "%1$d کی اپ ڈیٹ ابھی دستیاب نہیں";
+"update_unavailable_message" = "سال %1$d کے لیے روزہ کیلنڈر ابھی دستیاب نہیں۔ اگلی اپ ڈیٹ آنے تک ایپ استعمال نہیں کی جا سکتی۔ براہ کرم انتظار کریں۔";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
-"year_gregorian_format" = "%1$d عیسوی";
-"year_hijri_range_format" = "%1$@ - %2$@ ہجری";
+"year_gregorian_format" = "%1$dء";
+"year_hijri_range_format" = "%1$@ - %2$@ھ";
 "hijri_method_kemenag" = "Kemenag انڈونیشیا";
-"isbat_note" = "(*) تاریخیں بمطابق Kemenag انڈونیشیا۔ یکم رمضان، شوال و ذوالحجہ آپ کے ملک میں مختلف ہو سکتی ہیں";
+"isbat_note" = "(*) تاریخیں انڈونیشی وزارتِ مذہبی امور کے مطابق ہیں۔ یکم رمضان، شوال و ذوالحجہ آپ کے ملک میں مختلف ہو سکتی ہیں";
 
 /* MARK: Fasting types, used as legend titles */
 "fasting_category_ramadan" = "رمضان کے روزے";
@@ -51,11 +51,11 @@
 "legend_ramadan" = "فرض روزے جو مسلمان ماہِ رمضان میں رکھتے ہیں*";
 "legend_prohibited" = "عید الفطر، عید الاضحیٰ اور ایامِ تشریق (11، 12، 13 ذوالحجہ)";
 "legend_arafah" = "9 ذوالحجہ کا مسنون روزہ (حج نہ کرنے والوں کے لیے)*";
-"legend_asyura_tasua" = "10 محرم کا مسنون روزہ، بہتر ہے کہ ساتھ 9 محرم کا روزہ بھی رکھیں";
-"legend_ayyamul_bidh" = "ہر ہجری مہینے کے وسط میں 3 دن کے روزے (13، 14، 15)";
+"legend_asyura_tasua" = "10 محرم کا مسنون روزہ، بہتر ہے کہ اس کے ساتھ 9 محرم کا روزہ بھی رکھا جائے";
+"legend_ayyamul_bidh" = "ہر قمری مہینے کے وسط میں تین دن کے روزے (13، 14، 15)";
 "legend_monday_thursday" = "پیر اور جمعرات کے دن روزہ رکھنا";
 "legend_other_title" = "دیگر مسنون روزے:";
-"legend_other" = "شعبان کے روزے، ذوالحجہ کے ابتدائی دنوں کے روزے، صومِ داؤد، اور شوال کے 6 روزے";
+"legend_other" = "شعبان کے روزے، ذوالحجہ کے ابتدائی دنوں کے روزے، صومِ داؤد اور شوال کے چھ روزے";
 
 /* MARK: Fasting messages (date tap, reminder, calendar event)
  fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
@@ -70,7 +70,7 @@
 "haram_reason_tasyrik" = "ایامِ تشریق کی وجہ سے روزہ رکھنا حرام ہے";
 "fasting_on_date_format" = "%2$@ کو %1$@۔";
 "notification_message" = "یاد دہانی: %1$@";
-"calendar_event_message" = "%1$@\n\nروزے کے آغاز اور اختتام کا درست وقت جاننے کے لیے براہ کرم اپنے مقامی فجر اور مغرب کے اوقات کی پیروی کریں";
+"calendar_event_message" = "%1$@\n\nروزے کے آغاز اور اختتام کا درست وقت جاننے کے لیے براہ کرم اپنے علاقے کے فجر اور مغرب کے اوقات دیکھیں۔";
 
 /* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
 "date_long_format" = "%1$@، %2$d %3$@ %4$d";
@@ -109,13 +109,13 @@
 "day_thursday" = "جمعرات";
 "day_friday" = "جمعہ";
 "day_saturday" = "ہفتہ";
-"day_initial_sunday" = "ات";
-"day_initial_monday" = "پی";
-"day_initial_tuesday" = "من";
-"day_initial_wednesday" = "بد";
-"day_initial_thursday" = "جر";
-"day_initial_friday" = "جم";
-"day_initial_saturday" = "ہف";
+"day_initial_sunday" = "اتوار";
+"day_initial_monday" = "پیر";
+"day_initial_tuesday" = "منگل";
+"day_initial_wednesday" = "بدھ";
+"day_initial_thursday" = "جمعرات";
+"day_initial_friday" = "جمعہ";
+"day_initial_saturday" = "ہفتہ";
 
 /* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
 "hijri_month_muharram" = "محرم";

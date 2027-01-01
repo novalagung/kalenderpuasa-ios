@@ -446,6 +446,13 @@ static char FastDateKey;
         title.minimumScaleFactor = .5;
         title.textColor = currentColor;
         title.font = [UIFont fontWithName:@"Lato-Black" size:42];
+        // iOS draws Urdu in Nastaliq, whose letters rise far above the line. This label sits
+        // 10pt below the scroll view's clipped top, so make the title smaller and draw it lower.
+        if ([[Localizer currentLanguageCode] isEqualToString:@"ur"]) {
+            title.attributedText = [[NSAttributedString alloc] initWithString:title.text
+                                                                   attributes:@{ NSFontAttributeName : [title.font fontWithSize:28],
+                                                                                 NSBaselineOffsetAttributeName : @(-3) }];
+        }
         if ([self isLatinText:title.text]) {
             title.attributedText = [[NSAttributedString alloc] initWithString:title.text
                                                                    attributes:@{ NSKernAttributeName : @(2.8) }];

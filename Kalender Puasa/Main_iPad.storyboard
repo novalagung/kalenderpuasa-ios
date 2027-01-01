@@ -65,7 +65,7 @@
                                         </constraints>
                                     </view>
                                     <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="uue-wH-DqR">
-                                        <rect key="frame" x="542" y="54" width="35" height="35"/>
+                                        <rect key="frame" x="633" y="54" width="35" height="35"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="35" id="2gG-3d-vEX"/>
                                             <constraint firstAttribute="height" constant="35" id="RXx-9F-6Wx"/>
@@ -142,7 +142,7 @@
                                         </connections>
                                     </button>
                                     <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="cmT-6X-rci">
-                                        <rect key="frame" x="636" y="52" width="30" height="40"/>
+                                        <rect key="frame" x="680" y="52" width="30" height="40"/>
                                         <state key="normal">
                                             <attributedString key="attributedTitle">
                                                 <fragment content="">
@@ -176,7 +176,7 @@
                                         </connections>
                                     </button>
                                     <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="FyX-3v-i8U">
-                                        <rect key="frame" x="678" y="53" width="30" height="40"/>
+                                        <rect key="frame" x="721" y="53" width="30" height="40"/>
                                         <state key="normal">
                                             <attributedString key="attributedTitle">
                                                 <fragment content="">
@@ -306,7 +306,7 @@
                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <constraints>
                                     <constraint firstItem="uue-wH-DqR" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="54" id="34q-9i-gOl"/>
-                                    <constraint firstItem="uue-wH-DqR" firstAttribute="leading" secondItem="aLX-dn-ial" secondAttribute="trailing" constant="12" id="3Eh-RD-Hdt"/>
+                                    <constraint firstItem="uue-wH-DqR" firstAttribute="leading" secondItem="aLX-dn-ial" secondAttribute="trailing" constant="9" id="3Eh-RD-Hdt"/>
                                     <constraint firstAttribute="height" constant="954" id="4Va-8H-ghr"/>
                                     <constraint firstItem="cmT-6X-rci" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="52" id="BUG-TE-DLM"/>
                                     <constraint firstItem="aLX-dn-ial" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="54" id="BWI-L1-igj"/>
@@ -317,7 +317,7 @@
                                     <constraint firstItem="aLX-dn-ial" firstAttribute="leading" secondItem="vTD-Wu-7I5" secondAttribute="trailing" constant="80" id="fQH-Mq-n7d"/>
                                     <constraint firstItem="vTD-Wu-7I5" firstAttribute="centerX" secondItem="xnR-0c-hxP" secondAttribute="centerX" id="kaT-Mc-hJb"/>
                                     <constraint firstAttribute="width" constant="744" id="oYY-nr-MYt"/>
-                                    <constraint firstItem="FyX-3v-i8U" firstAttribute="leading" secondItem="cmT-6X-rci" secondAttribute="trailing" constant="12" id="sKw-zQ-z8p"/>
+                                    <constraint firstItem="FyX-3v-i8U" firstAttribute="leading" secondItem="cmT-6X-rci" secondAttribute="trailing" constant="11" id="sKw-zQ-z8p"/>
                                     <constraint firstItem="0gj-ng-KpE" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="50" id="xHx-NV-S6g"/>
                                 </constraints>
                             </view>

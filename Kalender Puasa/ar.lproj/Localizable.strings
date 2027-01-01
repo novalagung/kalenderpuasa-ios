@@ -31,13 +31,13 @@
 
 /* MARK: Year not available. %1$d is the year. */
 "update_unavailable_title" = "تحديث عام %1$d غير متاح بعد";
-"update_unavailable_message" = "تقويم الصيام لعام %1$d غير متاح بعد. لا يمكن استخدام التطبيق حتى صدور التحديث القادم. يُرجى الانتظار";
+"update_unavailable_message" = "تقويم الصيام لعام %1$d غير متاح بعد. لا يمكن استخدام التطبيق حتى صدور التحديث القادم. يُرجى الانتظار.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
 "year_gregorian_format" = "%1$d م";
 "year_hijri_range_format" = "%1$@ - %2$@ هـ";
-"hijri_method_kemenag" = "Kemenag إندونيسيا";
-"isbat_note" = "(*) التواريخ وفق Kemenag إندونيسيا. وقد يختلف 1 رمضان و1 شوال و1 ذي الحجة في بلدك";
+"hijri_method_kemenag" = "وزارة الشؤون الدينية الإندونيسية";
+"isbat_note" = "(*) التواريخ وفق وزارة الشؤون الدينية الإندونيسية، وقد يختلف أول رمضان وشوال وذي الحجة في بلدك";
 
 /* MARK: Fasting types, used as legend titles */
 "fasting_category_ramadan" = "صيام رمضان";
@@ -51,8 +51,8 @@
 "legend_ramadan" = "الصيام المفروض على المسلمين في شهر رمضان*";
 "legend_prohibited" = "عيد الفطر وعيد الأضحى وأيام التشريق (11 و12 و13 من ذي الحجة)";
 "legend_arafah" = "صيام مسنون يوم 9 من ذي الحجة (لغير الحاج)*";
-"legend_asyura_tasua" = "صيام مسنون يوم 10 من محرم، ويُستحب أن يُصام معه يوم 9";
-"legend_ayyamul_bidh" = "صيام 3 أيام في منتصف كل شهر هجري (13 و14 و15)";
+"legend_asyura_tasua" = "صيام مسنون يوم 10 من محرم، ويُستحب أن يُصام معه التاسع";
+"legend_ayyamul_bidh" = "صيام ثلاثة أيام من منتصف كل شهر هجري (13 و14 و15)";
 "legend_monday_thursday" = "صيام يومي الاثنين والخميس";
 "legend_other_title" = "ومن الصيام المسنون أيضًا:";
 "legend_other" = "الصيام في شعبان، وفي أوائل ذي الحجة، وصيام داود، وصيام الست من شوال";
@@ -65,15 +65,15 @@
 "fasting_phrase_asyura_tasua" = "يُسنّ صيام تاسوعاء وعاشوراء";
 "fasting_phrase_ayyamul_bidh" = "يُسنّ صيام الأيام البيض";
 "fasting_phrase_monday_thursday" = "يُسنّ صيام الاثنين والخميس";
-"haram_reason_idul_fitri" = "يحرم الصيام لأنه يوم عيد الفطر";
-"haram_reason_idul_adha" = "يحرم الصيام لأنه يوم عيد الأضحى";
+"haram_reason_idul_fitri" = "يحرم الصيام لأنه عيد الفطر";
+"haram_reason_idul_adha" = "يحرم الصيام لأنه عيد الأضحى";
 "haram_reason_tasyrik" = "يحرم الصيام لأنه من أيام التشريق";
 "fasting_on_date_format" = "%1$@، وذلك يوم %2$@.";
 "notification_message" = "تذكير: %1$@";
-"calendar_event_message" = "%1$@\n\nيُرجى اتباع مواعيد الفجر والمغرب المحلية في منطقتك لمعرفة وقت بدء الصيام وانتهائه بدقة";
+"calendar_event_message" = "%1$@\n\nيُرجى اتباع مواقيت الفجر والمغرب في منطقتك لمعرفة وقت بدء الصيام وانتهائه بدقة.";
 
 /* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
-"date_long_format" = "%1$@، %2$d %3$@ %4$d";
+"date_long_format" = "%1$@ %2$d %3$@ %4$d";
 
 /* MARK: Months. Calendar titles show month_* in capitals. */
 "month_january" = "يناير";
@@ -128,8 +128,8 @@
 "hijri_month_syaban" = "شعبان";
 "hijri_month_ramadhan" = "رمضان";
 "hijri_month_syawal" = "شوال";
-"hijri_month_dzulqadah" = "ذو القعدة";
-"hijri_month_dzulhijjah" = "ذو الحجة";
+"hijri_month_dzulqadah" = "ذي القعدة";
+"hijri_month_dzulhijjah" = "ذي الحجة";
 "hijri_date_format" = "%1$@ %2$@";
 "hijri_date_with_year_format" = "%1$@ %2$@ %3$@ هـ";
 "hijri_range_format" = "%1$@ - %2$@";

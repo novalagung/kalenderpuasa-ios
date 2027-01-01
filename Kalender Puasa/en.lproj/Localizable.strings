@@ -20,7 +20,7 @@
 "info_copyright_format" = "© %1$d - Kalender Puasa";
 "feedback_email_subject" = "Kalender Puasa Feedback";
 "email_sent_message" = "Email sent successfully!";
-"email_failed_message" = "Could not send the email!";
+"email_failed_message" = "Couldn't send the email.";
 "share_caption" = "Kalender Puasa for iPhone & iPad\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
 
 /* MARK: Rate popup */
@@ -31,7 +31,7 @@
 
 /* MARK: Year not available. %1$d is the year. */
 "update_unavailable_title" = "The %1$d update is not available yet";
-"update_unavailable_message" = "Kalender Puasa for %1$d is not available yet. The app cannot be used until the next update is ready. Please wait";
+"update_unavailable_message" = "Kalender Puasa for %1$d is not available yet. The app cannot be used until the next update is ready. Please wait.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
 "year_gregorian_format" = "%1$d CE";
@@ -43,7 +43,7 @@
 "fasting_category_ramadan" = "Ramadan Fast";
 "fasting_category_prohibited" = "Fasting Prohibited";
 "fasting_category_arafah" = "Arafah Fast";
-"fasting_category_asyura_tasua" = "Ashura & Tasua Fasts";
+"fasting_category_asyura_tasua" = "Ashura & Tasu'a Fasts";
 "fasting_category_ayyamul_bidh" = "Ayyam al-Bid Fast";
 "fasting_category_monday_thursday" = "Monday & Thursday Fasts";
 
@@ -55,13 +55,13 @@
 "legend_ayyamul_bidh" = "Fasting 3 days in the middle of each Hijri month (13, 14, 15)";
 "legend_monday_thursday" = "Fasting on Mondays and Thursdays";
 "legend_other_title" = "Other Sunnah Fasts:";
-"legend_other" = "Fasting in Sha'ban, in the first days of Dhul Hijjah, the fast of Dawud, & 6 days in Shawwal";
+"legend_other" = "Fasting in Sha'ban, in the first days of Dhul Hijjah, the fast of Dawud, and six days of Shawwal";
 
 /* MARK: Fasting messages (date tap, reminder, calendar event) */
 "fasting_phrase_ramadan" = "The Ramadan fast is obligatory";
 "fasting_phrase_prohibited" = "Fasting is prohibited";
 "fasting_phrase_arafah" = "The Arafah fast is Sunnah";
-"fasting_phrase_asyura_tasua" = "The Ashura & Tasua fasts are Sunnah";
+"fasting_phrase_asyura_tasua" = "The Ashura & Tasu'a fasts are Sunnah";
 "fasting_phrase_ayyamul_bidh" = "The Ayyam al-Bid fast is Sunnah";
 "fasting_phrase_monday_thursday" = "The Monday & Thursday fast is Sunnah";
 "haram_reason_idul_fitri" = "Fasting is prohibited because it is Eid al-Fitr";
@@ -69,7 +69,7 @@
 "haram_reason_tasyrik" = "Fasting is prohibited because it is a day of Tashreeq";
 "fasting_on_date_format" = "%1$@ on %2$@.";
 "notification_message" = "Reminder: %1$@";
-"calendar_event_message" = "%1$@\n\nPlease follow your local Fajr and Maghrib times to know exactly when the fast starts and ends";
+"calendar_event_message" = "%1$@\n\nPlease follow your local Fajr and Maghrib times to know exactly when the fast starts and ends.";
 
 /* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
 "date_long_format" = "%1$@, %3$@ %2$d, %4$d";

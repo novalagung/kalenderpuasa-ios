@@ -31,13 +31,13 @@
 
 /* MARK: Year not available. %1$d is the year. */
 "update_unavailable_title" = "د %1$d کال اپډېټ لا نه دی راغلی";
-"update_unavailable_message" = "د %1$d کال لپاره د روژې کلیز لا تر اوسه نشته. تر راتلونکي اپډېټ پورې اپلیکېشن نه شي کارول کېدای. مهرباني وکړئ انتظار وکړئ";
+"update_unavailable_message" = "د %1$d کال لپاره د روژې کلیز لا تر اوسه نشته. تر راتلونکي اپډېټ پورې اپلیکېشن نه شي کارول کېدای. مهرباني وکړئ انتظار وکړئ.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
 "year_gregorian_format" = "%1$d میلادي";
 "year_hijri_range_format" = "%1$@ - %2$@ هـ ق";
 "hijri_method_kemenag" = "د اندونیزیا د دیني چارو وزارت";
-"isbat_note" = "(*) نېټې د اندونیزیا د Kemenag له مخې دي. د رمضان، شوال او ذوالحجې 1مه ستاسو په هېواد کې توپیر کولای شي";
+"isbat_note" = "(*) نېټې د اندونیزیا د دیني چارو وزارت له مخې دي. د رمضان، شوال او ذوالحجې 1مه ستاسو په هېواد کې توپیر کولای شي";
 
 /* MARK: Fasting types, used as legend titles */
 "fasting_category_ramadan" = "د رمضان روژه";
@@ -68,9 +68,9 @@
 "haram_reason_idul_fitri" = "روژه نیول حرام دي، ځکه چې د کوچني اختر ورځ ده";
 "haram_reason_idul_adha" = "روژه نیول حرام دي، ځکه چې د لوی اختر ورځ ده";
 "haram_reason_tasyrik" = "روژه نیول حرام دي، ځکه چې د تشریق ورځ ده";
-"fasting_on_date_format" = "%1$@، په %2$@.";
+"fasting_on_date_format" = "%1$@ (%2$@).";
 "notification_message" = "یادونه: %1$@";
-"calendar_event_message" = "%1$@\n\nد روژې د پیل او پای د دقیق وخت لپاره د خپلې سیمې د سهار او ماښام د لمانځه وختونه وګورئ";
+"calendar_event_message" = "%1$@\n\nد روژې د پیل او پای د دقیق وخت لپاره د خپلې سیمې د سهار او ماښام د لمانځه وختونه وګورئ.";
 
 /* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
 "date_long_format" = "%1$@ %2$d %3$@ %4$d";
@@ -122,8 +122,8 @@
 "hijri_month_safar" = "صفر";
 "hijri_month_rabiul_awal" = "ربیع الاول";
 "hijri_month_rabiul_akhir" = "ربیع الثاني";
-"hijri_month_jumadil_awal" = "جمادی الاولی";
-"hijri_month_jumadil_akhir" = "جمادی الثانیه";
+"hijri_month_jumadil_awal" = "جمادی الاول";
+"hijri_month_jumadil_akhir" = "جمادی الثاني";
 "hijri_month_rajab" = "رجب";
 "hijri_month_syaban" = "شعبان";
 "hijri_month_ramadhan" = "رمضان";

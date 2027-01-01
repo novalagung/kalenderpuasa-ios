@@ -2,5 +2,5 @@
 "CFBundleDisplayName" = "Kalendar Puasa";
 
 /* Permission prompts. iOS shows these in the device language, not the in-app language. */
-"NSCalendarsUsageDescription" = "Ini pilihan. Kalendar Puasa memerlukan akses ke \"Kalendar\" untuk menambah jadual puasa.";
-"NSRemindersUsageDescription" = "Kalendar Puasa memerlukan akses ke \"Peringatan\" untuk menambah jadual puasa.";
+"NSCalendarsUsageDescription" = "Akses ini tidak wajib. Kalendar Puasa memerlukan akses kepada \"Kalendar\" untuk menambah jadual puasa.";
+"NSRemindersUsageDescription" = "Kalendar Puasa memerlukan akses kepada \"Peringatan\" untuk menambah jadual puasa.";

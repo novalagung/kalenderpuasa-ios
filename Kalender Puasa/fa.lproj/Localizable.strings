@@ -30,18 +30,18 @@
 "rate_no_button" = "خیر";
 
 /* MARK: Year not available. %1$d is the year. */
-"update_unavailable_title" = "به‌روزرسانی %1$d هنوز در دسترس نیست";
-"update_unavailable_message" = "تقویم روزهٔ سال %1$d هنوز در دسترس نیست. تا آماده شدن به‌روزرسانی بعدی نمی‌توان از برنامه استفاده کرد. لطفاً صبر کنید";
+"update_unavailable_title" = "به‌روزرسانی سال %1$d هنوز در دسترس نیست";
+"update_unavailable_message" = "تقویم روزهٔ سال %1$d هنوز در دسترس نیست. تا آماده شدن به‌روزرسانی بعدی نمی‌توان از برنامه استفاده کرد. لطفاً صبر کنید.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
 "year_gregorian_format" = "%1$d میلادی";
 "year_hijri_range_format" = "%1$@ - %2$@ هجری قمری";
 "hijri_method_kemenag" = "وزارت امور دینی اندونزی";
-"isbat_note" = "(*) تاریخ‌ها طبق Kemenag اندونزی است. اول رمضان، شوال و ذی‌الحجه ممکن است در کشور شما متفاوت باشد";
+"isbat_note" = "(*) تاریخ‌ها طبق وزارت امور دینی اندونزی است. اول رمضان، شوال و ذی‌الحجه ممکن است در کشور شما متفاوت باشد";
 
 /* MARK: Fasting types, used as legend titles */
 "fasting_category_ramadan" = "روزهٔ رمضان";
-"fasting_category_prohibited" = "روزه حرام است";
+"fasting_category_prohibited" = "روزهٔ حرام";
 "fasting_category_arafah" = "روزهٔ عرفه";
 "fasting_category_asyura_tasua" = "روزهٔ تاسوعا و عاشورا";
 "fasting_category_ayyamul_bidh" = "روزهٔ ایام‌البیض";
@@ -50,55 +50,55 @@
 /* MARK: Fasting legend */
 "legend_ramadan" = "روزهٔ واجبی که مسلمانان در ماه رمضان می‌گیرند*";
 "legend_prohibited" = "عید فطر، عید قربان و ایام تشریق (11، 12 و 13 ذی‌الحجه)";
-"legend_arafah" = "روزهٔ مستحب 9 ذی‌الحجه (برای کسانی که در حج نیستند)*";
-"legend_asyura_tasua" = "روزهٔ مستحب 10 محرم، بهتر است همراه با 9 محرم";
+"legend_arafah" = "روزهٔ سنت 9 ذی‌الحجه (برای کسانی که در حج نیستند)*";
+"legend_asyura_tasua" = "روزهٔ سنت 10 محرم، بهتر است همراه با 9 محرم";
 "legend_ayyamul_bidh" = "روزهٔ سه روز در میانهٔ هر ماه قمری (13، 14 و 15)";
 "legend_monday_thursday" = "روزه در روزهای دوشنبه و پنج‌شنبه";
-"legend_other_title" = "دیگر روزه‌های مستحب:";
-"legend_other" = "روزه در ماه شعبان، در دههٔ اول ذی‌الحجه، روزهٔ داوود و شش روز از ماه شوال";
+"legend_other_title" = "دیگر روزه‌های سنت:";
+"legend_other" = "روزه در ماه شعبان، در روزهای نخست ذی‌الحجه، روزهٔ داوود و شش روز از ماه شوال";
 
 /* MARK: Fasting messages (date tap, reminder, calendar event)
  fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
 "fasting_phrase_ramadan" = "روزهٔ رمضان واجب است";
 "fasting_phrase_prohibited" = "روزه گرفتن حرام است";
-"fasting_phrase_arafah" = "روزهٔ عرفه مستحب است";
-"fasting_phrase_asyura_tasua" = "روزهٔ تاسوعا و عاشورا مستحب است";
-"fasting_phrase_ayyamul_bidh" = "روزهٔ ایام‌البیض مستحب است";
-"fasting_phrase_monday_thursday" = "روزهٔ دوشنبه و پنج‌شنبه مستحب است";
-"haram_reason_idul_fitri" = "روزه گرفتن حرام است، چون عید فطر است";
-"haram_reason_idul_adha" = "روزه گرفتن حرام است، چون عید قربان است";
-"haram_reason_tasyrik" = "روزه گرفتن حرام است، چون از ایام تشریق است";
-"fasting_on_date_format" = "%1$@، در روز %2$@.";
+"fasting_phrase_arafah" = "روزهٔ عرفه سنت است";
+"fasting_phrase_asyura_tasua" = "روزهٔ تاسوعا و عاشورا سنت است";
+"fasting_phrase_ayyamul_bidh" = "روزهٔ ایام‌البیض سنت است";
+"fasting_phrase_monday_thursday" = "روزهٔ دوشنبه و پنج‌شنبه سنت است";
+"haram_reason_idul_fitri" = "روزه گرفتن حرام است، زیرا روز عید فطر است";
+"haram_reason_idul_adha" = "روزه گرفتن حرام است، زیرا روز عید قربان است";
+"haram_reason_tasyrik" = "روزه گرفتن حرام است، زیرا از ایام تشریق است";
+"fasting_on_date_format" = "%1$@ (%2$@).";
 "notification_message" = "یادآوری: %1$@";
-"calendar_event_message" = "%1$@\n\nبرای دانستن زمان دقیق شروع و پایان روزه، از اوقات شرعی صبح و مغرب محل خود پیروی کنید";
+"calendar_event_message" = "%1$@\n\nبرای دانستن زمان دقیق شروع و پایان روزه، به زمان اذان صبح و مغرب منطقهٔ خود توجه کنید.";
 
 /* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
 "date_long_format" = "%1$@ %2$d %3$@ %4$d";
 
 /* MARK: Months. Calendar titles show month_* in capitals. */
-"month_january" = "ژانویه";
-"month_february" = "فوریه";
-"month_march" = "مارس";
-"month_april" = "آوریل";
-"month_may" = "مه";
-"month_june" = "ژوئن";
-"month_july" = "ژوئیه";
-"month_august" = "اوت";
-"month_september" = "سپتامبر";
-"month_october" = "اکتبر";
-"month_november" = "نوامبر";
+"month_january" = "جنوری";
+"month_february" = "فبروری";
+"month_march" = "مارچ";
+"month_april" = "اپریل";
+"month_may" = "می";
+"month_june" = "جون";
+"month_july" = "جولای";
+"month_august" = "اگست";
+"month_september" = "سپتمبر";
+"month_october" = "اکتوبر";
+"month_november" = "نومبر";
 "month_december" = "دسامبر";
-"month_short_january" = "ژانویه";
-"month_short_february" = "فوریه";
-"month_short_march" = "مارس";
-"month_short_april" = "آوریل";
-"month_short_may" = "مه";
-"month_short_june" = "ژوئن";
-"month_short_july" = "ژوئیه";
-"month_short_august" = "اوت";
-"month_short_september" = "سپتامبر";
-"month_short_october" = "اکتبر";
-"month_short_november" = "نوامبر";
+"month_short_january" = "جنوری";
+"month_short_february" = "فبروری";
+"month_short_march" = "مارچ";
+"month_short_april" = "اپریل";
+"month_short_may" = "می";
+"month_short_june" = "جون";
+"month_short_july" = "جولای";
+"month_short_august" = "اگست";
+"month_short_september" = "سپتمبر";
+"month_short_october" = "اکتوبر";
+"month_short_november" = "نومبر";
 "month_short_december" = "دسامبر";
 
 /* MARK: Days. day_initial_* is the one-letter calendar column header. */

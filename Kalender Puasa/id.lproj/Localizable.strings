@@ -37,7 +37,7 @@
 
 /* MARK: Year not available. %1$d is the year. */
 "update_unavailable_title" = "Update %1$d belum tersedia";
-"update_unavailable_message" = "Kalender Puasa untuk tahun %1$d belum tersedia. Aplikasi ini tidak bisa digunakan hingga update selanjutnya ready. Silakan tunggu";
+"update_unavailable_message" = "Kalender Puasa untuk tahun %1$d belum tersedia. Aplikasi ini tidak bisa digunakan hingga update selanjutnya dirilis. Silakan tunggu.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
 "year_gregorian_format" = "%1$d Masehi";
@@ -54,7 +54,7 @@
 "fasting_category_monday_thursday" = "Puasa Senin Kamis";
 
 /* MARK: Fasting legend */
-"legend_ramadan" = "Puasa Wajib yang dilaksanakan umat islam pada bulan Ramadhan*";
+"legend_ramadan" = "Puasa wajib yang dilaksanakan umat Islam pada bulan Ramadhan*";
 "legend_prohibited" = "Idul Fitri, Idul Adha, dan hari Tasyrik (11, 12, 13 Dzulhijjah)";
 "legend_arafah" = "Puasa sunnah 9 Dzulhijjah (bagi yang tidak berhaji)*";
 "legend_asyura_tasua" = "Puasa sunnah 10 Muharram dan lebih baik ditambah 9 Muharram";

@@ -20,18 +20,18 @@
 "info_copyright_format" = "© %1$d - Kalendar Puasa";
 "feedback_email_subject" = "Maklum Balas Kalendar Puasa";
 "email_sent_message" = "E-mel berjaya dihantar!";
-"email_failed_message" = "E-mel gagal dihantar!";
+"email_failed_message" = "E-mel gagal dihantar.";
 "share_caption" = "Kalendar Puasa untuk iPhone & iPad\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
 
 /* MARK: Rate popup */
 "rate_question" = "Adakah aplikasi ini bermanfaat?";
-"rate_message" = "Beri penilaian Kalendar Puasa di App Store";
+"rate_message" = "Nilaikan Kalendar Puasa di App Store";
 "rate_yes_button" = "Ya, Nilai Sekarang";
 "rate_no_button" = "Tidak";
 
 /* MARK: Year not available. %1$d is the year. */
 "update_unavailable_title" = "Kemas kini %1$d belum tersedia";
-"update_unavailable_message" = "Kalendar Puasa untuk tahun %1$d belum tersedia. Aplikasi ini tidak boleh digunakan sehingga kemas kini seterusnya sedia. Sila tunggu";
+"update_unavailable_message" = "Kalendar Puasa untuk tahun %1$d belum tersedia. Aplikasi ini tidak boleh digunakan sehingga kemas kini seterusnya tersedia. Sila tunggu.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
 "year_gregorian_format" = "%1$d Masihi";
@@ -48,27 +48,27 @@
 "fasting_category_monday_thursday" = "Puasa Isnin & Khamis";
 
 /* MARK: Fasting legend */
-"legend_ramadan" = "Puasa wajib yang dilaksanakan umat Islam pada bulan Ramadan*";
+"legend_ramadan" = "Puasa wajib yang dilaksanakan oleh umat Islam pada bulan Ramadan*";
 "legend_prohibited" = "Hari Raya Aidilfitri, Aidiladha dan Hari Tasyrik (11, 12, 13 Zulhijjah)";
 "legend_arafah" = "Puasa sunat 9 Zulhijjah (bagi yang tidak menunaikan haji)*";
 "legend_asyura_tasua" = "Puasa sunat 10 Muharam, lebih baik bersama 9 Muharam";
 "legend_ayyamul_bidh" = "Puasa 3 hari di pertengahan setiap bulan Hijrah (13, 14, 15)";
 "legend_monday_thursday" = "Puasa pada hari Isnin dan Khamis";
-"legend_other_title" = "Puasa Sunat Lain:";
-"legend_other" = "Puasa bulan Syaaban, awal Zulhijjah, puasa Nabi Daud, & puasa 6 hari bulan Syawal";
+"legend_other_title" = "Puasa Sunat Lain-lain:";
+"legend_other" = "Puasa bulan Syaaban, awal Zulhijjah, puasa Nabi Daud dan puasa enam Syawal";
 
 /* MARK: Fasting messages (date tap, reminder, calendar event)
  fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
 "fasting_phrase_ramadan" = "Diwajibkan berpuasa Ramadan";
 "fasting_phrase_prohibited" = "Diharamkan berpuasa";
 "fasting_phrase_arafah" = "Disunatkan berpuasa Hari Arafah";
-"fasting_phrase_asyura_tasua" = "Disunatkan berpuasa Asyura & Tasua";
+"fasting_phrase_asyura_tasua" = "Disunatkan berpuasa Asyura dan Tasua";
 "fasting_phrase_ayyamul_bidh" = "Disunatkan berpuasa Hari Putih";
-"fasting_phrase_monday_thursday" = "Disunatkan berpuasa Isnin & Khamis";
+"fasting_phrase_monday_thursday" = "Disunatkan berpuasa Isnin dan Khamis";
 "haram_reason_idul_fitri" = "Diharamkan berpuasa kerana Hari Raya Aidilfitri";
 "haram_reason_idul_adha" = "Diharamkan berpuasa kerana Hari Raya Aidiladha";
 "haram_reason_tasyrik" = "Diharamkan berpuasa kerana Hari Tasyrik";
-"fasting_on_date_format" = "%1$@ pada %2$@.";
+"fasting_on_date_format" = "%1$@ pada hari %2$@.";
 "notification_message" = "Peringatan: %1$@";
 "calendar_event_message" = "%1$@\n\nSila ikut waktu Subuh dan Maghrib tempatan anda untuk mengetahui dengan tepat bila puasa bermula dan berakhir";
 

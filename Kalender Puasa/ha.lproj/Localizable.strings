@@ -11,7 +11,7 @@
 "language_setting_title" = "Harshe / Language";
 "language_setting_message" = "Zaɓi harshen manhajar";
 "language_restart_title" = "An sabunta harshe";
-"language_restart_message" = "Canjin harshe zai fara aiki bayan ka sake buɗe manhajar";
+"language_restart_message" = "Canjin harshe zai fara aiki bayan an sake buɗe manhajar";
 
 /* MARK: Info screen */
 "info_developed_by" = "Mai ƙirƙira:";
@@ -30,8 +30,8 @@
 "rate_no_button" = "A'a";
 
 /* MARK: Year not available. %1$d is the year. */
-"update_unavailable_title" = "Sabuntawar %1$d ba ta samu ba tukuna";
-"update_unavailable_message" = "Kalandar Azumi ta shekarar %1$d ba ta samu ba tukuna. Ba za a iya amfani da manhajar ba sai sabuntawa ta gaba ta kammala. Don Allah a jira";
+"update_unavailable_title" = "Babu sabuntawar %1$d tukuna";
+"update_unavailable_message" = "Babu Kalandar Azumi ta shekarar %1$d tukuna. Ba za a iya amfani da manhajar ba sai sabuntawa ta gaba ta fito. Don Allah a jira.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
 "year_gregorian_format" = "%1$d Miladiyya";
@@ -65,15 +65,15 @@
 "fasting_phrase_asyura_tasua" = "Azumin Ashura da Tasu'a Sunna ne";
 "fasting_phrase_ayyamul_bidh" = "Azumin Ayyamul Bidh Sunna ne";
 "fasting_phrase_monday_thursday" = "Azumin Litinin da Alhamis Sunna ne";
-"haram_reason_idul_fitri" = "Haramun ne a yi azumi saboda ranar Ƙaramar Sallah ce";
-"haram_reason_idul_adha" = "Haramun ne a yi azumi saboda ranar Babbar Sallah ce";
-"haram_reason_tasyrik" = "Haramun ne a yi azumi saboda ranar Tashriƙ ce";
-"fasting_on_date_format" = "%1$@ a ranar %2$@.";
+"haram_reason_idul_fitri" = "Haramun ne a yi azumi saboda Ƙaramar Sallah ce";
+"haram_reason_idul_adha" = "Haramun ne a yi azumi saboda Babbar Sallah ce";
+"haram_reason_tasyrik" = "Haramun ne a yi azumi saboda kwanakin Tashriƙ ne";
+"fasting_on_date_format" = "%1$@, a ranar %2$@.";
 "notification_message" = "Tunatarwa: %1$@";
 "calendar_event_message" = "%1$@\n\nDon Allah ku bi lokacin Asuba da Magariba na yankinku don sanin daidai lokacin da azumi ke farawa da ƙarewa";
 
 /* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
-"date_long_format" = "%1$@, %2$d %3$@, %4$d";
+"date_long_format" = "%1$@, %2$d ga %3$@, %4$d";
 
 /* MARK: Months. Calendar titles show month_* in capitals. */
 "month_january" = "Janairu";
@@ -101,7 +101,7 @@
 "month_short_november" = "Nuw";
 "month_short_december" = "Dis";
 
-/* MARK: Days. day_initial_* is the calendar column header (two letters, because several Hausa day names share a first letter). */
+/* MARK: Days. day_initial_* is the calendar column header (three letters, as iOS abbreviates Hausa day names). */
 "day_sunday" = "Lahadi";
 "day_monday" = "Litinin";
 "day_tuesday" = "Talata";
@@ -109,13 +109,13 @@
 "day_thursday" = "Alhamis";
 "day_friday" = "Jumma'a";
 "day_saturday" = "Asabar";
-"day_initial_sunday" = "Lh";
-"day_initial_monday" = "Lt";
-"day_initial_tuesday" = "Ta";
-"day_initial_wednesday" = "Lr";
-"day_initial_thursday" = "Al";
-"day_initial_friday" = "Ju";
-"day_initial_saturday" = "As";
+"day_initial_sunday" = "Lah";
+"day_initial_monday" = "Lit";
+"day_initial_tuesday" = "Tal";
+"day_initial_wednesday" = "Lar";
+"day_initial_thursday" = "Alh";
+"day_initial_friday" = "Jum";
+"day_initial_saturday" = "Asa";
 
 /* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
 "hijri_month_muharram" = "Muharram";

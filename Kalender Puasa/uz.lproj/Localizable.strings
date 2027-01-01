@@ -12,7 +12,7 @@
 "language_setting_title" = "Til / Language";
 "language_setting_message" = "Ilova tilini tanlang";
 "language_restart_title" = "Til yangilandi";
-"language_restart_message" = "Til oʻzgarishi ilova qayta ochilgandan soʻng kuchga kiradi";
+"language_restart_message" = "Ilovani qayta ochganingizda yangi til qoʻllaniladi";
 
 /* MARK: Info screen */
 "info_developed_by" = "Ishlab chiquvchi:";
@@ -21,7 +21,7 @@
 "info_copyright_format" = "© %1$d - Roʻza taqvimi";
 "feedback_email_subject" = "Roʻza taqvimi: fikr-mulohaza";
 "email_sent_message" = "Xat muvaffaqiyatli yuborildi!";
-"email_failed_message" = "Xatni yuborib boʻlmadi!";
+"email_failed_message" = "Xatni yuborib boʻlmadi.";
 "share_caption" = "iPhone va iPad uchun Roʻza taqvimi\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
 
 /* MARK: Rate popup */
@@ -32,17 +32,17 @@
 
 /* MARK: Year not available. %1$d is the year. */
 "update_unavailable_title" = "%1$d-yil uchun yangilanish hali tayyor emas";
-"update_unavailable_message" = "%1$d-yil uchun Roʻza taqvimi hali tayyor emas. Keyingi yangilanish chiqmaguncha ilovadan foydalanib boʻlmaydi. Iltimos, kuting";
+"update_unavailable_message" = "%1$d-yil uchun Roʻza taqvimi hali tayyor emas. Keyingi yangilanish chiqmaguncha ilovadan foydalanib boʻlmaydi. Iltimos, kuting.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
-"year_gregorian_format" = "%1$d milodiy";
-"year_hijri_range_format" = "%1$@ - %2$@ hijriy";
+"year_gregorian_format" = "Milodiy %1$d";
+"year_hijri_range_format" = "Hijriy %1$@ - %2$@";
 "hijri_method_kemenag" = "Kemenag Indoneziya";
-"isbat_note" = "(*) Sanalar Indoneziya Kemenagi boʻyicha. 1 Ramazon, 1 Shavvol va 1 Zulhijja yurtingizda farq qilishi mumkin";
+"isbat_note" = "(*) Sanalar Indoneziya Kemenagi boʻyicha. 1-Ramazon, 1-Shavvol va 1-Zulhijja yurtingizda farq qilishi mumkin";
 
 /* MARK: Fasting types, used as legend titles */
 "fasting_category_ramadan" = "Ramazon roʻzasi";
-"fasting_category_prohibited" = "Roʻza tutish harom";
+"fasting_category_prohibited" = "Roʻza tutish man etilgan";
 "fasting_category_arafah" = "Arafa roʻzasi";
 "fasting_category_asyura_tasua" = "Ashuro va Tosuo roʻzasi";
 "fasting_category_ayyamul_bidh" = "Ayyomul biyz roʻzasi";
@@ -50,27 +50,27 @@
 
 /* MARK: Fasting legend */
 "legend_ramadan" = "Musulmonlar Ramazon oyida tutadigan farz roʻza*";
-"legend_prohibited" = "Ramazon hayiti, Qurbon hayiti va tashriq kunlari (11, 12, 13 Zulhijja)";
-"legend_arafah" = "9 Zulhijjadagi sunnat roʻza (hajda boʻlmaganlar uchun)*";
-"legend_asyura_tasua" = "10 Muharramdagi sunnat roʻza, uni 9 Muharram bilan birga tutish afzal";
+"legend_prohibited" = "Ramazon hayiti, Qurbon hayiti va tashriq kunlari (11, 12, 13-Zulhijja)";
+"legend_arafah" = "9-Zulhijjadagi sunnat roʻza (hajda boʻlmaganlar uchun)*";
+"legend_asyura_tasua" = "10-Muharramdagi sunnat roʻza, uni 9-Muharram bilan birga tutish afzal";
 "legend_ayyamul_bidh" = "Har hijriy oyning oʻrtasida 3 kun tutiladigan roʻza (13, 14, 15)";
 "legend_monday_thursday" = "Dushanba va payshanba kunlari tutiladigan roʻza";
 "legend_other_title" = "Boshqa sunnat roʻzalar:";
-"legend_other" = "Shaʼbon va Zulhijjaning ilk kunlarida roʻza, Dovud roʻzasi va Shavvolda 6 kun roʻza";
+"legend_other" = "Shaʼbon oyida va Zulhijjaning ilk kunlarida roʻza, Dovud roʻzasi va Shavvolda 6 kun roʻza";
 
 /* MARK: Fasting messages (date tap, reminder, calendar event)
  fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
 "fasting_phrase_ramadan" = "Ramazon roʻzasi farz";
-"fasting_phrase_prohibited" = "Roʻza tutish harom";
+"fasting_phrase_prohibited" = "Roʻza tutish man etilgan";
 "fasting_phrase_arafah" = "Arafa roʻzasi sunnat";
 "fasting_phrase_asyura_tasua" = "Ashuro va Tosuo roʻzasi sunnat";
 "fasting_phrase_ayyamul_bidh" = "Ayyomul biyz roʻzasi sunnat";
 "fasting_phrase_monday_thursday" = "Dushanba va payshanba roʻzasi sunnat";
-"haram_reason_idul_fitri" = "Ramazon hayiti boʻlgani uchun roʻza tutish harom";
-"haram_reason_idul_adha" = "Qurbon hayiti boʻlgani uchun roʻza tutish harom";
-"haram_reason_tasyrik" = "Tashriq kuni boʻlgani uchun roʻza tutish harom";
+"haram_reason_idul_fitri" = "Ramazon hayiti boʻlgani uchun roʻza tutish man etilgan";
+"haram_reason_idul_adha" = "Qurbon hayiti boʻlgani uchun roʻza tutish man etilgan";
+"haram_reason_tasyrik" = "Tashriq kuni boʻlgani uchun roʻza tutish man etilgan";
 "fasting_on_date_format" = "%2$@: %1$@.";
-"notification_message" = "Eslatma: %1$@";
+"notification_message" = "Eslatma - %1$@";
 "calendar_event_message" = "%1$@\n\nRoʻza aniq qachon boshlanib, qachon tugashini bilish uchun oʻz hududingizdagi bomdod va shom vaqtlariga amal qiling";
 
 /* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
@@ -131,6 +131,6 @@
 "hijri_month_syawal" = "Shavvol";
 "hijri_month_dzulqadah" = "Zulqaʼda";
 "hijri_month_dzulhijjah" = "Zulhijja";
-"hijri_date_format" = "%1$@ %2$@";
-"hijri_date_with_year_format" = "%1$@ %2$@ %3$@ h.";
+"hijri_date_format" = "%1$@-%2$@";
+"hijri_date_with_year_format" = "%1$@-%2$@ %3$@ h.";
 "hijri_range_format" = "%1$@ - %2$@";

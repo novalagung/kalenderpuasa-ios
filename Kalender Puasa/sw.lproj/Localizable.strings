@@ -31,13 +31,13 @@
 
 /* MARK: Year not available. %1$d is the year. */
 "update_unavailable_title" = "Sasisho la %1$d bado halipatikani";
-"update_unavailable_message" = "Kalenda ya Saumu ya mwaka %1$d bado haipatikani. Programu haiwezi kutumika hadi sasisho lijalo liwe tayari. Tafadhali subiri";
+"update_unavailable_message" = "Kalenda ya Saumu ya mwaka %1$d bado haipatikani. Programu haiwezi kutumika hadi sasisho lijalo liwe tayari. Tafadhali subiri.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
 "year_gregorian_format" = "%1$d Miladi";
 "year_hijri_range_format" = "%1$@ - %2$@ Hijria";
 "hijri_method_kemenag" = "Kemenag Indonesia";
-"isbat_note" = "(*) Tarehe ni za Kemenag ya Indonesia. 1 Ramadhani, 1 Shawwal na 1 Dhul Hijja zaweza kutofautiana nchini kwenu";
+"isbat_note" = "(*) Tarehe ni za Kemenag ya Indonesia. 1 Ramadhani, 1 Shawwal na 1 Dhul Hijja zinaweza kutofautiana nchini kwako";
 
 /* MARK: Fasting types, used as legend titles */
 "fasting_category_ramadan" = "Saumu ya Ramadhani";
@@ -51,7 +51,7 @@
 "legend_ramadan" = "Saumu ya faradhi wanayofunga Waislamu katika mwezi wa Ramadhani*";
 "legend_prohibited" = "Idd el-Fitr, Idd el-Hajj, na siku za Tashriq (11, 12, 13 Dhul Hijja)";
 "legend_arafah" = "Saumu ya sunna tarehe 9 Dhul Hijja (kwa wasiohiji)*";
-"legend_asyura_tasua" = "Saumu ya sunna tarehe 10 Muharram, bora pamoja na tarehe 9 Muharram";
+"legend_asyura_tasua" = "Saumu ya sunna tarehe 10 Muharram, ni bora pamoja na tarehe 9 Muharram";
 "legend_ayyamul_bidh" = "Kufunga siku 3 katikati ya kila mwezi wa Hijria (13, 14, 15)";
 "legend_monday_thursday" = "Kufunga siku za Jumatatu na Alhamisi";
 "legend_other_title" = "Saumu Nyingine za Sunna:";
@@ -65,10 +65,10 @@
 "fasting_phrase_asyura_tasua" = "Saumu ya Ashura na Tasua ni sunna";
 "fasting_phrase_ayyamul_bidh" = "Saumu ya Ayyamul Bidh ni sunna";
 "fasting_phrase_monday_thursday" = "Saumu ya Jumatatu na Alhamisi ni sunna";
-"haram_reason_idul_fitri" = "Kufunga ni haramu kwa sababu ni siku ya Idd el-Fitr";
-"haram_reason_idul_adha" = "Kufunga ni haramu kwa sababu ni siku ya Idd el-Hajj";
-"haram_reason_tasyrik" = "Kufunga ni haramu kwa sababu ni siku ya Tashriq";
-"fasting_on_date_format" = "%1$@ siku ya %2$@.";
+"haram_reason_idul_fitri" = "Kufunga ni haramu kwa sababu ni Idd el-Fitr";
+"haram_reason_idul_adha" = "Kufunga ni haramu kwa sababu ni Idd el-Hajj";
+"haram_reason_tasyrik" = "Kufunga ni haramu kwa sababu ni mojawapo ya siku za Tashriq";
+"fasting_on_date_format" = "%1$@, siku ya %2$@.";
 "notification_message" = "Kikumbusho: %1$@";
 "calendar_event_message" = "%1$@\n\nTafadhali fuata nyakati za Alfajiri na Magharibi za eneo lako ili kujua hasa saumu inapoanza na kuisha";
 

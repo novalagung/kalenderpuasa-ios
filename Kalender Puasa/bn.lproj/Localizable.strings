@@ -20,7 +20,7 @@
 "info_copyright_format" = "© %1$d - রোজার ক্যালেন্ডার";
 "feedback_email_subject" = "রোজার ক্যালেন্ডার - মতামত";
 "email_sent_message" = "ইমেইল পাঠানো হয়েছে!";
-"email_failed_message" = "ইমেইল পাঠানো যায়নি!";
+"email_failed_message" = "ইমেইল পাঠানো যায়নি।";
 "share_caption" = "iPhone ও iPad-এর জন্য রোজার ক্যালেন্ডার\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
 
 /* MARK: Rate popup */
@@ -31,7 +31,7 @@
 
 /* MARK: Year not available. %1$d is the year. */
 "update_unavailable_title" = "%1$d সালের আপডেট এখনো আসেনি";
-"update_unavailable_message" = "%1$d সালের রোজার ক্যালেন্ডার এখনো পাওয়া যাচ্ছে না। পরবর্তী আপডেট না আসা পর্যন্ত অ্যাপটি ব্যবহার করা যাবে না। অনুগ্রহ করে অপেক্ষা করুন";
+"update_unavailable_message" = "%1$d সালের রোজার ক্যালেন্ডার এখনো পাওয়া যাচ্ছে না। পরবর্তী আপডেট না আসা পর্যন্ত অ্যাপটি ব্যবহার করা যাবে না। অনুগ্রহ করে অপেক্ষা করুন।";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
 "year_gregorian_format" = "%1$d খ্রিস্টাব্দ";
@@ -44,7 +44,7 @@
 "fasting_category_prohibited" = "রোজা রাখা হারাম";
 "fasting_category_arafah" = "আরাফার রোজা";
 "fasting_category_asyura_tasua" = "আশুরা ও তাসুআর রোজা";
-"fasting_category_ayyamul_bidh" = "আইয়ামে বীযের রোজা";
+"fasting_category_ayyamul_bidh" = "আইয়ামে বিজের রোজা";
 "fasting_category_monday_thursday" = "সোম ও বৃহস্পতিবারের রোজা";
 
 /* MARK: Fasting legend */
@@ -63,7 +63,7 @@
 "fasting_phrase_prohibited" = "রোজা রাখা হারাম";
 "fasting_phrase_arafah" = "আরাফার রোজা সুন্নত";
 "fasting_phrase_asyura_tasua" = "আশুরা ও তাসুআর রোজা সুন্নত";
-"fasting_phrase_ayyamul_bidh" = "আইয়ামে বীযের রোজা সুন্নত";
+"fasting_phrase_ayyamul_bidh" = "আইয়ামে বিজের রোজা সুন্নত";
 "fasting_phrase_monday_thursday" = "সোম ও বৃহস্পতিবারের রোজা সুন্নত";
 "haram_reason_idul_fitri" = "ঈদুল ফিতরের দিন হওয়ায় রোজা রাখা হারাম";
 "haram_reason_idul_adha" = "ঈদুল আজহার দিন হওয়ায় রোজা রাখা হারাম";

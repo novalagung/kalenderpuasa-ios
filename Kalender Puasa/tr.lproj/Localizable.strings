@@ -12,16 +12,16 @@
 "language_setting_title" = "Dil / Language";
 "language_setting_message" = "Uygulama dilini seçin";
 "language_restart_title" = "Dil güncellendi";
-"language_restart_message" = "Dil değişikliği, uygulamayı yeniden açtığınızda uygulanacak";
+"language_restart_message" = "Yeni dil, uygulamayı yeniden açtığınızda geçerli olacak";
 
 /* MARK: Info screen */
 "info_developed_by" = "Geliştiren:";
 "info_feedback_button" = "Görüş ve Öneri";
 "info_share_button" = "Paylaş";
 "info_copyright_format" = "© %1$d - Oruç Takvimi";
-"feedback_email_subject" = "Oruç Takvimi Geri Bildirim";
+"feedback_email_subject" = "Oruç Takvimi - Geri Bildirim";
 "email_sent_message" = "E-posta başarıyla gönderildi!";
-"email_failed_message" = "E-posta gönderilemedi!";
+"email_failed_message" = "E-posta gönderilemedi.";
 "share_caption" = "iPhone ve iPad için Oruç Takvimi\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
 
 /* MARK: Rate popup */
@@ -32,46 +32,46 @@
 
 /* MARK: Year not available. %1$d is the year. */
 "update_unavailable_title" = "%1$d güncellemesi henüz hazır değil";
-"update_unavailable_message" = "Oruç Takvimi %1$d yılı için henüz hazır değil. Bir sonraki güncelleme hazır olana kadar uygulama kullanılamaz. Lütfen bekleyin";
+"update_unavailable_message" = "Oruç Takvimi %1$d yılı için henüz hazır değil. Bir sonraki güncelleme hazır olana kadar uygulama kullanılamaz. Lütfen bekleyin.";
 
 /* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
-"year_gregorian_format" = "%1$d Miladi";
-"year_hijri_range_format" = "%1$@ - %2$@ Hicri";
-"hijri_method_kemenag" = "Kemenag Endonezya";
-"isbat_note" = "(*) Tarihler Endonezya Kemenag'a göredir. 1 Ramazan, 1 Şevval ve 1 Zilhicce ülkenizde farklı olabilir";
+"year_gregorian_format" = "Miladi %1$d";
+"year_hijri_range_format" = "Hicri %1$@ - %2$@";
+"hijri_method_kemenag" = "Endonezya Kemenag";
+"isbat_note" = "(*) Tarihler Endonezya Kemenag takvimine göredir. 1 Ramazan, 1 Şevval ve 1 Zilhicce ülkenizde farklı olabilir";
 
 /* MARK: Fasting types, used as legend titles */
 "fasting_category_ramadan" = "Ramazan Orucu";
-"fasting_category_prohibited" = "Oruç Tutmak Haram";
+"fasting_category_prohibited" = "Oruç Tutmak Yasak";
 "fasting_category_arafah" = "Arefe Orucu";
 "fasting_category_asyura_tasua" = "Aşure ve Tasua Orucu";
-"fasting_category_ayyamul_bidh" = "Eyyam-ı Biyz Orucu";
+"fasting_category_ayyamul_bidh" = "Eyyâm-ı Bîz Orucu";
 "fasting_category_monday_thursday" = "Pazartesi ve Perşembe Orucu";
 
 /* MARK: Fasting legend */
 "legend_ramadan" = "Müslümanların Ramazan ayında tuttuğu farz oruç*";
-"legend_prohibited" = "Ramazan Bayramı, Kurban Bayramı ve Teşrik günleri (11, 12, 13 Zilhicce)";
+"legend_prohibited" = "Ramazan Bayramı'nın 1. günü ve Kurban Bayramı'nın 4 günü (10-13 Zilhicce)";
 "legend_arafah" = "9 Zilhicce'de tutulan sünnet oruç (hacda olmayanlar için)*";
-"legend_asyura_tasua" = "10 Muharrem'de sünnet oruç; 9 Muharrem ile birlikte tutulması daha faziletlidir";
+"legend_asyura_tasua" = "10 Muharrem'de tutulan sünnet oruç; 9 Muharrem ile birlikte tutulması daha faziletlidir";
 "legend_ayyamul_bidh" = "Her Hicri ayın ortasında 3 gün tutulan oruç (13, 14, 15)";
 "legend_monday_thursday" = "Pazartesi ve perşembe günleri tutulan oruç";
 "legend_other_title" = "Diğer Sünnet Oruçlar:";
-"legend_other" = "Şaban ayında ve Zilhicce'nin ilk günlerinde oruç, Davud orucu ve Şevval'in 6 günü orucu";
+"legend_other" = "Şaban ayında ve Zilhicce'nin ilk günlerinde oruç, Davud orucu ve Şevval'de 6 gün oruç";
 
 /* MARK: Fasting messages (date tap, reminder, calendar event)
  fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
 "fasting_phrase_ramadan" = "Ramazan orucu farzdır";
-"fasting_phrase_prohibited" = "Oruç tutmak haramdır";
+"fasting_phrase_prohibited" = "Oruç tutmak yasaktır";
 "fasting_phrase_arafah" = "Arefe orucu sünnettir";
 "fasting_phrase_asyura_tasua" = "Aşure ve Tasua orucu sünnettir";
-"fasting_phrase_ayyamul_bidh" = "Eyyam-ı Biyz orucu sünnettir";
+"fasting_phrase_ayyamul_bidh" = "Eyyâm-ı Bîz orucu sünnettir";
 "fasting_phrase_monday_thursday" = "Pazartesi ve perşembe orucu sünnettir";
-"haram_reason_idul_fitri" = "Ramazan Bayramı olduğu için oruç tutmak haramdır";
-"haram_reason_idul_adha" = "Kurban Bayramı olduğu için oruç tutmak haramdır";
-"haram_reason_tasyrik" = "Teşrik günü olduğu için oruç tutmak haramdır";
+"haram_reason_idul_fitri" = "Ramazan Bayramı'nın 1. günü olduğu için oruç tutmak yasaktır";
+"haram_reason_idul_adha" = "Kurban Bayramı olduğu için oruç tutmak yasaktır";
+"haram_reason_tasyrik" = "Kurban Bayramı (teşrik günü) olduğu için oruç tutmak yasaktır";
 "fasting_on_date_format" = "%2$@: %1$@.";
-"notification_message" = "Hatırlatma: %1$@";
-"calendar_event_message" = "%1$@\n\nOrucun tam olarak ne zaman başlayıp bittiğini öğrenmek için lütfen bulunduğunuz yerin imsak ve akşam vakitlerini takip edin";
+"notification_message" = "Hatırlatma - %1$@";
+"calendar_event_message" = "%1$@\n\nOrucun tam olarak ne zaman başlayıp bittiğini öğrenmek için lütfen bulunduğunuz yerin imsak ve iftar vakitlerini takip edin";
 
 /* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
 "date_long_format" = "%2$d %3$@ %4$d %1$@";
