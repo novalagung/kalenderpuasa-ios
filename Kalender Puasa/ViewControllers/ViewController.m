@@ -11,9 +11,11 @@
 #import "MonthPickerViewController.h"
 #import "FastingViewController.h"
 #import "Constant.h"
+#import "Localizer.h"
 #import "UIColor+Extends.h"
 #import "UIDevice+Extends.h"
 #import <NVDate.h>
+#import <objc/runtime.h>
 
 #define HEIGHT_IPHONE5 568
 #define HEIGHT_IPHONE6 667
@@ -38,6 +40,7 @@
     IBOutlet UIButton *_btnNext;
     IBOutlet UIView *_toolbarFastingOther;
     IBOutlet UIButton *_btnMonth;
+    IBOutlet UIButton *_btnLanguage;
     IBOutlet UIButton *_btnInfo;
     IBOutlet UIButton *_btnBook;
     IBOutlet UIView *_labelYear;
@@ -47,6 +50,8 @@
     IBOutlet UIView *_contentContainerView;
     IBOutlet UIScrollView *_calendarScrollView;
     
+    IBOutlet UILabel *_rateQuestionLabel;
+    IBOutlet UITextView *_rateMessageTextView;
     IBOutlet UIButton *btnRateNo;
     IBOutlet UIButton *btnRateYes;
     IBOutlet UIView *viewRate;
@@ -67,6 +72,8 @@
 @end
 
 @implementation ViewController
+
+static char FastDateKey;
     
 - (void)viewDidLoad {
     [super viewDidLoad];
@@ -129,9 +136,19 @@
     btnRateYes.layer.cornerRadius = 6;
     btnRateYes.layer.borderColor = [UIColor whiteColor].CGColor;
     
+    [self localizeRateView];
     [self.view bringSubviewToFront:viewRate.superview];
 }
-    
+
+- (void)localizeRateView {
+    [_rateQuestionLabel setText:[Localizer string:@"rate_question"]];
+    [_rateMessageTextView setText:[Localizer string:@"rate_message"]];
+    [btnRateYes setTitle:[Localizer string:@"rate_yes_button"] forState:UIControlStateNormal];
+    [btnRateYes setTitle:[Localizer string:@"rate_yes_button"] forState:UIControlStateHighlighted];
+    [btnRateNo setTitle:[Localizer string:@"rate_no_button"] forState:UIControlStateNormal];
+    [btnRateNo setTitle:[Localizer string:@"rate_no_button"] forState:UIControlStateHighlighted];
+}
+
 - (void)viewDidAppear:(BOOL)animated {
     [super viewDidAppear:animated];
     
@@ -148,10 +165,10 @@
     
     long year = [[NVDate alloc] initUsingToday].year;
     if (year > [Constant getCurrentYear]) {
-        NSString *alertTitle = [NSString stringWithFormat:@"Update %ld belum tersedia", year];
-        NSString *alertMessage = [NSString stringWithFormat:@"Kalender Puasa untuk tahun %ld belum tersedia. Aplikasi ini tidak bisa digunakan hingga update selanjutnya ready. Silakan tunggu.", year];
+        NSString *alertTitle = [NSString stringWithFormat:[Localizer string:@"update_unavailable_title"], (int)year];
+        NSString *alertMessage = [NSString stringWithFormat:[Localizer string:@"update_unavailable_message"], (int)year];
         UIAlertController *alert = [UIAlertController alertControllerWithTitle:alertTitle message:alertMessage preferredStyle:UIAlertControllerStyleAlert];
-        [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:^(UIAlertAction *action) {
+        [alert addAction:[UIAlertAction actionWithTitle:[Localizer string:@"common_ok"] style:UIAlertActionStyleDefault handler:^(UIAlertAction *action) {
             exit(0);
         }]];
         [self presentViewController:alert animated:YES completion:nil];
@@ -226,29 +243,13 @@
         _btnPrev.frame = btnPrevFrame;
     }
     
-    // ========== button bottom
-    
-    /* _btnInfo */ {
-        CGRect btnInfoFrame = _btnInfo.frame;
-        btnInfoFrame.origin.x = (viewWidth / 4 * 3) + 10;
-        btnInfoFrame.origin.y = buttonBottomPosition;
-        _btnInfo.frame = btnInfoFrame;
-    }
-    
-    /* _btnMonth */ {
-        CGRect btnMonthFrame = _btnMonth.frame;
-        btnMonthFrame.origin.x = (viewWidth / 4 * 3) - btnMonthFrame.size.width - 10;
-        btnMonthFrame.origin.y = buttonBottomPosition;
-        _btnMonth.frame = btnMonthFrame;
-    }
-    
     /* _yearNote */ {
         CGRect yearNoteFrame = _yearNote.frame;
         yearNoteFrame.size.width = viewWidth / 2;
         yearNoteFrame.origin.x = 0;
         yearNoteFrame.origin.y = buttonBottomPosition;
         _yearNote.frame = yearNoteFrame;
-        _yearNote.text = [NSString stringWithFormat:@"%d Masehi\n%@ - %@ Hijriyah", [Constant getCurrentYear], [Constant getYearsHijriyah][0], [Constant getYearsHijriyah][1]];
+        _yearNote.text = [NSString stringWithFormat:@"%@\n%@", [self gregorianYearText], [self hijriYearRangeText]];
         _yearNote.textColor = [UIColor withHexString:@"454744"];
         _yearNote.textAlignment = NSTextAlignmentCenter;
     }
@@ -338,7 +339,9 @@
         UILabel *titleSub = [[UILabel alloc] initWithFrame:titleSubFrame];
         titleSub.backgroundColor = [UIColor clearColor];
         titleSub.textAlignment = NSTextAlignmentCenter;
-        titleSub.text = (inames.count > 1) ? [NSString stringWithFormat:@"%@ - %@", inames[0], inames[1]] : inames[0];
+        titleSub.text = [self hijriSubtitleFor:inames];
+        titleSub.adjustsFontSizeToFitWidth = YES;
+        titleSub.minimumScaleFactor = .7;
         titleSub.font = [UIFont fontWithName:@"Lato-Medium" size:13];
         titleSub.textColor = currentColor;
         [_calendarScrollView addSubview:titleSub];
@@ -347,12 +350,14 @@
         UILabel *title = [[UILabel alloc] initWithFrame:titleFrame];
         title.backgroundColor = [UIColor clearColor];
         title.textAlignment = NSTextAlignmentCenter;
-        title.text = month;
+        title.text = [self monthTitleAt:i];
+        title.adjustsFontSizeToFitWidth = YES;
+        title.minimumScaleFactor = .5;
         title.textColor = currentColor;
         title.font = [UIFont fontWithName:@"Lato-Black" size:42];
         
-        if (!([UIDevice isIphones_4_4s] || [UIDevice isIphones_5_5s_5c_SE])) {
-            title.attributedText = [[NSAttributedString alloc] initWithString:month
+        if (!([UIDevice isIphones_4_4s] || [UIDevice isIphones_5_5s_5c_SE]) && [self isLatinText:title.text]) {
+            title.attributedText = [[NSAttributedString alloc] initWithString:title.text
                                                                    attributes:@{ NSKernAttributeName : @(2.8) }];
         }
 
@@ -403,9 +408,9 @@
     
     /* label */ {
         UILabel *labelYear1 = [_labelYear.subviews objectAtIndex:0];
-        labelYear1.text = [NSString stringWithFormat:@"%d Masehi", [Constant getCurrentYear]];
+        labelYear1.text = [self gregorianYearText];
         UILabel *labelYear2 = [_labelYear.subviews objectAtIndex:1];
-        labelYear2.text = [NSString stringWithFormat:@"%@ - %@ Hijriyah", [Constant getYearsHijriyah][0], [Constant getYearsHijriyah][1]];
+        labelYear2.text = [self hijriYearRangeText];
     }
 
     int i = 0;
@@ -426,7 +431,9 @@
         UILabel *titleSub = [[UILabel alloc] initWithFrame:CGRectMake(10, 42, 300, 40)];
         titleSub.backgroundColor = [UIColor clearColor];
         titleSub.textAlignment = NSTextAlignmentCenter;
-        titleSub.text = (inames.count > 1) ? [NSString stringWithFormat:@"%@ - %@", inames[0], inames[1]] : inames[0];
+        titleSub.text = [self hijriSubtitleFor:inames];
+        titleSub.adjustsFontSizeToFitWidth = YES;
+        titleSub.minimumScaleFactor = .7;
         titleSub.font = [UIFont fontWithName:@"Lato-Medium" size:13];
         titleSub.textColor = currentColor;
         [block addSubview:titleSub];
@@ -434,11 +441,22 @@
         UILabel *title = [[UILabel alloc] initWithFrame:CGRectMake(10, 0, 300, 50)];
         title.backgroundColor = [UIColor clearColor];
         title.textAlignment = NSTextAlignmentCenter;
-        title.text = month;
+        title.text = [self monthTitleAt:i];
+        title.adjustsFontSizeToFitWidth = YES;
+        title.minimumScaleFactor = .5;
         title.textColor = currentColor;
         title.font = [UIFont fontWithName:@"Lato-Black" size:42];
-        title.attributedText = [[NSAttributedString alloc] initWithString:month
-                                                               attributes:@{ NSKernAttributeName : @(2.8) }];
+        // iOS draws Urdu in Nastaliq, whose letters rise far above the line. This label sits
+        // 10pt below the scroll view's clipped top, so make the title smaller and draw it lower.
+        if ([[Localizer currentLanguageCode] isEqualToString:@"ur"]) {
+            title.attributedText = [[NSAttributedString alloc] initWithString:title.text
+                                                                   attributes:@{ NSFontAttributeName : [title.font fontWithSize:28],
+                                                                                 NSBaselineOffsetAttributeName : @(-3) }];
+        }
+        if ([self isLatinText:title.text]) {
+            title.attributedText = [[NSAttributedString alloc] initWithString:title.text
+                                                                   attributes:@{ NSKernAttributeName : @(2.8) }];
+        }
         [block addSubview:title];
         
         UIView *monthView = [self prepareFastingForMonth:month];
@@ -504,11 +522,15 @@
     
 }
     
+// Letter spacing suits Latin capitals but pulls apart joined scripts such as Arabic and Bengali.
+- (BOOL)isLatinText:(NSString *)text {
+    return [text rangeOfString:@"^[\\p{Latin}\\s]+$" options:NSRegularExpressionSearch].location != NSNotFound;
+}
+    
 - (UIView *)getDayHeaderWithBackgroundColor:(UIColor *)backgroundColor forIndex:(int)index withRect:(CGRect)frame {
     UIView *view = [[UIView alloc] initWithFrame:CGRectMake(index * frame.origin.x, frame.origin.y, frame.size.width, frame.size.height)];
     view.backgroundColor = backgroundColor;
     
-    NSArray *days = @[@"A", @"S", @"S", @"R", @"K", @"J", @"S"];
     
     int paddingLeft = 20;
     
@@ -519,10 +541,12 @@
         paddingLeft += (viewWidth - viewWidth320) / 2;
     }
     
-    for (int i = 0; i < days.count; i++) {
+    for (int i = 0; i < 7; i++) {
         UILabel *label = [[UILabel alloc] initWithFrame:CGRectMake(i * 40 + paddingLeft, 0, 38, 38)];
         label.textAlignment = NSTextAlignmentCenter;
-        label.text = days[i];
+        label.text = [Localizer dayInitial:i];
+        label.adjustsFontSizeToFitWidth = YES;
+        label.minimumScaleFactor = .5;
         label.font = [UIFont fontWithName:@"OpenSans-Bold" size:16];
         label.textColor = [UIColor whiteColor];
         label.backgroundColor = [UIColor clearColor];
@@ -667,13 +691,41 @@
     return view;
 }
     
+- (NSString *)monthTitleAt:(int)index {
+    NSLocale *locale = [NSLocale localeWithLocaleIdentifier:[Localizer currentLanguageCode]];
+    return [[Localizer monthName:index + 1] uppercaseStringWithLocale:locale];
+}
+
+- (NSString *)hijriSubtitleFor:(NSArray *)inames {
+    if (inames.count == 0) return @"";
+    if (inames.count == 1) return [Localizer hijriLabel:inames[0]];
+    return [NSString stringWithFormat:[Localizer string:@"hijri_range_format"], [Localizer hijriLabel:inames[0]], [Localizer hijriLabel:inames[1]]];
+}
+
+- (NSString *)gregorianYearText {
+    return [NSString stringWithFormat:[Localizer string:@"year_gregorian_format"], [Constant getCurrentYear]];
+}
+
+- (NSString *)hijriYearRangeText {
+    NSArray *hijriYears = [Constant getYearsHijriyah];
+    if (hijriYears.count < 2) {
+        return @"";
+    }
+    
+    return [NSString stringWithFormat:[Localizer string:@"year_hijri_range_format"], hijriYears[0], hijriYears[1]];
+}
+
 - (void)fastingableFor:(NSString *)fastingName at:(int)dayNumber withData:(NSDictionary *)data inLabel:(UILabel *)label withBGColor:(UIColor *)bgColor andTextColor:(UIColor *)textColor {
     id options = [[[_fastings valueForKey:fastingName] valueForKey:@"month"] valueForKey:[data valueForKey:@"name"]];
     if (!options) return;
     
     NSMutableDictionary *values = [NSMutableDictionary dictionary];
     
-    if ([options isKindOfClass:[NSArray class]]) {
+    if ([options isKindOfClass:[NSDictionary class]]) {
+        for (NSString *day in (NSDictionary *)options) {
+            values[day] = [(NSDictionary *)options valueForKey:day];
+        }
+    } else if ([options isKindOfClass:[NSArray class]]) {
         if ([(NSArray *)options count] > 2) {
             for (id i in options)
             values[[i stringValue]] = @(true);
@@ -686,11 +738,14 @@
         values[[options stringValue]] = @(true);
     }
     
-    if (!(values[@(dayNumber).stringValue] && label.tag == -1)) return;
+    NSString *dayKey = @(dayNumber).stringValue;
+    id fastingValue = values[dayKey];
+    if (!(fastingValue && label.tag == -1)) return;
     
     label.backgroundColor = bgColor;
     label.textColor = textColor;
     label.tag = [_fastingsName indexOfObject:fastingName];
+    NSString *categoryKey = [[_fastings valueForKey:fastingName] valueForKey:@"categoryKey"];
     
     UIImageView *cover = [[UIImageView alloc] initWithImage:[UIImage imageNamed:@"cover.png"]];
     cover.frame = CGRectMake(0, 0, label.frame.size.width, label.frame.size.height);
@@ -707,7 +762,16 @@
     
     NSDictionary *currentMonthData = [[Constant getMonthsMapping] valueForKey:[data valueForKey:@"name"]];
     int dayIndex = (dayNumber + [[currentMonthData valueForKey:@"left"] intValue] - 1) % 7;
-    [_fastDateAll addObject:@{@"fastingName": fastingName, @"day": @(dayNumber), @"dayName": [Constant getDaysName][dayIndex], @"month": @(monthNumber), @"monthName": [data valueForKey:@"name"]}];
+    
+    NSMutableDictionary *fastDate = [@{@"fastingName": fastingName, @"day": @(dayNumber), @"weekday": @(dayIndex), @"month": @(monthNumber)} mutableCopy];
+    if ([fastingValue isKindOfClass:[NSString class]]) {
+        fastDate[@"reasonKey"] = fastingValue;
+    }
+    if (categoryKey.length > 0) {
+        fastDate[@"categoryKey"] = categoryKey;
+    }
+    objc_setAssociatedObject(label, &FastDateKey, fastDate, OBJC_ASSOCIATION_COPY_NONATOMIC);
+    [_fastDateAll addObject:fastDate];
     date = nil;
 }
     
@@ -732,30 +796,29 @@
     long year = [[NVDate alloc] initUsingToday].year;
     NVDate *date = [[NVDate alloc] initUsingYear:year month:monthNumber day:dayNumber];
     
-    [_fastDateAll addObject:@{@"fastingName": @"Puasa Senin Kamis", @"day": @(dayNumber), @"dayName": [Constant getDaysName][dayIndex], @"month": @(monthNumber), @"monthName": [data valueForKey:@"name"]}];
+    NSDictionary *fastDate = @{
+        @"fastingName": @"Puasa Senin Kamis",
+        @"categoryKey": @"fasting_category_monday_thursday",
+        @"day": @(dayNumber),
+        @"weekday": @(dayIndex),
+        @"month": @(monthNumber)
+    };
+    objc_setAssociatedObject(label, &FastDateKey, fastDate, OBJC_ASSOCIATION_COPY_NONATOMIC);
+    [_fastDateAll addObject:fastDate];
     date = nil;
 }
     
 - (void)fastTap:(UIGestureRecognizer *)recognizer {
     if (recognizer.view.tag < 0) return;
     
-    NSString *title = @"Notifikasi";
-    NSString *message;
+    NSDictionary *fastDate = objc_getAssociatedObject(recognizer.view, &FastDateKey);
+    if (!fastDate) return;
     
-    if ([_fastingsName[recognizer.view.tag] isEqualToString:@"Haram Berpuasa"]) {
-        message = [NSString stringWithFormat:@"Tanggal %@ diharamkan berpuasa", [(UILabel *)recognizer.view text]];
-    } else if ([_fastingsName[recognizer.view.tag] isEqualToString:@"Puasa Ramadhan"]) {
-        message = [NSString stringWithFormat:@"Tanggal %@ diwajibkan berpuasa Ramadhan", [(UILabel *)recognizer.view text]];
-    } else {
-        message = [NSString stringWithFormat:@"Tanggal %@ disunnahkan %@", [(UILabel *)recognizer.view text], _fastingsName[recognizer.view.tag]];
-    }
-    
-    if (recognizer.view.subviews.count > 1) {
-        message = [message stringByReplacingOccurrencesOfString:[NSString stringWithFormat:@"Tanggal %@", [(UILabel *)recognizer.view text]] withString:[NSString stringWithFormat:@"Tanggal %@", [(UILabel *)recognizer.view text]]];
-    }
+    NSString *title = [Localizer string:@"notification_title"];
+    NSString *message = [Localizer fastingMessageFor:fastDate year:[Constant getCurrentYear]];
     
     UIAlertController *alert = [UIAlertController alertControllerWithTitle:title message:message preferredStyle:UIAlertControllerStyleAlert];
-    [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil]];
+    [alert addAction:[UIAlertAction actionWithTitle:[Localizer string:@"common_ok"] style:UIAlertActionStyleDefault handler:nil]];
     [self presentViewController:alert animated:YES completion:nil];
 }
     
@@ -942,6 +1005,32 @@
         self->_btnPrev.enabled = !((currentPage + 1) <= 0);
         self->_btnNext.enabled = !((currentPage + 1) >= [self maxPage]);
     }];
+}
+
+- (IBAction)doChooseLanguage:(id)sender {
+    UIAlertController *controller = [UIAlertController alertControllerWithTitle:[Localizer string:@"language_setting_title"]
+                                                                        message:[Localizer string:@"language_setting_message"]
+                                                                 preferredStyle:UIAlertControllerStyleActionSheet];
+    
+    for (NSDictionary *language in [Localizer availableLanguages]) {
+        NSString *languageCode = [language valueForKey:@"code"];
+        NSString *title = [language valueForKey:@"name"];
+        [controller addAction:[UIAlertAction actionWithTitle:title style:UIAlertActionStyleDefault handler:^(UIAlertAction * _Nonnull action) {
+            [Localizer setCurrentLanguageCode:languageCode];
+            
+            UIAlertController *restart = [UIAlertController alertControllerWithTitle:[Localizer string:@"language_restart_title"]
+                                                                             message:[Localizer string:@"language_restart_message"]
+                                                                      preferredStyle:UIAlertControllerStyleAlert];
+            [restart addAction:[UIAlertAction actionWithTitle:[Localizer string:@"common_ok"] style:UIAlertActionStyleDefault handler:nil]];
+            [self presentViewController:restart animated:YES completion:nil];
+        }]];
+    }
+    
+    [controller addAction:[UIAlertAction actionWithTitle:[Localizer string:@"common_cancel"] style:UIAlertActionStyleCancel handler:nil]];
+    
+    controller.popoverPresentationController.sourceView = _btnLanguage;
+    controller.popoverPresentationController.sourceRect = _btnLanguage.bounds;
+    [self presentViewController:controller animated:YES completion:nil];
 }
     
 #pragma mark - scrollview

@@ -9,6 +9,7 @@
 #import "AppDelegate.h"
 #import "ViewController.h"
 #import "Constant.h"
+#import "Localizer.h"
 #import <NVDate.h>
 
 @import FirebaseCore;
@@ -216,8 +217,6 @@
         NVDate *currentDate = [[NVDate alloc] initUsingToday];
         
         for (NSDictionary *fastDate in fastDateAll) {
-            NSString *monthName = [fastDate valueForKey:@"monthName"];
-            NSString *dayName = [fastDate valueForKey:@"dayName"];
             int month = [[fastDate valueForKey:@"month"] intValue];
             int day = [[fastDate valueForKey:@"day"] intValue];
             NVDate *dueDate = [[NVDate alloc] initUsingYear:[Constant getCurrentYear] month:month day:day hour:0 minute:0 second:0];
@@ -225,15 +224,7 @@
             NSComparisonResult dateComparison = [dueDate.date compare:currentDate.date];
             if (dateComparison == NSOrderedAscending || dateComparison == NSOrderedSame) continue;
             
-            NSString *whatFast;
-            if ([[fastDate valueForKey:@"fastingName"] isEqualToString:@"Haram Berpuasa"]) {
-                whatFast = @"Diharamkan Berpuasa";
-            } else if ([[fastDate valueForKey:@"fastingName"] isEqualToString:@"Puasa Ramadhan"]) {
-                whatFast = @"Diwajibkan Berpuasa Ramadhan";
-            } else {
-                whatFast = [NSString stringWithFormat:@"Disunnahkan %@", [[fastDate valueForKey:@"fastingName"] stringByReplacingOccurrencesOfString:@"Puasa" withString:@"Berpuasa"]];
-            }
-            NSString *message = [NSString stringWithFormat:@"%@, pada %@ tanggal %d %@ %d.\n\nSilakan ikuti waktu lokal subuh dan maghrib masing-masing, untuk mengetahui detail kapan puasa dimulai dan berakhir", whatFast, dayName, day, monthName, [Constant getCurrentYear]];
+            NSString *message = [NSString stringWithFormat:[Localizer string:@"calendar_event_message"], [Localizer fastingMessageFor:fastDate year:[Constant getCurrentYear]]];
             
             NVDate *dueDateStart = [[NVDate alloc] initUsingDate:dueDate.date];
             [dueDateStart setHour:3];
@@ -329,17 +320,7 @@
 }
 
 - (void)scheduledNotificationAt:(NSDate *)date withData:(NSDictionary *)nextFasting {
-    NSString *whatFast;
-    
-    if ([[nextFasting valueForKey:@"fastingName"] isEqualToString:@"Haram Berpuasa"]) {
-        whatFast = @"diharamkan untuk Berpuasa";
-    } else if ([[nextFasting valueForKey:@"fastingName"] isEqualToString:@"Puasa Ramadhan"]) {
-        whatFast = @"diwajibkan untuk berpuasa Ramadhan";
-    } else {
-        whatFast = [NSString stringWithFormat:@"disunnahkan untuk %@", [[nextFasting valueForKey:@"fastingName"] stringByReplacingOccurrencesOfString:@"Puasa" withString:@"berpuasa"]];
-    }
-    
-    NSString *message = [NSString stringWithFormat:@"Reminder: Besuk hari %@ tanggal %d %@ %d %@", [nextFasting valueForKey:@"dayName"], [[nextFasting valueForKey:@"day"] intValue], [nextFasting valueForKey:@"monthName"], [Constant getCurrentYear], whatFast];
+    NSString *message = [NSString stringWithFormat:[Localizer string:@"notification_message"], [Localizer fastingMessageFor:nextFasting year:[Constant getCurrentYear]]];
     
     UNUserNotificationCenter *center = [UNUserNotificationCenter currentNotificationCenter];
     

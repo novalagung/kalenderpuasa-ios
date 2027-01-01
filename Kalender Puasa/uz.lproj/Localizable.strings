@@ -1,0 +1,136 @@
+/*
+ Oʻzbekcha (Uzbek, Latin script). Must have exactly the keys and placeholders of id.lproj/Localizable.strings.
+ Uses oʻ and gʻ with U+02BB (ʻ) and the tutuq belgisi U+02BC (ʼ).
+*/
+
+/* MARK: Common */
+"common_ok" = "OK";
+"common_cancel" = "Bekor qilish";
+"notification_title" = "Bildirishnoma";
+
+/* MARK: Language picker */
+"language_setting_title" = "Til / Language";
+"language_setting_message" = "Ilova tilini tanlang";
+"language_restart_title" = "Til yangilandi";
+"language_restart_message" = "Ilovani qayta ochganingizda yangi til qoʻllaniladi";
+
+/* MARK: Info screen */
+"info_developed_by" = "Ishlab chiquvchi:";
+"info_feedback_button" = "Fikr-mulohaza";
+"info_share_button" = "Ulashish";
+"info_copyright_format" = "© %1$d - Roʻza taqvimi";
+"feedback_email_subject" = "Roʻza taqvimi: fikr-mulohaza";
+"email_sent_message" = "Xat muvaffaqiyatli yuborildi!";
+"email_failed_message" = "Xatni yuborib boʻlmadi.";
+"share_caption" = "iPhone va iPad uchun Roʻza taqvimi\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
+
+/* MARK: Rate popup */
+"rate_question" = "Bu ilova foydalimi?";
+"rate_message" = "Roʻza taqvimini App Store orqali baholang";
+"rate_yes_button" = "Ha, hozir baholash";
+"rate_no_button" = "Yoʻq";
+
+/* MARK: Year not available. %1$d is the year. */
+"update_unavailable_title" = "%1$d-yil uchun yangilanish hali tayyor emas";
+"update_unavailable_message" = "%1$d-yil uchun Roʻza taqvimi hali tayyor emas. Keyingi yangilanish chiqmaguncha ilovadan foydalanib boʻlmaydi. Iltimos, kuting.";
+
+/* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
+"year_gregorian_format" = "Milodiy %1$d";
+"year_hijri_range_format" = "Hijriy %1$@ - %2$@";
+"hijri_method_kemenag" = "Kemenag Indoneziya";
+"isbat_note" = "(*) Sanalar Indoneziya Kemenagi boʻyicha. 1-Ramazon, 1-Shavvol va 1-Zulhijja yurtingizda farq qilishi mumkin";
+
+/* MARK: Fasting types, used as legend titles */
+"fasting_category_ramadan" = "Ramazon roʻzasi";
+"fasting_category_prohibited" = "Roʻza tutish man etilgan";
+"fasting_category_arafah" = "Arafa roʻzasi";
+"fasting_category_asyura_tasua" = "Ashuro va Tosuo roʻzasi";
+"fasting_category_ayyamul_bidh" = "Ayyomul biyz roʻzasi";
+"fasting_category_monday_thursday" = "Dushanba va payshanba roʻzasi";
+
+/* MARK: Fasting legend */
+"legend_ramadan" = "Musulmonlar Ramazon oyida tutadigan farz roʻza*";
+"legend_prohibited" = "Ramazon hayiti, Qurbon hayiti va tashriq kunlari (11, 12, 13-Zulhijja)";
+"legend_arafah" = "9-Zulhijjadagi sunnat roʻza (hajda boʻlmaganlar uchun)*";
+"legend_asyura_tasua" = "10-Muharramdagi sunnat roʻza, uni 9-Muharram bilan birga tutish afzal";
+"legend_ayyamul_bidh" = "Har hijriy oyning oʻrtasida 3 kun tutiladigan roʻza (13, 14, 15)";
+"legend_monday_thursday" = "Dushanba va payshanba kunlari tutiladigan roʻza";
+"legend_other_title" = "Boshqa sunnat roʻzalar:";
+"legend_other" = "Shaʼbon oyida va Zulhijjaning ilk kunlarida roʻza, Dovud roʻzasi va Shavvolda 6 kun roʻza";
+
+/* MARK: Fasting messages (date tap, reminder, calendar event)
+ fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
+"fasting_phrase_ramadan" = "Ramazon roʻzasi farz";
+"fasting_phrase_prohibited" = "Roʻza tutish man etilgan";
+"fasting_phrase_arafah" = "Arafa roʻzasi sunnat";
+"fasting_phrase_asyura_tasua" = "Ashuro va Tosuo roʻzasi sunnat";
+"fasting_phrase_ayyamul_bidh" = "Ayyomul biyz roʻzasi sunnat";
+"fasting_phrase_monday_thursday" = "Dushanba va payshanba roʻzasi sunnat";
+"haram_reason_idul_fitri" = "Ramazon hayiti boʻlgani uchun roʻza tutish man etilgan";
+"haram_reason_idul_adha" = "Qurbon hayiti boʻlgani uchun roʻza tutish man etilgan";
+"haram_reason_tasyrik" = "Tashriq kuni boʻlgani uchun roʻza tutish man etilgan";
+"fasting_on_date_format" = "%2$@: %1$@.";
+"notification_message" = "Eslatma - %1$@";
+"calendar_event_message" = "%1$@\n\nRoʻza aniq qachon boshlanib, qachon tugashini bilish uchun oʻz hududingizdagi bomdod va shom vaqtlariga amal qiling";
+
+/* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
+"date_long_format" = "%4$d-yil %2$d-%3$@, %1$@";
+
+/* MARK: Months. Calendar titles show month_* in capitals; month_* is lowercase because it is also used inside dates. */
+"month_january" = "yanvar";
+"month_february" = "fevral";
+"month_march" = "mart";
+"month_april" = "aprel";
+"month_may" = "may";
+"month_june" = "iyun";
+"month_july" = "iyul";
+"month_august" = "avgust";
+"month_september" = "sentabr";
+"month_october" = "oktabr";
+"month_november" = "noyabr";
+"month_december" = "dekabr";
+"month_short_january" = "Yan";
+"month_short_february" = "Fev";
+"month_short_march" = "Mar";
+"month_short_april" = "Apr";
+"month_short_may" = "May";
+"month_short_june" = "Iyn";
+"month_short_july" = "Iyl";
+"month_short_august" = "Avg";
+"month_short_september" = "Sen";
+"month_short_october" = "Okt";
+"month_short_november" = "Noy";
+"month_short_december" = "Dek";
+
+/* MARK: Days. day_* is lowercase because it is used inside dates. day_initial_* is the short calendar column header. */
+"day_sunday" = "yakshanba";
+"day_monday" = "dushanba";
+"day_tuesday" = "seshanba";
+"day_wednesday" = "chorshanba";
+"day_thursday" = "payshanba";
+"day_friday" = "juma";
+"day_saturday" = "shanba";
+"day_initial_sunday" = "Ya";
+"day_initial_monday" = "Du";
+"day_initial_tuesday" = "Se";
+"day_initial_wednesday" = "Ch";
+"day_initial_thursday" = "Pa";
+"day_initial_friday" = "Ju";
+"day_initial_saturday" = "Sh";
+
+/* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
+"hijri_month_muharram" = "Muharram";
+"hijri_month_safar" = "Safar";
+"hijri_month_rabiul_awal" = "Rabiul avval";
+"hijri_month_rabiul_akhir" = "Rabiul oxir";
+"hijri_month_jumadil_awal" = "Jumodul avval";
+"hijri_month_jumadil_akhir" = "Jumodul oxir";
+"hijri_month_rajab" = "Rajab";
+"hijri_month_syaban" = "Shaʼbon";
+"hijri_month_ramadhan" = "Ramazon";
+"hijri_month_syawal" = "Shavvol";
+"hijri_month_dzulqadah" = "Zulqaʼda";
+"hijri_month_dzulhijjah" = "Zulhijja";
+"hijri_date_format" = "%1$@-%2$@";
+"hijri_date_with_year_format" = "%1$@-%2$@ %3$@ h.";
+"hijri_range_format" = "%1$@ - %2$@";

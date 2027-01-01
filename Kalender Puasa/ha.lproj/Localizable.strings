@@ -1,0 +1,135 @@
+/*
+ Hausa. Must have exactly the keys and placeholders of id.lproj/Localizable.strings.
+*/
+
+/* MARK: Common */
+"common_ok" = "OK";
+"common_cancel" = "Soke";
+"notification_title" = "Sanarwa";
+
+/* MARK: Language picker */
+"language_setting_title" = "Harshe / Language";
+"language_setting_message" = "Zaɓi harshen manhajar";
+"language_restart_title" = "An sabunta harshe";
+"language_restart_message" = "Canjin harshe zai fara aiki bayan an sake buɗe manhajar";
+
+/* MARK: Info screen */
+"info_developed_by" = "Mai ƙirƙira:";
+"info_feedback_button" = "Ra'ayi";
+"info_share_button" = "Raba";
+"info_copyright_format" = "© %1$d - Kalandar Azumi";
+"feedback_email_subject" = "Ra'ayi kan Kalandar Azumi";
+"email_sent_message" = "An aika imel cikin nasara!";
+"email_failed_message" = "Ba a iya aika imel ɗin ba!";
+"share_caption" = "Kalandar Azumi don iPhone & iPad\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
+
+/* MARK: Rate popup */
+"rate_question" = "Shin wannan manhaja tana da amfani?";
+"rate_message" = "Yi wa Kalandar Azumi ƙima a App Store";
+"rate_yes_button" = "Ee, Yi Ƙima Yanzu";
+"rate_no_button" = "A'a";
+
+/* MARK: Year not available. %1$d is the year. */
+"update_unavailable_title" = "Babu sabuntawar %1$d tukuna";
+"update_unavailable_message" = "Babu Kalandar Azumi ta shekarar %1$d tukuna. Ba za a iya amfani da manhajar ba sai sabuntawa ta gaba ta fito. Don Allah a jira.";
+
+/* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
+"year_gregorian_format" = "%1$d Miladiyya";
+"year_hijri_range_format" = "%1$@ - %2$@ Hijiriyya";
+"hijri_method_kemenag" = "Kemenag Indonesia";
+"isbat_note" = "(*) Ranakun sun bi Kemenag na Indonesia. 1 Ramadan, 1 Shawwal da 1 Zul Hijja na iya bambanta a ƙasarku";
+
+/* MARK: Fasting types, used as legend titles */
+"fasting_category_ramadan" = "Azumin Ramadan";
+"fasting_category_prohibited" = "Haramcin Azumi";
+"fasting_category_arafah" = "Azumin Arafa";
+"fasting_category_asyura_tasua" = "Azumin Ashura da Tasu'a";
+"fasting_category_ayyamul_bidh" = "Azumin Ayyamul Bidh";
+"fasting_category_monday_thursday" = "Azumin Litinin da Alhamis";
+
+/* MARK: Fasting legend */
+"legend_ramadan" = "Azumin farilla da Musulmi ke yi a watan Ramadan*";
+"legend_prohibited" = "Ƙaramar Sallah, Babbar Sallah, da kwanakin Tashriƙ (11, 12, 13 Zul Hijja)";
+"legend_arafah" = "Azumin Sunna a ranar 9 Zul Hijja (ga wanda ba ya aikin Hajji)*";
+"legend_asyura_tasua" = "Azumin Sunna a ranar 10 Muharram, mafi kyau tare da 9 Muharram";
+"legend_ayyamul_bidh" = "Azumin kwana 3 a tsakiyar kowane watan Hijira (13, 14, 15)";
+"legend_monday_thursday" = "Azumi a ranakun Litinin da Alhamis";
+"legend_other_title" = "Sauran Azumin Sunna:";
+"legend_other" = "Azumi a watan Sha'aban, a farkon kwanakin Zul Hijja, azumin Annabi Dawuda, da kwana 6 na Shawwal";
+
+/* MARK: Fasting messages (date tap, reminder, calendar event)
+ fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
+"fasting_phrase_ramadan" = "Azumin Ramadan wajibi ne";
+"fasting_phrase_prohibited" = "Haramun ne a yi azumi";
+"fasting_phrase_arafah" = "Azumin Arafa Sunna ne";
+"fasting_phrase_asyura_tasua" = "Azumin Ashura da Tasu'a Sunna ne";
+"fasting_phrase_ayyamul_bidh" = "Azumin Ayyamul Bidh Sunna ne";
+"fasting_phrase_monday_thursday" = "Azumin Litinin da Alhamis Sunna ne";
+"haram_reason_idul_fitri" = "Haramun ne a yi azumi saboda Ƙaramar Sallah ce";
+"haram_reason_idul_adha" = "Haramun ne a yi azumi saboda Babbar Sallah ce";
+"haram_reason_tasyrik" = "Haramun ne a yi azumi saboda kwanakin Tashriƙ ne";
+"fasting_on_date_format" = "%1$@, a ranar %2$@.";
+"notification_message" = "Tunatarwa: %1$@";
+"calendar_event_message" = "%1$@\n\nDon Allah ku bi lokacin Asuba da Magariba na yankinku don sanin daidai lokacin da azumi ke farawa da ƙarewa";
+
+/* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
+"date_long_format" = "%1$@, %2$d ga %3$@, %4$d";
+
+/* MARK: Months. Calendar titles show month_* in capitals. */
+"month_january" = "Janairu";
+"month_february" = "Fabrairu";
+"month_march" = "Maris";
+"month_april" = "Afirilu";
+"month_may" = "Mayu";
+"month_june" = "Yuni";
+"month_july" = "Yuli";
+"month_august" = "Agusta";
+"month_september" = "Satumba";
+"month_october" = "Oktoba";
+"month_november" = "Nuwamba";
+"month_december" = "Disamba";
+"month_short_january" = "Jan";
+"month_short_february" = "Fab";
+"month_short_march" = "Mar";
+"month_short_april" = "Afi";
+"month_short_may" = "May";
+"month_short_june" = "Yun";
+"month_short_july" = "Yul";
+"month_short_august" = "Agu";
+"month_short_september" = "Sat";
+"month_short_october" = "Okt";
+"month_short_november" = "Nuw";
+"month_short_december" = "Dis";
+
+/* MARK: Days. day_initial_* is the calendar column header (three letters, as iOS abbreviates Hausa day names). */
+"day_sunday" = "Lahadi";
+"day_monday" = "Litinin";
+"day_tuesday" = "Talata";
+"day_wednesday" = "Laraba";
+"day_thursday" = "Alhamis";
+"day_friday" = "Jumma'a";
+"day_saturday" = "Asabar";
+"day_initial_sunday" = "Lah";
+"day_initial_monday" = "Lit";
+"day_initial_tuesday" = "Tal";
+"day_initial_wednesday" = "Lar";
+"day_initial_thursday" = "Alh";
+"day_initial_friday" = "Jum";
+"day_initial_saturday" = "Asa";
+
+/* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
+"hijri_month_muharram" = "Muharram";
+"hijri_month_safar" = "Safar";
+"hijri_month_rabiul_awal" = "Rabi'ul Awwal";
+"hijri_month_rabiul_akhir" = "Rabi'us Sani";
+"hijri_month_jumadil_awal" = "Jimada Ula";
+"hijri_month_jumadil_akhir" = "Jimada Sani";
+"hijri_month_rajab" = "Rajab";
+"hijri_month_syaban" = "Sha'aban";
+"hijri_month_ramadhan" = "Ramadan";
+"hijri_month_syawal" = "Shawwal";
+"hijri_month_dzulqadah" = "Zul Ƙi'ida";
+"hijri_month_dzulhijjah" = "Zul Hijja";
+"hijri_date_format" = "%1$@ %2$@";
+"hijri_date_with_year_format" = "%1$@ %2$@ %3$@ H";
+"hijri_range_format" = "%1$@ - %2$@";

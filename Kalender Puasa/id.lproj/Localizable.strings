@@ -1,0 +1,141 @@
+/*
+ Bahasa Indonesia, the base language. Every other language must have exactly these keys.
+
+ For translators:
+ - Keep placeholders such as %1$@ and %2$d. The number says which value goes there, so you
+   may reorder them to suit your grammar, but keep each one exactly once.
+ - "\n" is a line break.
+ - Text ending in "*" points to the isbat note (isbat_note); keep the "*".
+*/
+
+/* MARK: Common */
+"common_ok" = "OK";
+"common_cancel" = "Batal";
+"notification_title" = "Notifikasi";
+
+/* MARK: Language picker */
+"language_setting_title" = "Bahasa / Language";
+"language_setting_message" = "Pilih bahasa aplikasi";
+"language_restart_title" = "Bahasa diperbarui";
+"language_restart_message" = "Perubahan bahasa akan diterapkan setelah aplikasi dibuka ulang";
+
+/* MARK: Info screen */
+"info_developed_by" = "Dikembangkan oleh :";
+"info_feedback_button" = "Kritik - Saran";
+"info_share_button" = "Share";
+"info_copyright_format" = "© %1$d - Kalender Puasa";
+"feedback_email_subject" = "Feedback Kalender Puasa";
+"email_sent_message" = "Email berhasil dikirim !";
+"email_failed_message" = "Email gagal dikirim !";
+"share_caption" = "Aplikasi iPhone & iPad Kalender Puasa\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
+
+/* MARK: Rate popup */
+"rate_question" = "Apakah aplikasi ini bermanfaat?";
+"rate_message" = "Rate aplikasi Kalender Puasa di App Store";
+"rate_yes_button" = "Ya, Rate Sekarang";
+"rate_no_button" = "Tidak";
+
+/* MARK: Year not available. %1$d is the year. */
+"update_unavailable_title" = "Update %1$d belum tersedia";
+"update_unavailable_message" = "Kalender Puasa untuk tahun %1$d belum tersedia. Aplikasi ini tidak bisa digunakan hingga update selanjutnya dirilis. Silakan tunggu.";
+
+/* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
+"year_gregorian_format" = "%1$d Masehi";
+"year_hijri_range_format" = "%1$@ - %2$@ Hijriyah";
+"hijri_method_kemenag" = "Kemenag Indonesia";
+"isbat_note" = "(*) Keputusan 1 Ramadhan, 1 Syawal dan 1 Dzulhijjah bisa berubah menunggu hasil sidang isbat pemerintah RI";
+
+/* MARK: Fasting types, used as legend titles */
+"fasting_category_ramadan" = "Puasa Ramadhan";
+"fasting_category_prohibited" = "Haram Berpuasa";
+"fasting_category_arafah" = "Puasa Arafah";
+"fasting_category_asyura_tasua" = "Puasa Asyura & Tasu'a";
+"fasting_category_ayyamul_bidh" = "Puasa Ayyamul Bidh";
+"fasting_category_monday_thursday" = "Puasa Senin Kamis";
+
+/* MARK: Fasting legend */
+"legend_ramadan" = "Puasa wajib yang dilaksanakan umat Islam pada bulan Ramadhan*";
+"legend_prohibited" = "Idul Fitri, Idul Adha, dan hari Tasyrik (11, 12, 13 Dzulhijjah)";
+"legend_arafah" = "Puasa sunnah 9 Dzulhijjah (bagi yang tidak berhaji)*";
+"legend_asyura_tasua" = "Puasa sunnah 10 Muharram dan lebih baik ditambah 9 Muharram";
+"legend_ayyamul_bidh" = "Puasa 3 hari setiap pertengahan bulan Hijriyah (13, 14, 15)";
+"legend_monday_thursday" = "Puasa yang dilaksanakan hari Senin dan Kamis";
+"legend_other_title" = "Puasa Sunnah Lainnya :";
+"legend_other" = "Puasa di bulan Sya'ban, Puasa di awal Dzulhijjah, Puasa Daud, & Puasa 6 hari di bulan Syawal";
+
+/* MARK: Fasting messages (date tap, reminder, calendar event)
+ fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
+"fasting_phrase_ramadan" = "Diwajibkan berpuasa Ramadhan";
+"fasting_phrase_prohibited" = "Diharamkan berpuasa";
+"fasting_phrase_arafah" = "Disunnahkan berpuasa Arafah";
+"fasting_phrase_asyura_tasua" = "Disunnahkan berpuasa Asyura & Tasu'a";
+"fasting_phrase_ayyamul_bidh" = "Disunnahkan berpuasa Ayyamul Bidh";
+"fasting_phrase_monday_thursday" = "Disunnahkan berpuasa Senin Kamis";
+"haram_reason_idul_fitri" = "Diharamkan berpuasa karena hari raya Idul Fitri";
+"haram_reason_idul_adha" = "Diharamkan berpuasa karena hari raya Idul Adha";
+"haram_reason_tasyrik" = "Diharamkan berpuasa karena hari Tasyrik";
+"fasting_on_date_format" = "%1$@, pada %2$@.";
+"notification_message" = "Pengingat: %1$@";
+"calendar_event_message" = "%1$@\n\nSilakan ikuti waktu lokal subuh dan maghrib masing-masing, untuk mengetahui detail kapan puasa dimulai dan berakhir";
+
+/* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
+"date_long_format" = "%1$@ tanggal %2$d %3$@ %4$d";
+
+/* MARK: Months. Calendar titles show month_* in capitals. */
+"month_january" = "Januari";
+"month_february" = "Februari";
+"month_march" = "Maret";
+"month_april" = "April";
+"month_may" = "Mei";
+"month_june" = "Juni";
+"month_july" = "Juli";
+"month_august" = "Agustus";
+"month_september" = "September";
+"month_october" = "Oktober";
+"month_november" = "November";
+"month_december" = "Desember";
+"month_short_january" = "Jan";
+"month_short_february" = "Feb";
+"month_short_march" = "Mar";
+"month_short_april" = "Apr";
+"month_short_may" = "Mei";
+"month_short_june" = "Jun";
+"month_short_july" = "Jul";
+"month_short_august" = "Agu";
+"month_short_september" = "Sep";
+"month_short_october" = "Okt";
+"month_short_november" = "Nov";
+"month_short_december" = "Des";
+
+/* MARK: Days. day_initial_* is the one-letter calendar column header. */
+"day_sunday" = "Ahad";
+"day_monday" = "Senin";
+"day_tuesday" = "Selasa";
+"day_wednesday" = "Rabu";
+"day_thursday" = "Kamis";
+"day_friday" = "Jum'at";
+"day_saturday" = "Sabtu";
+"day_initial_sunday" = "A";
+"day_initial_monday" = "S";
+"day_initial_tuesday" = "S";
+"day_initial_wednesday" = "R";
+"day_initial_thursday" = "K";
+"day_initial_friday" = "J";
+"day_initial_saturday" = "S";
+
+/* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
+"hijri_month_muharram" = "Muharram";
+"hijri_month_safar" = "Shafar";
+"hijri_month_rabiul_awal" = "Rabi'ul Awal";
+"hijri_month_rabiul_akhir" = "Rabi'ul Akhir";
+"hijri_month_jumadil_awal" = "Jumadil Awal";
+"hijri_month_jumadil_akhir" = "Jumadil Akhir";
+"hijri_month_rajab" = "Rajab";
+"hijri_month_syaban" = "Sya'ban";
+"hijri_month_ramadhan" = "Ramadhan";
+"hijri_month_syawal" = "Syawal";
+"hijri_month_dzulqadah" = "Dzulqa'dah";
+"hijri_month_dzulhijjah" = "Dzulhijjah";
+"hijri_date_format" = "%1$@ %2$@";
+"hijri_date_with_year_format" = "%1$@ %2$@ %3$@H";
+"hijri_range_format" = "%1$@ - %2$@";

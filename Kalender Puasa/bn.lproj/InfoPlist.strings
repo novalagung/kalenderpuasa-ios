@@ -1,0 +1,6 @@
+/* App name on the Home Screen. */
+"CFBundleDisplayName" = "রোজার ক্যালেন্ডার";
+
+/* Permission prompts. iOS shows these in the device language, not the in-app language. */
+"NSCalendarsUsageDescription" = "এটি ঐচ্ছিক। রোজার সময়সূচি যোগ করতে রোজার ক্যালেন্ডার অ্যাপের \"ক্যালেন্ডার\" অ্যাক্সেস প্রয়োজন।";
+"NSRemindersUsageDescription" = "রোজার সময়সূচি যোগ করতে রোজার ক্যালেন্ডার অ্যাপের \"রিমাইন্ডার\" অ্যাক্সেস প্রয়োজন।";

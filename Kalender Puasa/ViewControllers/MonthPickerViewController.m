@@ -8,6 +8,7 @@
 
 #import "UIColor+Extends.h"
 #import "UIDevice+Extends.h"
+#import "Localizer.h"
 #import "MonthPickerViewController.h"
 
 @interface MonthPickerViewController () {
@@ -39,9 +40,12 @@
     }
     
     for (int i = 0; i < 12; i++) {
+        NSString *monthShortName = [Localizer monthShortName:i + 1];
         UIButton *button = _monthsContainer.subviews[i];
         button.backgroundColor = [UIColor withHexString:_monthsBaseColor[i]];
         button.tag = i;
+        [button setTitle:monthShortName forState:UIControlStateNormal];
+        [button setTitle:monthShortName forState:UIControlStateHighlighted];
         [button addTarget:self action:@selector(doTouchDown:) forControlEvents:UIControlEventTouchDown];
         [button addTarget:self action:@selector(doTouchUpInside:) forControlEvents:UIControlEventTouchUpInside];
         [button addTarget:self action:@selector(doTouchUpOutside:) forControlEvents:UIControlEventTouchUpOutside];

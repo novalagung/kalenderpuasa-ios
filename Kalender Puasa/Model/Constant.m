@@ -7,6 +7,8 @@
 //
 
 #import "Constant.h"
+#import "CalendarDataLoader.h"
+#import "Localizer.h"
 
 @implementation Constant
 
@@ -18,164 +20,71 @@
     return 2027;
 }
 
++ (NSDictionary *)currentMethodData {
+    NSDictionary *methodData = [CalendarDataLoader methodDataForYear:[self getCurrentYear] methodId:nil];
+    return methodData ?: @{};
+}
+
 + (NSArray *)getYearsHijriyah {
-    return @[@1448, @1449];
+    NSArray *hijriYears = [[self currentMethodData] valueForKey:@"hijriYears"];
+    return [hijriYears isKindOfClass:[NSArray class]] ? hijriYears : @[];
 }
 
 + (NSDictionary *)getMonthsMapping {
     NSMutableDictionary *months = [[NSMutableDictionary alloc] init];
-    [months setObject:@{@"name": @"JANUARI",
-                        @"iname": @[
-                            @"23 Rajab",
-                            [NSString stringWithFormat:@"23 Sya'ban %@H", [self getYearsHijriyah][0]]
-                        ],
-                        @"left": @5,
-                        @"length": @31,
-                        @"prevhijriyahstart": @21,
-                        @"hijriyahday1": @[@9]} forKey:@"JANUARI"];
+    NSArray *monthsData = [[self currentMethodData] valueForKey:@"months"];
+    if (![monthsData isKindOfClass:[NSArray class]]) {
+        return months;
+    }
     
-    [months setObject:@{@"name": @"FEBRUARI",
-                        @"iname": @[
-                            @"24 Sya'ban",
-                            [NSString stringWithFormat:@"21 Ramadhan %@H", [self getYearsHijriyah][0]]
-                        ],
-                        @"left": @1,
-                        @"length": @28,
-                        @"hijriyahday1": @[@8]} forKey:@"FEBRUARI"];
-    
-    [months setObject:@{@"name": @"MARET",
-                        @"iname": @[
-                            @"22 Ramadhan",
-                            [NSString stringWithFormat:@"22 Syawal %@H", [self getYearsHijriyah][0]]
-                        ],
-                        @"left": @1,
-                        @"length": @31,
-                        @"hijriyahday1": @[@10]} forKey:@"MARET"];
-    
-    [months setObject:@{@"name": @"APRIL",
-                        @"iname": @[
-                            @"23 Syawal",
-                            [NSString stringWithFormat:@"23 Dzulqa'dah %@H", [self getYearsHijriyah][0]]
-                        ],
-                        @"left": @4,
-                        @"length": @30,
-                        @"hijriyahday1": @[@8]} forKey:@"APRIL"];
-    
-    [months setObject:@{@"name": @"MEI",
-                        @"iname": @[
-                            @"24 Dzulqa'dah",
-                            [NSString stringWithFormat:@"24 Dzulhijjah %@H", [self getYearsHijriyah][0]]
-                        ],
-                        @"left": @6,
-                        @"length": @31,
-                        @"hijriyahday1": @[@8]} forKey:@"MEI"];
-    
-    [months setObject:@{@"name": @"JUNI",
-                        @"iname": @[
-                            [NSString stringWithFormat:@"25 Dzulhijjah %@H", [self getYearsHijriyah][0]],
-                            [NSString stringWithFormat:@"25 Muharram %@H", [self getYearsHijriyah][1]]
-                        ],
-                        @"left": @2,
-                        @"length": @30,
-                        @"hijriyahday1": @[@6]} forKey:@"JUNI"];
-    
-    [months setObject:@{@"name": @"JULI",
-                        @"iname": @[
-                            @"26 Muharram",
-                            [NSString stringWithFormat:@"26 Shafar %@H", [self getYearsHijriyah][1]]
-                        ],
-                        @"left": @4,
-                        @"length": @31,
-                        @"hijriyahday1": @[@6]} forKey:@"JULI"];
-    
-    [months setObject:@{@"name": @"AGUSTUS",
-                        @"iname": @[
-                            @"27 Shafar",
-                            [NSString stringWithFormat:@"28 Rabi'ul Awal %@H", [self getYearsHijriyah][1]]
-                        ],
-                        @"left": @0,
-                        @"length": @31,
-                        @"hijriyahday1": @[@4]} forKey:@"AGUSTUS"];
-    
-    [months setObject:@{@"name": @"SEPTEMBER",
-                        @"iname": @[
-                            @"29 Rabi'ul Awal",
-                            [NSString stringWithFormat:@"29 Rabi'ul Akhir %@H", [self getYearsHijriyah][1]]
-                        ],
-                        @"left": @3,
-                        @"length": @30,
-                        @"hijriyahday1": @[@2]} forKey:@"SEPTEMBER"];
-    
-    [months setObject:@{@"name": @"OKTOBER",
-                        @"iname": @[
-                            @"30 Rabi'ul Akhir",
-                            [NSString stringWithFormat:@"1 Jumadil Akhir %@H", [self getYearsHijriyah][1]]
-                        ],
-                        @"left": @5,
-                        @"length": @31,
-                        @"hijriyahday1": @[@2, @31]} forKey:@"OKTOBER"];
-    
-    [months setObject:@{@"name": @"NOVEMBER",
-                        @"iname": @[
-                            @"2 Jumadil Akhir",
-                            [NSString stringWithFormat:@"1 Rajab %@H", [self getYearsHijriyah][1]]
-                        ],
-                        @"left": @1,
-                        @"length": @30,
-                        @"hijriyahday1": @[@30]} forKey:@"NOVEMBER"];
-    
-    [months setObject:@{@"name": @"DESEMBER",
-                        @"iname": @[
-                            @"2 Rajab",
-                            [NSString stringWithFormat:@"3 Sya'ban %@H", [self getYearsHijriyah][1]]
-                        ],
-                        @"left": @3,
-                        @"length": @31,
-                        @"hijriyahday1": @[@29]} forKey:@"DESEMBER"];
-    
+    for (NSDictionary *monthData in monthsData) {
+        NSString *monthName = [monthData valueForKey:@"name"];
+        if (monthName.length == 0) {
+            continue;
+        }
+        
+        NSMutableDictionary *month = [NSMutableDictionary dictionaryWithDictionary:monthData];
+        [month removeObjectForKey:@"id"];
+        [month removeObjectForKey:@"nameKey"];
+        months[monthName] = month;
+    }
     
     return months;
 }
 
 + (NSDictionary *)getFastingDates {
-    NSMutableDictionary *f = [[NSMutableDictionary alloc] init];
-    [f setObject:@{@"category": @"Puasa Ramadhan",
-                   @"month": @{@"FEBRUARI": @[@8, @28],
-                               @"MARET": @[@1, @9]}} forKey:@"Puasa Ramadhan"];
-
-    [f setObject:@{@"category": @"Haram Berpuasa",
-                   @"month": @{@"MARET": @10,
-                               @"MEI": @[@17, @20]}} forKey:@"Haram Berpuasa"];
-   
-    [f setObject:@{@"category": @"Puasa Arafah",
-                   @"month": @{@"MEI": @16}} forKey:@"Puasa Arafah"];
+    NSMutableDictionary *fastingDates = [[NSMutableDictionary alloc] init];
+    NSArray *fastingData = [[self currentMethodData] valueForKey:@"fastingDates"];
+    if (![fastingData isKindOfClass:[NSArray class]]) {
+        return fastingDates;
+    }
     
-    [f setObject:@{@"category": @"Puasa Asyura & Tasu'a",
-                   @"month": @{@"JUNI": @[@14, @15]}} forKey:@"Puasa Asyura & Tasu'a"];
-
-    [f setObject:@{@"category": @"Puasa Ayyamul Bidh",
-                   @"month": @{@"JANUARI": @[@21, @23],
-                               @"MARET": @[@22, @24],
-                               @"APRIL": @[@20, @22],
-                               @"MEI": @[@21, @22],
-                               @"JUNI": @[@18, @20],
-                               @"JULI": @[@18, @20],
-                               @"AGUSTUS": @[@16, @18],
-                               @"SEPTEMBER": @[@14, @16],
-                               @"OKTOBER": @[@14, @16],
-                               @"NOVEMBER": @[@12, @14],
-                               @"DESEMBER": @[@12, @14]}} forKey:@"Puasa Ayyamul Bidh"];
+    for (NSDictionary *fasting in fastingData) {
+        NSString *category = [fasting valueForKey:@"category"];
+        if (category.length == 0) {
+            continue;
+        }
+        
+        fastingDates[category] = fasting;
+    }
     
-    return f;
+    return fastingDates;
 }
 
 + (NSArray *)getFastingNames {
-    return @[@"Puasa Ramadhan",
-             @"Haram Berpuasa",
-             @"Puasa Arafah",
-             @"Puasa Asyura & Tasu'a",
-             @"Puasa Ayyamul Bidh",
-             @"Puasa Senin Kamis"];
+    NSMutableArray *fastingNames = [NSMutableArray array];
+    NSArray *fastingData = [[self currentMethodData] valueForKey:@"fastingDates"];
+    if ([fastingData isKindOfClass:[NSArray class]]) {
+        for (NSDictionary *fasting in fastingData) {
+            NSString *category = [fasting valueForKey:@"category"];
+            if (category.length > 0) {
+                [fastingNames addObject:category];
+            }
+        }
+    }
+    
+    [fastingNames addObject:@"Puasa Senin Kamis"];
+    return fastingNames;
 }
 
 + (NSArray *)getFastingBaseColors {
@@ -187,18 +96,18 @@
 }
 
 + (NSArray *)getMonthsName {
-    return @[@"JANUARI",
-             @"FEBRUARI",
-             @"MARET",
-             @"APRIL",
-             @"MEI",
-             @"JUNI",
-             @"JULI",
-             @"AGUSTUS",
-             @"SEPTEMBER",
-             @"OKTOBER",
-             @"NOVEMBER",
-             @"DESEMBER"];
+    NSMutableArray *monthNames = [NSMutableArray array];
+    NSArray *monthsData = [[self currentMethodData] valueForKey:@"months"];
+    if ([monthsData isKindOfClass:[NSArray class]]) {
+        for (NSDictionary *month in monthsData) {
+            NSString *name = [month valueForKey:@"name"];
+            if (name.length > 0) {
+                [monthNames addObject:name];
+            }
+        }
+    }
+    
+    return monthNames;
 }
 
 + (NSArray *)getMonthsBaseColor {
@@ -217,13 +126,11 @@
 }
 
 + (NSArray *)getDaysName {
-    return @[@"Ahad",
-             @"Senin",
-             @"Selasa",
-             @"Rabu",
-             @"Kamis",
-             @"Jum'at",
-             @"Sabtu"];
+    NSMutableArray *days = [NSMutableArray arrayWithCapacity:7];
+    for (NSInteger weekday = 0; weekday < 7; weekday++) {
+        [days addObject:[Localizer dayName:weekday]];
+    }
+    return days;
 }
 
 @end

@@ -1,0 +1,135 @@
+/*
+ Bahasa Melayu (Malaysia). Must have exactly the keys and placeholders of id.lproj/Localizable.strings.
+*/
+
+/* MARK: Common */
+"common_ok" = "OK";
+"common_cancel" = "Batal";
+"notification_title" = "Pemberitahuan";
+
+/* MARK: Language picker */
+"language_setting_title" = "Bahasa / Language";
+"language_setting_message" = "Pilih bahasa aplikasi";
+"language_restart_title" = "Bahasa dikemas kini";
+"language_restart_message" = "Perubahan bahasa akan berkuat kuasa selepas aplikasi dibuka semula";
+
+/* MARK: Info screen */
+"info_developed_by" = "Dibangunkan oleh:";
+"info_feedback_button" = "Maklum Balas";
+"info_share_button" = "Kongsi";
+"info_copyright_format" = "© %1$d - Kalendar Puasa";
+"feedback_email_subject" = "Maklum Balas Kalendar Puasa";
+"email_sent_message" = "E-mel berjaya dihantar!";
+"email_failed_message" = "E-mel gagal dihantar.";
+"share_caption" = "Kalendar Puasa untuk iPhone & iPad\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
+
+/* MARK: Rate popup */
+"rate_question" = "Adakah aplikasi ini bermanfaat?";
+"rate_message" = "Nilaikan Kalendar Puasa di App Store";
+"rate_yes_button" = "Ya, Nilai Sekarang";
+"rate_no_button" = "Tidak";
+
+/* MARK: Year not available. %1$d is the year. */
+"update_unavailable_title" = "Kemas kini %1$d belum tersedia";
+"update_unavailable_message" = "Kalendar Puasa untuk tahun %1$d belum tersedia. Aplikasi ini tidak boleh digunakan sehingga kemas kini seterusnya tersedia. Sila tunggu.";
+
+/* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
+"year_gregorian_format" = "%1$d Masihi";
+"year_hijri_range_format" = "%1$@ - %2$@ Hijrah";
+"hijri_method_kemenag" = "Kemenag Indonesia";
+"isbat_note" = "(*) Tarikh mengikut Kemenag Indonesia. 1 Ramadan, 1 Syawal dan 1 Zulhijjah mungkin berbeza di negara anda";
+
+/* MARK: Fasting types, used as legend titles */
+"fasting_category_ramadan" = "Puasa Ramadan";
+"fasting_category_prohibited" = "Haram Berpuasa";
+"fasting_category_arafah" = "Puasa Hari Arafah";
+"fasting_category_asyura_tasua" = "Puasa Asyura & Tasua";
+"fasting_category_ayyamul_bidh" = "Puasa Hari Putih";
+"fasting_category_monday_thursday" = "Puasa Isnin & Khamis";
+
+/* MARK: Fasting legend */
+"legend_ramadan" = "Puasa wajib yang dilaksanakan oleh umat Islam pada bulan Ramadan*";
+"legend_prohibited" = "Hari Raya Aidilfitri, Aidiladha dan Hari Tasyrik (11, 12, 13 Zulhijjah)";
+"legend_arafah" = "Puasa sunat 9 Zulhijjah (bagi yang tidak menunaikan haji)*";
+"legend_asyura_tasua" = "Puasa sunat 10 Muharam, lebih baik bersama 9 Muharam";
+"legend_ayyamul_bidh" = "Puasa 3 hari di pertengahan setiap bulan Hijrah (13, 14, 15)";
+"legend_monday_thursday" = "Puasa pada hari Isnin dan Khamis";
+"legend_other_title" = "Puasa Sunat Lain-lain:";
+"legend_other" = "Puasa bulan Syaaban, awal Zulhijjah, puasa Nabi Daud dan puasa enam Syawal";
+
+/* MARK: Fasting messages (date tap, reminder, calendar event)
+ fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
+"fasting_phrase_ramadan" = "Diwajibkan berpuasa Ramadan";
+"fasting_phrase_prohibited" = "Diharamkan berpuasa";
+"fasting_phrase_arafah" = "Disunatkan berpuasa Hari Arafah";
+"fasting_phrase_asyura_tasua" = "Disunatkan berpuasa Asyura dan Tasua";
+"fasting_phrase_ayyamul_bidh" = "Disunatkan berpuasa Hari Putih";
+"fasting_phrase_monday_thursday" = "Disunatkan berpuasa Isnin dan Khamis";
+"haram_reason_idul_fitri" = "Diharamkan berpuasa kerana Hari Raya Aidilfitri";
+"haram_reason_idul_adha" = "Diharamkan berpuasa kerana Hari Raya Aidiladha";
+"haram_reason_tasyrik" = "Diharamkan berpuasa kerana Hari Tasyrik";
+"fasting_on_date_format" = "%1$@ pada hari %2$@.";
+"notification_message" = "Peringatan: %1$@";
+"calendar_event_message" = "%1$@\n\nSila ikut waktu Subuh dan Maghrib tempatan anda untuk mengetahui dengan tepat bila puasa bermula dan berakhir";
+
+/* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
+"date_long_format" = "%1$@, %2$d %3$@ %4$d";
+
+/* MARK: Months. Calendar titles show month_* in capitals. */
+"month_january" = "Januari";
+"month_february" = "Februari";
+"month_march" = "Mac";
+"month_april" = "April";
+"month_may" = "Mei";
+"month_june" = "Jun";
+"month_july" = "Julai";
+"month_august" = "Ogos";
+"month_september" = "September";
+"month_october" = "Oktober";
+"month_november" = "November";
+"month_december" = "Disember";
+"month_short_january" = "Jan";
+"month_short_february" = "Feb";
+"month_short_march" = "Mac";
+"month_short_april" = "Apr";
+"month_short_may" = "Mei";
+"month_short_june" = "Jun";
+"month_short_july" = "Jul";
+"month_short_august" = "Ogo";
+"month_short_september" = "Sep";
+"month_short_october" = "Okt";
+"month_short_november" = "Nov";
+"month_short_december" = "Dis";
+
+/* MARK: Days. day_initial_* is the one-letter calendar column header. */
+"day_sunday" = "Ahad";
+"day_monday" = "Isnin";
+"day_tuesday" = "Selasa";
+"day_wednesday" = "Rabu";
+"day_thursday" = "Khamis";
+"day_friday" = "Jumaat";
+"day_saturday" = "Sabtu";
+"day_initial_sunday" = "A";
+"day_initial_monday" = "I";
+"day_initial_tuesday" = "S";
+"day_initial_wednesday" = "R";
+"day_initial_thursday" = "K";
+"day_initial_friday" = "J";
+"day_initial_saturday" = "S";
+
+/* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
+"hijri_month_muharram" = "Muharam";
+"hijri_month_safar" = "Safar";
+"hijri_month_rabiul_awal" = "Rabiulawal";
+"hijri_month_rabiul_akhir" = "Rabiulakhir";
+"hijri_month_jumadil_awal" = "Jamadilawal";
+"hijri_month_jumadil_akhir" = "Jamadilakhir";
+"hijri_month_rajab" = "Rejab";
+"hijri_month_syaban" = "Syaaban";
+"hijri_month_ramadhan" = "Ramadan";
+"hijri_month_syawal" = "Syawal";
+"hijri_month_dzulqadah" = "Zulkaedah";
+"hijri_month_dzulhijjah" = "Zulhijjah";
+"hijri_date_format" = "%1$@ %2$@";
+"hijri_date_with_year_format" = "%1$@ %2$@ %3$@H";
+"hijri_range_format" = "%1$@ - %2$@";

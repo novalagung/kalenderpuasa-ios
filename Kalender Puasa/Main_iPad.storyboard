@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch.iPad" propertyAccessControl="none" useAutolayout="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch.iPad" propertyAccessControl="none" useAutolayout="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
     <device id="ipad9_7" orientation="portrait" layout="fullscreen" appearance="light"/>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <customFonts key="customFonts">
@@ -64,39 +64,148 @@
                                             <constraint firstAttribute="height" constant="39" id="hSB-xb-jRL"/>
                                         </constraints>
                                     </view>
-                                    <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aLX-dn-ial">
-                                        <rect key="frame" x="542" y="54" width="35" height="35"/>
+                                    <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="uue-wH-DqR">
+                                        <rect key="frame" x="633" y="54" width="35" height="35"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="35" id="2gG-3d-vEX"/>
+                                            <constraint firstAttribute="height" constant="35" id="RXx-9F-6Wx"/>
+                                        </constraints>
+                                        <state key="normal">
+                                            <attributedString key="attributedTitle">
+                                                <fragment content="">
+                                                    <attributes>
+                                                        <color key="NSColor" red="0.74901960784313726" green="0.75686274509803919" blue="0.77647058823529413" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <font key="NSFont" size="28" name="FontAwesome6Free-Solid"/>
+                                                        <font key="NSOriginalFont" size="11" name="FontAwesome6Free-Solid"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
+                                        </state>
+                                        <state key="disabled">
+                                            <attributedString key="attributedTitle"/>
+                                        </state>
+                                        <state key="selected">
+                                            <attributedString key="attributedTitle"/>
+                                        </state>
+                                        <state key="highlighted">
+                                            <attributedString key="attributedTitle">
+                                                <fragment content="">
+                                                    <attributes>
+                                                        <color key="NSColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <font key="NSFont" size="28" name="FontAwesome6Free-Solid"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
+                                        </state>
+                                        <connections>
+                                            <action selector="doChooseLanguage:" destination="BYZ-38-t0r" eventType="touchUpInside" id="CzX-DH-iZk"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="aLX-dn-ial">
+                                        <rect key="frame" x="589" y="54" width="35" height="35"/>
                                         <constraints>
                                             <constraint firstAttribute="width" constant="35" id="1lK-jJ-MIr"/>
                                             <constraint firstAttribute="height" constant="35" id="Wfh-RU-4ah"/>
                                         </constraints>
-                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
-                                        <state key="normal" image="book.png">
-                                            <color key="titleShadowColor" red="0.5" green="0.5" blue="0.5" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal">
+                                            <attributedString key="attributedTitle">
+                                                <fragment content="">
+                                                    <attributes>
+                                                        <color key="NSColor" red="0.74901960784313726" green="0.75686274509803919" blue="0.77647058823529413" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <font key="NSFont" size="28" name="FontAwesome6Free-Solid"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
                                         </state>
-                                        <state key="highlighted" image="book-active.png"/>
+                                        <state key="disabled">
+                                            <attributedString key="attributedTitle"/>
+                                        </state>
+                                        <state key="selected">
+                                            <attributedString key="attributedTitle"/>
+                                        </state>
+                                        <state key="highlighted">
+                                            <attributedString key="attributedTitle">
+                                                <fragment content="">
+                                                    <attributes>
+                                                        <color key="NSColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <font key="NSFont" size="28" name="FontAwesome6Free-Solid"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
+                                        </state>
                                         <connections>
                                             <segue destination="fNa-Y3-pUL" kind="modal" identifier="SegueFasting" id="QwM-DF-6va"/>
                                         </connections>
                                     </button>
-                                    <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cmT-6X-rci">
-                                        <rect key="frame" x="604" y="52" width="35" height="35"/>
-                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
-                                        <state key="normal" image="date.png">
-                                            <color key="titleShadowColor" red="0.5" green="0.5" blue="0.5" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="cmT-6X-rci">
+                                        <rect key="frame" x="680" y="52" width="30" height="40"/>
+                                        <state key="normal">
+                                            <attributedString key="attributedTitle">
+                                                <fragment content="">
+                                                    <attributes>
+                                                        <color key="NSColor" red="0.74901960784313726" green="0.75686274509803919" blue="0.77647058823529413" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <font key="NSFont" size="28" name="FontAwesome6Free-Solid"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
                                         </state>
-                                        <state key="highlighted" image="date-active.png"/>
+                                        <state key="disabled">
+                                            <attributedString key="attributedTitle"/>
+                                        </state>
+                                        <state key="selected">
+                                            <attributedString key="attributedTitle"/>
+                                        </state>
+                                        <state key="highlighted">
+                                            <attributedString key="attributedTitle">
+                                                <fragment content="">
+                                                    <attributes>
+                                                        <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                        <font key="NSFont" size="28" name="FontAwesome6Free-Solid"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
+                                        </state>
                                         <connections>
                                             <segue destination="2OF-eV-9CY" kind="modal" identifier="SegueCalendar" id="uKv-dj-WCf"/>
                                         </connections>
                                     </button>
-                                    <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FyX-3v-i8U">
-                                        <rect key="frame" x="666" y="53" width="35" height="35"/>
-                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
-                                        <state key="normal" image="info.png">
-                                            <color key="titleShadowColor" red="0.5" green="0.5" blue="0.5" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <button opaque="NO" alpha="0.80000001192092896" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="FyX-3v-i8U">
+                                        <rect key="frame" x="721" y="53" width="30" height="40"/>
+                                        <state key="normal">
+                                            <attributedString key="attributedTitle">
+                                                <fragment content="">
+                                                    <attributes>
+                                                        <color key="NSColor" red="0.74901960784313726" green="0.75686274509803919" blue="0.77647058823529413" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <font key="NSFont" size="28" name="FontAwesome6Free-Solid"/>
+                                                        <font key="NSOriginalFont" metaFont="smallSystem"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
                                         </state>
-                                        <state key="highlighted" image="info-active.png"/>
+                                        <state key="disabled">
+                                            <attributedString key="attributedTitle"/>
+                                        </state>
+                                        <state key="selected">
+                                            <attributedString key="attributedTitle"/>
+                                        </state>
+                                        <state key="highlighted">
+                                            <attributedString key="attributedTitle">
+                                                <fragment content="">
+                                                    <attributes>
+                                                        <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                        <font key="NSFont" size="28" name="FontAwesome6Free-Solid"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0" allowsDefaultTighteningForTruncation="NO"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
+                                        </state>
                                         <connections>
                                             <segue destination="bGb-Kq-eAW" kind="modal" identifier="SegueInfo" id="iKd-IJ-X6Q"/>
                                         </connections>
@@ -196,17 +305,19 @@
                                 </subviews>
                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <constraints>
+                                    <constraint firstItem="uue-wH-DqR" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="54" id="34q-9i-gOl"/>
+                                    <constraint firstItem="uue-wH-DqR" firstAttribute="leading" secondItem="aLX-dn-ial" secondAttribute="trailing" constant="9" id="3Eh-RD-Hdt"/>
                                     <constraint firstAttribute="height" constant="954" id="4Va-8H-ghr"/>
                                     <constraint firstItem="cmT-6X-rci" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="52" id="BUG-TE-DLM"/>
                                     <constraint firstItem="aLX-dn-ial" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="54" id="BWI-L1-igj"/>
-                                    <constraint firstItem="cmT-6X-rci" firstAttribute="leading" secondItem="aLX-dn-ial" secondAttribute="trailing" constant="27" id="Cvk-ps-oz6"/>
+                                    <constraint firstItem="cmT-6X-rci" firstAttribute="leading" secondItem="uue-wH-DqR" secondAttribute="trailing" constant="12" id="Cvk-ps-oz6"/>
                                     <constraint firstItem="vTD-Wu-7I5" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="16" id="Qz7-N5-bd1"/>
                                     <constraint firstItem="vTD-Wu-7I5" firstAttribute="leading" secondItem="0gj-ng-KpE" secondAttribute="trailing" constant="70" id="VXr-JA-kIj"/>
                                     <constraint firstItem="FyX-3v-i8U" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="53" id="dsV-Px-xRi"/>
-                                    <constraint firstItem="aLX-dn-ial" firstAttribute="leading" secondItem="vTD-Wu-7I5" secondAttribute="trailing" constant="80" id="fTc-C2-2Gn"/>
+                                    <constraint firstItem="aLX-dn-ial" firstAttribute="leading" secondItem="vTD-Wu-7I5" secondAttribute="trailing" constant="80" id="fQH-Mq-n7d"/>
                                     <constraint firstItem="vTD-Wu-7I5" firstAttribute="centerX" secondItem="xnR-0c-hxP" secondAttribute="centerX" id="kaT-Mc-hJb"/>
                                     <constraint firstAttribute="width" constant="744" id="oYY-nr-MYt"/>
-                                    <constraint firstItem="FyX-3v-i8U" firstAttribute="leading" secondItem="cmT-6X-rci" secondAttribute="trailing" constant="27" id="sKw-zQ-z8p"/>
+                                    <constraint firstItem="FyX-3v-i8U" firstAttribute="leading" secondItem="cmT-6X-rci" secondAttribute="trailing" constant="11" id="sKw-zQ-z8p"/>
                                     <constraint firstItem="0gj-ng-KpE" firstAttribute="top" secondItem="xnR-0c-hxP" secondAttribute="top" constant="50" id="xHx-NV-S6g"/>
                                 </constraints>
                             </view>
@@ -310,6 +421,7 @@
                     <connections>
                         <outlet property="_btnBook" destination="aLX-dn-ial" id="2eu-EM-Br9"/>
                         <outlet property="_btnInfo" destination="FyX-3v-i8U" id="Win-wO-aKe"/>
+                        <outlet property="_btnLanguage" destination="uue-wH-DqR" id="l06-4I-bVa"/>
                         <outlet property="_btnMonth" destination="cmT-6X-rci" id="xW9-kQ-YRd"/>
                         <outlet property="_btnNext" destination="jGd-uN-gst" id="ue8-DU-XSO"/>
                         <outlet property="_btnPrev" destination="SlJ-Ha-k87" id="xpJ-GU-7ig"/>
@@ -317,6 +429,8 @@
                         <outlet property="_contentContainerView" destination="xnR-0c-hxP" id="n8a-UE-La1"/>
                         <outlet property="_imageTitle" destination="vTD-Wu-7I5" id="WJh-wn-Omu"/>
                         <outlet property="_labelYear" destination="0gj-ng-KpE" id="Bck-EH-Ij7"/>
+                        <outlet property="_rateMessageTextView" destination="nIQ-dw-x15" id="1rr-VB-Nfa"/>
+                        <outlet property="_rateQuestionLabel" destination="kdP-8e-zli" id="JNe-ea-hit"/>
                         <outlet property="btnRateNo" destination="HMm-mR-LvM" id="obI-UR-NmT"/>
                         <outlet property="btnRateYes" destination="BpS-Ba-GhG" id="5sC-8w-gpl"/>
                         <outlet property="constraintHeightViewRate" destination="AG7-j1-xDg" id="HZX-fb-rgM"/>
@@ -336,11 +450,11 @@
                         <viewControllerLayoutGuide type="bottom" id="pCd-vq-BZg"/>
                     </layoutGuides>
                     <view key="view" contentMode="scaleToFill" id="pI3-FP-vIZ">
-                        <rect key="frame" x="0.0" y="0.0" width="704" height="984"/>
+                        <rect key="frame" x="0.0" y="0.0" width="540" height="610"/>
                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                         <subviews>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="oJm-ia-Pr3">
-                                <rect key="frame" x="0.0" y="0.0" width="704" height="984"/>
+                                <rect key="frame" x="0.0" y="0.0" width="540" height="610"/>
                                 <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                 <state key="normal">
@@ -351,7 +465,7 @@
                                 </connections>
                             </button>
                             <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vpu-L0-89w">
-                                <rect key="frame" x="232" y="354.5" width="240" height="275"/>
+                                <rect key="frame" x="150" y="167.5" width="240" height="275"/>
                                 <subviews>
                                     <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Noval Agung &amp; Abdul Rokhman" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rev-Ka-lKU">
                                         <rect key="frame" x="0.0" y="134" width="240" height="79"/>
@@ -450,11 +564,11 @@
                         <viewControllerLayoutGuide type="bottom" id="OLW-M4-Wps"/>
                     </layoutGuides>
                     <view key="view" contentMode="scaleToFill" id="vbH-g8-o4J">
-                        <rect key="frame" x="0.0" y="0.0" width="704" height="984"/>
+                        <rect key="frame" x="0.0" y="0.0" width="540" height="610"/>
                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                         <subviews>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yji-iA-dnB">
-                                <rect key="frame" x="0.0" y="0.0" width="704" height="984"/>
+                                <rect key="frame" x="0.0" y="0.0" width="540" height="610"/>
                                 <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="15"/>
                                 <state key="normal">
@@ -465,7 +579,7 @@
                                 </connections>
                             </button>
                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="aOW-i4-IDP">
-                                <rect key="frame" x="192" y="417" width="320" height="150"/>
+                                <rect key="frame" x="110" y="230" width="320" height="150"/>
                                 <subviews>
                                     <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="k7t-gg-hWe">
                                         <rect key="frame" x="0.0" y="0.0" width="80" height="50"/>
@@ -599,7 +713,7 @@
                         <viewControllerLayoutGuide type="bottom" id="JZB-Ia-rMd"/>
                     </layoutGuides>
                     <view key="view" contentMode="scaleToFill" id="vTK-Ti-AOx">
-                        <rect key="frame" x="0.0" y="0.0" width="704" height="984"/>
+                        <rect key="frame" x="0.0" y="0.0" width="540" height="610"/>
                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                         <subviews>
                             <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5uA-sd-7Cp">
@@ -615,7 +729,7 @@
                                 </connections>
                             </button>
                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="RBC-J8-ujV">
-                                <rect key="frame" x="192" y="262" width="320" height="460"/>
+                                <rect key="frame" x="110" y="75" width="320" height="460"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="nVJ-b3-wgI">
                                         <rect key="frame" x="0.0" y="0.0" width="320" height="45"/>
@@ -628,6 +742,9 @@
                                                 <color key="textColor" red="0.89326272549999997" green="0.89326272549999997" blue="0.89326272549999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                 <fontDescription key="fontDescription" name="OpenSans-Italic" family="Open Sans" pointSize="11"/>
                                                 <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="isbat_note"/>
+                                                </userDefinedRuntimeAttributes>
                                             </textView>
                                         </subviews>
                                         <color key="backgroundColor" red="0.2087494432926178" green="0.21574586629867554" blue="0.20523279905319214" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
@@ -656,20 +773,19 @@
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans-Bold" family="Open Sans" pointSize="15"/>
                                                         <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="fasting_category_monday_thursday"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa yang dilaksanakan hari Senin" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9cp-vT-5dk">
-                                                        <rect key="frame" x="72" y="22" width="228" height="21"/>
+                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa yang dilaksanakan hari Senin" numberOfLines="2" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.75" translatesAutoresizingMaskIntoConstraints="NO" id="9cp-vT-5dk">
+                                                        <rect key="frame" x="72" y="22" width="228" height="35"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
                                                         <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                         <nil key="highlightedColor"/>
-                                                    </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="dan Kamis" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wLU-oP-qs5">
-                                                        <rect key="frame" x="72" y="36" width="228" height="21"/>
-                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                                        <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
-                                                        <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                                        <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="legend_monday_thursday"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
                                                 </subviews>
                                                 <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
@@ -694,20 +810,19 @@
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans-Bold" family="Open Sans" pointSize="15"/>
                                                         <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="fasting_category_ayyamul_bidh"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa 3 hari setiap pertengahan" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2MD-o8-A89">
-                                                        <rect key="frame" x="72" y="22" width="228" height="21"/>
+                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa 3 hari setiap pertengahan" numberOfLines="2" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.75" translatesAutoresizingMaskIntoConstraints="NO" id="2MD-o8-A89">
+                                                        <rect key="frame" x="72" y="22" width="228" height="35"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
                                                         <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                         <nil key="highlightedColor"/>
-                                                    </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="bulan Hijriyah (13, 14, 15)" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZzT-Pi-81v">
-                                                        <rect key="frame" x="72" y="36" width="228" height="21"/>
-                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                                        <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
-                                                        <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                                        <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="legend_ayyamul_bidh"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
                                                     <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="zpm-6N-G1x">
                                                         <rect key="frame" x="0.0" y="0.0" width="320" height="1"/>
@@ -737,20 +852,19 @@
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans-Bold" family="Open Sans" pointSize="15"/>
                                                         <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="fasting_category_ramadan"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa Wajib yang dilaksanakan umat" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ez4-zH-c2z">
-                                                        <rect key="frame" x="72" y="22" width="228" height="21"/>
+                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa Wajib yang dilaksanakan umat" numberOfLines="2" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.75" translatesAutoresizingMaskIntoConstraints="NO" id="Ez4-zH-c2z">
+                                                        <rect key="frame" x="72" y="22" width="228" height="35"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
                                                         <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                         <nil key="highlightedColor"/>
-                                                    </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="islam pada bulan Ramadhan*" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yup-AH-YNQ">
-                                                        <rect key="frame" x="72" y="36" width="228" height="21"/>
-                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                                        <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
-                                                        <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                                        <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="legend_ramadan"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
                                                     <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="fE6-wa-N09">
                                                         <rect key="frame" x="0.0" y="0.0" width="320" height="1"/>
@@ -780,20 +894,19 @@
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans-Bold" family="Open Sans" pointSize="15"/>
                                                         <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="fasting_category_prohibited"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Idul Fitri, Idul Adha, dan hari Tasyrik" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Da1-Ws-KZD">
-                                                        <rect key="frame" x="72" y="22" width="228" height="21"/>
+                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Idul Fitri, Idul Adha, dan hari Tasyrik" numberOfLines="2" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.75" translatesAutoresizingMaskIntoConstraints="NO" id="Da1-Ws-KZD">
+                                                        <rect key="frame" x="72" y="22" width="228" height="35"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
                                                         <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                         <nil key="highlightedColor"/>
-                                                    </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="(11, 12, 13 Dzulhijjah)" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4Su-zY-v3u">
-                                                        <rect key="frame" x="72" y="36" width="228" height="21"/>
-                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                                        <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
-                                                        <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                                        <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="legend_prohibited"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
                                                     <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="cZf-LM-nxH">
                                                         <rect key="frame" x="0.0" y="0.0" width="320" height="1"/>
@@ -823,20 +936,19 @@
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans-Bold" family="Open Sans" pointSize="15"/>
                                                         <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="fasting_category_arafah"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa sunnah 9 Dzulhijjah" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fZh-j2-2um">
-                                                        <rect key="frame" x="72" y="22" width="228" height="21"/>
+                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa sunnah 9 Dzulhijjah" numberOfLines="2" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.75" translatesAutoresizingMaskIntoConstraints="NO" id="fZh-j2-2um">
+                                                        <rect key="frame" x="72" y="22" width="228" height="35"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
                                                         <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                         <nil key="highlightedColor"/>
-                                                    </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="(bagi yang tidak berhaji)*" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7rU-XS-gfc">
-                                                        <rect key="frame" x="72" y="36" width="228" height="21"/>
-                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                                        <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
-                                                        <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                                        <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="legend_arafah"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
                                                     <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="YQV-0D-0aw">
                                                         <rect key="frame" x="0.0" y="0.0" width="320" height="1"/>
@@ -866,20 +978,19 @@
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans-Bold" family="Open Sans" pointSize="15"/>
                                                         <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="fasting_category_asyura_tasua"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa sunnah 10 Muharram dan" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sZO-gV-mX8">
-                                                        <rect key="frame" x="72" y="22" width="228" height="21"/>
+                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa sunnah 10 Muharram dan" numberOfLines="2" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.75" translatesAutoresizingMaskIntoConstraints="NO" id="sZO-gV-mX8">
+                                                        <rect key="frame" x="72" y="22" width="228" height="35"/>
                                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                         <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
                                                         <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                         <nil key="highlightedColor"/>
-                                                    </label>
-                                                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="lebih baik ditambah 9 Muharram" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Jxa-L2-JlV">
-                                                        <rect key="frame" x="72" y="36" width="228" height="21"/>
-                                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                                        <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
-                                                        <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                                        <nil key="highlightedColor"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="legend_asyura_tasua"/>
+                                                        </userDefinedRuntimeAttributes>
                                                     </label>
                                                     <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="C4d-OU-JN5">
                                                         <rect key="frame" x="0.0" y="0.0" width="320" height="1"/>
@@ -902,20 +1013,19 @@
                                                 <fontDescription key="fontDescription" name="OpenSans-Bold" family="Open Sans" pointSize="15"/>
                                                 <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                 <nil key="highlightedColor"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="legend_other_title"/>
+                                                </userDefinedRuntimeAttributes>
                                             </label>
-                                            <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa di bulan Sya'ban, Puasa di awal Dzulhijjah," textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HBS-ZY-xGe">
-                                                <rect key="frame" x="0.0" y="20" width="320" height="21"/>
+                                            <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa di bulan Sya'ban, Puasa di awal Dzulhijjah," textAlignment="center" numberOfLines="2" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.75" translatesAutoresizingMaskIntoConstraints="NO" id="HBS-ZY-xGe">
+                                                <rect key="frame" x="0" y="20" width="320" height="34"/>
                                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                                 <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
                                                 <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                 <nil key="highlightedColor"/>
-                                            </label>
-                                            <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Puasa Daud, &amp; Puasa 6 hari di bulan Syawal" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bln-tH-IWK">
-                                                <rect key="frame" x="0.0" y="33" width="320" height="21"/>
-                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                                <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="12"/>
-                                                <color key="textColor" red="0.2124275129" green="0.2124275129" blue="0.2124275129" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                                <nil key="highlightedColor"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="string" keyPath="l10nKey" value="legend_other"/>
+                                                </userDefinedRuntimeAttributes>
                                             </label>
                                             <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="O7a-ji-CKx">
                                                 <rect key="frame" x="0.0" y="0.0" width="320" height="1"/>
@@ -954,12 +1064,6 @@
         </scene>
     </scenes>
     <resources>
-        <image name="book-active.png" width="35" height="35"/>
-        <image name="book.png" width="35" height="35"/>
-        <image name="date-active.png" width="35" height="35"/>
-        <image name="date.png" width="35" height="35"/>
-        <image name="info-active.png" width="35" height="35"/>
-        <image name="info.png" width="35" height="35"/>
         <image name="left-active.png" width="25" height="39.5"/>
         <image name="left.png" width="25" height="39.5"/>
         <image name="logo.png" width="405" height="170.25"/>

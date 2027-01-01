@@ -1,0 +1,135 @@
+/*
+ Persian (fa). Must have exactly the keys and placeholders of id.lproj/Localizable.strings.
+*/
+
+/* MARK: Common */
+"common_ok" = "تأیید";
+"common_cancel" = "لغو";
+"notification_title" = "اعلان";
+
+/* MARK: Language picker */
+"language_setting_title" = "زبان / Language";
+"language_setting_message" = "زبان برنامه را انتخاب کنید";
+"language_restart_title" = "زبان تغییر کرد";
+"language_restart_message" = "تغییر زبان پس از باز کردن دوبارهٔ برنامه اعمال می‌شود";
+
+/* MARK: Info screen */
+"info_developed_by" = "توسعه‌دهنده:";
+"info_feedback_button" = "نظرات و پیشنهادها";
+"info_share_button" = "اشتراک‌گذاری";
+"info_copyright_format" = "© %1$d - تقویم روزه";
+"feedback_email_subject" = "نظر دربارهٔ تقویم روزه";
+"email_sent_message" = "ایمیل با موفقیت ارسال شد!";
+"email_failed_message" = "ارسال ایمیل ناموفق بود!";
+"share_caption" = "برنامهٔ تقویم روزه برای iPhone و iPad\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
+
+/* MARK: Rate popup */
+"rate_question" = "آیا این برنامه برایتان مفید است؟";
+"rate_message" = "به تقویم روزه در App Store امتیاز دهید";
+"rate_yes_button" = "بله، امتیاز می‌دهم";
+"rate_no_button" = "خیر";
+
+/* MARK: Year not available. %1$d is the year. */
+"update_unavailable_title" = "به‌روزرسانی سال %1$d هنوز در دسترس نیست";
+"update_unavailable_message" = "تقویم روزهٔ سال %1$d هنوز در دسترس نیست. تا آماده شدن به‌روزرسانی بعدی نمی‌توان از برنامه استفاده کرد. لطفاً صبر کنید.";
+
+/* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
+"year_gregorian_format" = "%1$d میلادی";
+"year_hijri_range_format" = "%1$@ - %2$@ هجری قمری";
+"hijri_method_kemenag" = "وزارت امور دینی اندونزی";
+"isbat_note" = "(*) تاریخ‌ها طبق وزارت امور دینی اندونزی است. اول رمضان، شوال و ذی‌الحجه ممکن است در کشور شما متفاوت باشد";
+
+/* MARK: Fasting types, used as legend titles */
+"fasting_category_ramadan" = "روزهٔ رمضان";
+"fasting_category_prohibited" = "روزهٔ حرام";
+"fasting_category_arafah" = "روزهٔ عرفه";
+"fasting_category_asyura_tasua" = "روزهٔ تاسوعا و عاشورا";
+"fasting_category_ayyamul_bidh" = "روزهٔ ایام‌البیض";
+"fasting_category_monday_thursday" = "روزهٔ دوشنبه و پنج‌شنبه";
+
+/* MARK: Fasting legend */
+"legend_ramadan" = "روزهٔ واجبی که مسلمانان در ماه رمضان می‌گیرند*";
+"legend_prohibited" = "عید فطر، عید قربان و ایام تشریق (11، 12 و 13 ذی‌الحجه)";
+"legend_arafah" = "روزهٔ سنت 9 ذی‌الحجه (برای کسانی که در حج نیستند)*";
+"legend_asyura_tasua" = "روزهٔ سنت 10 محرم، بهتر است همراه با 9 محرم";
+"legend_ayyamul_bidh" = "روزهٔ سه روز در میانهٔ هر ماه قمری (13، 14 و 15)";
+"legend_monday_thursday" = "روزه در روزهای دوشنبه و پنج‌شنبه";
+"legend_other_title" = "دیگر روزه‌های سنت:";
+"legend_other" = "روزه در ماه شعبان، در روزهای نخست ذی‌الحجه، روزهٔ داوود و شش روز از ماه شوال";
+
+/* MARK: Fasting messages (date tap, reminder, calendar event)
+ fasting_phrase_* and haram_reason_* fill %1$@ of fasting_on_date_format; %2$@ is date_long_format. */
+"fasting_phrase_ramadan" = "روزهٔ رمضان واجب است";
+"fasting_phrase_prohibited" = "روزه گرفتن حرام است";
+"fasting_phrase_arafah" = "روزهٔ عرفه سنت است";
+"fasting_phrase_asyura_tasua" = "روزهٔ تاسوعا و عاشورا سنت است";
+"fasting_phrase_ayyamul_bidh" = "روزهٔ ایام‌البیض سنت است";
+"fasting_phrase_monday_thursday" = "روزهٔ دوشنبه و پنج‌شنبه سنت است";
+"haram_reason_idul_fitri" = "روزه گرفتن حرام است، زیرا روز عید فطر است";
+"haram_reason_idul_adha" = "روزه گرفتن حرام است، زیرا روز عید قربان است";
+"haram_reason_tasyrik" = "روزه گرفتن حرام است، زیرا از ایام تشریق است";
+"fasting_on_date_format" = "%1$@ (%2$@).";
+"notification_message" = "یادآوری: %1$@";
+"calendar_event_message" = "%1$@\n\nبرای دانستن زمان دقیق شروع و پایان روزه، به زمان اذان صبح و مغرب منطقهٔ خود توجه کنید.";
+
+/* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
+"date_long_format" = "%1$@ %2$d %3$@ %4$d";
+
+/* MARK: Months. Calendar titles show month_* in capitals. */
+"month_january" = "جنوری";
+"month_february" = "فبروری";
+"month_march" = "مارچ";
+"month_april" = "اپریل";
+"month_may" = "می";
+"month_june" = "جون";
+"month_july" = "جولای";
+"month_august" = "اگست";
+"month_september" = "سپتمبر";
+"month_october" = "اکتوبر";
+"month_november" = "نومبر";
+"month_december" = "دسامبر";
+"month_short_january" = "جنوری";
+"month_short_february" = "فبروری";
+"month_short_march" = "مارچ";
+"month_short_april" = "اپریل";
+"month_short_may" = "می";
+"month_short_june" = "جون";
+"month_short_july" = "جولای";
+"month_short_august" = "اگست";
+"month_short_september" = "سپتمبر";
+"month_short_october" = "اکتوبر";
+"month_short_november" = "نومبر";
+"month_short_december" = "دسامبر";
+
+/* MARK: Days. day_initial_* is the one-letter calendar column header. */
+"day_sunday" = "یکشنبه";
+"day_monday" = "دوشنبه";
+"day_tuesday" = "سه‌شنبه";
+"day_wednesday" = "چهارشنبه";
+"day_thursday" = "پنج‌شنبه";
+"day_friday" = "جمعه";
+"day_saturday" = "شنبه";
+"day_initial_sunday" = "ی";
+"day_initial_monday" = "د";
+"day_initial_tuesday" = "س";
+"day_initial_wednesday" = "چ";
+"day_initial_thursday" = "پ";
+"day_initial_friday" = "ج";
+"day_initial_saturday" = "ش";
+
+/* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
+"hijri_month_muharram" = "محرم";
+"hijri_month_safar" = "صفر";
+"hijri_month_rabiul_awal" = "ربیع‌الاول";
+"hijri_month_rabiul_akhir" = "ربیع‌الثانی";
+"hijri_month_jumadil_awal" = "جمادی‌الاول";
+"hijri_month_jumadil_akhir" = "جمادی‌الثانی";
+"hijri_month_rajab" = "رجب";
+"hijri_month_syaban" = "شعبان";
+"hijri_month_ramadhan" = "رمضان";
+"hijri_month_syawal" = "شوال";
+"hijri_month_dzulqadah" = "ذی‌القعده";
+"hijri_month_dzulhijjah" = "ذی‌الحجه";
+"hijri_date_format" = "%1$@ %2$@";
+"hijri_date_with_year_format" = "%1$@ %2$@ %3$@ ق";
+"hijri_range_format" = "%1$@ - %2$@";

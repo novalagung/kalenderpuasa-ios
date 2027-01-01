@@ -1,0 +1,134 @@
+/*
+ English. Must have exactly the keys and placeholders of id.lproj/Localizable.strings.
+*/
+
+/* MARK: Common */
+"common_ok" = "OK";
+"common_cancel" = "Cancel";
+"notification_title" = "Notification";
+
+/* MARK: Language picker */
+"language_setting_title" = "Bahasa / Language";
+"language_setting_message" = "Choose the app language";
+"language_restart_title" = "Language updated";
+"language_restart_message" = "The language change will apply after you reopen the app";
+
+/* MARK: Info screen */
+"info_developed_by" = "Developed by:";
+"info_feedback_button" = "Feedback";
+"info_share_button" = "Share";
+"info_copyright_format" = "© %1$d - Kalender Puasa";
+"feedback_email_subject" = "Kalender Puasa Feedback";
+"email_sent_message" = "Email sent successfully!";
+"email_failed_message" = "Couldn't send the email.";
+"share_caption" = "Kalender Puasa for iPhone & iPad\nhttps://itunes.apple.com/us/app/kalender-puasa/id796222919?ls=1&mt=8";
+
+/* MARK: Rate popup */
+"rate_question" = "Is this app useful?";
+"rate_message" = "Rate Kalender Puasa on the App Store";
+"rate_yes_button" = "Yes, Rate Now";
+"rate_no_button" = "No";
+
+/* MARK: Year not available. %1$d is the year. */
+"update_unavailable_title" = "The %1$d update is not available yet";
+"update_unavailable_message" = "Kalender Puasa for %1$d is not available yet. The app cannot be used until the next update is ready. Please wait.";
+
+/* MARK: Calendar header. %1$d is the year; %1$@ and %2$@ are Hijri years. */
+"year_gregorian_format" = "%1$d CE";
+"year_hijri_range_format" = "%1$@ - %2$@ AH";
+"hijri_method_kemenag" = "Kemenag Indonesia";
+"isbat_note" = "(*) Dates follow Indonesia's Kemenag. 1 Ramadan, 1 Shawwal and 1 Dhul Hijjah may differ in your country";
+
+/* MARK: Fasting types, used as legend titles */
+"fasting_category_ramadan" = "Ramadan Fast";
+"fasting_category_prohibited" = "Fasting Prohibited";
+"fasting_category_arafah" = "Arafah Fast";
+"fasting_category_asyura_tasua" = "Ashura & Tasu'a Fasts";
+"fasting_category_ayyamul_bidh" = "Ayyam al-Bid Fast";
+"fasting_category_monday_thursday" = "Monday & Thursday Fasts";
+
+/* MARK: Fasting legend */
+"legend_ramadan" = "The obligatory fast Muslims observe during the month of Ramadan*";
+"legend_prohibited" = "Eid al-Fitr, Eid al-Adha, and the days of Tashreeq (11, 12, 13 Dhul Hijjah)";
+"legend_arafah" = "Sunnah fast on 9 Dhul Hijjah (for those not performing Hajj)*";
+"legend_asyura_tasua" = "Sunnah fast on 10 Muharram, ideally together with 9 Muharram";
+"legend_ayyamul_bidh" = "Fasting 3 days in the middle of each Hijri month (13, 14, 15)";
+"legend_monday_thursday" = "Fasting on Mondays and Thursdays";
+"legend_other_title" = "Other Sunnah Fasts:";
+"legend_other" = "Fasting in Sha'ban, in the first days of Dhul Hijjah, the fast of Dawud, and six days of Shawwal";
+
+/* MARK: Fasting messages (date tap, reminder, calendar event) */
+"fasting_phrase_ramadan" = "The Ramadan fast is obligatory";
+"fasting_phrase_prohibited" = "Fasting is prohibited";
+"fasting_phrase_arafah" = "The Arafah fast is Sunnah";
+"fasting_phrase_asyura_tasua" = "The Ashura & Tasu'a fasts are Sunnah";
+"fasting_phrase_ayyamul_bidh" = "The Ayyam al-Bid fast is Sunnah";
+"fasting_phrase_monday_thursday" = "The Monday & Thursday fast is Sunnah";
+"haram_reason_idul_fitri" = "Fasting is prohibited because it is Eid al-Fitr";
+"haram_reason_idul_adha" = "Fasting is prohibited because it is Eid al-Adha";
+"haram_reason_tasyrik" = "Fasting is prohibited because it is a day of Tashreeq";
+"fasting_on_date_format" = "%1$@ on %2$@.";
+"notification_message" = "Reminder: %1$@";
+"calendar_event_message" = "%1$@\n\nPlease follow your local Fajr and Maghrib times to know exactly when the fast starts and ends.";
+
+/* MARK: Dates. date_long_format: %1$@ day name, %2$d day, %3$@ month name, %4$d year. */
+"date_long_format" = "%1$@, %3$@ %2$d, %4$d";
+
+/* MARK: Months */
+"month_january" = "January";
+"month_february" = "February";
+"month_march" = "March";
+"month_april" = "April";
+"month_may" = "May";
+"month_june" = "June";
+"month_july" = "July";
+"month_august" = "August";
+"month_september" = "September";
+"month_october" = "October";
+"month_november" = "November";
+"month_december" = "December";
+"month_short_january" = "Jan";
+"month_short_february" = "Feb";
+"month_short_march" = "Mar";
+"month_short_april" = "Apr";
+"month_short_may" = "May";
+"month_short_june" = "Jun";
+"month_short_july" = "Jul";
+"month_short_august" = "Aug";
+"month_short_september" = "Sep";
+"month_short_october" = "Oct";
+"month_short_november" = "Nov";
+"month_short_december" = "Dec";
+
+/* MARK: Days */
+"day_sunday" = "Sunday";
+"day_monday" = "Monday";
+"day_tuesday" = "Tuesday";
+"day_wednesday" = "Wednesday";
+"day_thursday" = "Thursday";
+"day_friday" = "Friday";
+"day_saturday" = "Saturday";
+"day_initial_sunday" = "S";
+"day_initial_monday" = "M";
+"day_initial_tuesday" = "T";
+"day_initial_wednesday" = "W";
+"day_initial_thursday" = "T";
+"day_initial_friday" = "F";
+"day_initial_saturday" = "S";
+
+/* MARK: Hijri months and dates. %1$@ day, %2$@ month name, %3$@ year. */
+"hijri_month_muharram" = "Muharram";
+"hijri_month_safar" = "Safar";
+"hijri_month_rabiul_awal" = "Rabi al-Awwal";
+"hijri_month_rabiul_akhir" = "Rabi al-Akhir";
+"hijri_month_jumadil_awal" = "Jumada al-Ula";
+"hijri_month_jumadil_akhir" = "Jumada al-Akhirah";
+"hijri_month_rajab" = "Rajab";
+"hijri_month_syaban" = "Sha'ban";
+"hijri_month_ramadhan" = "Ramadan";
+"hijri_month_syawal" = "Shawwal";
+"hijri_month_dzulqadah" = "Dhul Qa'dah";
+"hijri_month_dzulhijjah" = "Dhul Hijjah";
+"hijri_date_format" = "%1$@ %2$@";
+"hijri_date_with_year_format" = "%1$@ %2$@ %3$@ AH";
+"hijri_range_format" = "%1$@ - %2$@";
