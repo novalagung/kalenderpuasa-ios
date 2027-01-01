@@ -4,7 +4,7 @@ The App Store app for iPhone, iPad, Mac and Apple Vision Pro, written in Objecti
 
 [App Store](https://apps.apple.com/app/id796222919)
 
-| ![](resources/Screenshots/ipad/preview%201%20-%20front.jpg) | ![](resources/Screenshots/mac/preview%201%20-%20front.png) |
+| ![](../resources/Screenshots/ipad/preview%201%20-%20front.jpg) | ![](../resources/Screenshots/mac/preview%201%20-%20front.png) |
 |-|-|
 
 ## Requirements
@@ -41,12 +41,12 @@ xcodebuild test -project "Kalender Puasa.xcodeproj" -scheme "Kalender Puasa" \
 | `Kalender Puasa/Main_iPhone.storyboard`, `Main_iPad.storyboard` | One month per screen on iPhone, four months per screen on iPad |
 | `Kalender PuasaTests/` | Calendar data tests |
 | `fastlane/` | The TestFlight upload lane (the CI workflow that runs it is turned off) |
-| `resources/Sources/` | Each year's official Kemenag calendar, the source of the data |
-| `resources/Screenshots/` | App Store screenshots and their Photoshop sources |
+| `../resources/Sources/` | Each year's official Kemenag calendar, the source of the data |
+| `../resources/Screenshots/` | App Store screenshots and their Photoshop sources |
 
 ## Yearly update
 
-1. Add the new Kemenag PDF to `resources/Sources/`.
+1. Add the new Kemenag PDF to [`resources/Sources/`](../resources/Sources).
 2. In `Kalender Puasa/Model/Constant.m`, update `getCurrentYear`, `getYearsHijriyah`, every month in `getMonthsMapping` and the ranges in `getFastingDates`. For each month:
    - `left` is the weekday of the 1st, counting Sunday as 0.
    - `hijriyahday1` lists the Gregorian days on which a Hijri month starts.

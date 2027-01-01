@@ -54,17 +54,17 @@ Notes ℹ️ :
 
 ## Phone Preview
 
-| ![](ios/resources/Screenshots/5/preview%201%20-%20front.jpg) | ![](ios/resources/Screenshots/5/preview%202%20-%20category.jpg) | ![](ios/resources/Screenshots/5/preview%203%20-%20notification.jpg) | ![](ios/resources/Screenshots/5/preview%204%20-%20calendar.jpg) |
+| ![](resources/Screenshots/5/preview%201%20-%20front.jpg) | ![](resources/Screenshots/5/preview%202%20-%20category.jpg) | ![](resources/Screenshots/5/preview%203%20-%20notification.jpg) | ![](resources/Screenshots/5/preview%204%20-%20calendar.jpg) |
 |-|-|-|-|
 
 ## Tab/iPad Preview
 
-| ![](ios/resources/Screenshots/ipad/preview%201%20-%20front.jpg) | ![](ios/resources/Screenshots/ipad/preview%202%20-%20category.jpg) | ![](ios/resources/Screenshots/ipad/preview%203%20-%20calendar.jpg) |
+| ![](resources/Screenshots/ipad/preview%201%20-%20front.jpg) | ![](resources/Screenshots/ipad/preview%202%20-%20category.jpg) | ![](resources/Screenshots/ipad/preview%203%20-%20calendar.jpg) |
 |-|-|-|
 
 ## Mac Preview
 
-| ![](ios/resources/Screenshots/mac/preview%201%20-%20front.png) | ![](ios/resources/Screenshots/mac/preview%202%20-%20category.png) |
+| ![](resources/Screenshots/mac/preview%201%20-%20front.png) | ![](resources/Screenshots/mac/preview%202%20-%20category.png) |
 |-|-|
 
 ## Source Code Structure
@@ -74,7 +74,7 @@ Notes ℹ️ :
 | [`ios/`](ios) | The iPhone, iPad, Mac and Apple Vision app | Objective-C, UIKit, Swift Package Manager |
 | [`react-native/`](react-native) | The Android app | React Native, TypeScript |
 | [`website/`](website) | The [kalenderpuasa.novalagung.com](https://kalenderpuasa.novalagung.com) website | Static HTML, Cloudflare Workers |
-| [`ios/resources/Sources`](ios/resources/Sources) | Kemenag's Hijri calendar PDF for each year, the source of all the data | |
+| [`resources/Sources`](resources/Sources) | Kemenag's Hijri calendar PDF for each year, the source of all the data | |
 
 Each folder's README covers how to build and test it, and how its code is organized.
 
