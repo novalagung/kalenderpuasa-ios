@@ -1,0 +1,12 @@
+// Static site for kalenderpuasa.novalagung.com, served by Cloudflare Workers static assets.
+{
+  "name": "kalenderpuasa-website",
+  "compatibility_date": "2026-05-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "kalenderpuasa.novalagung.com", "custom_domain": true }
+  ]
+}
