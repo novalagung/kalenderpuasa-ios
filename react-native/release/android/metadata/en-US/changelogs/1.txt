@@ -1,0 +1,1 @@
+First release of Fasting Calendar for Android, with the 2027 (1448 - 1449 AH) fasting calendar from the Indonesian Hijri Calendar published by Kemenag RI.

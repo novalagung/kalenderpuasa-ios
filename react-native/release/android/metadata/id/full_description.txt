@@ -1,0 +1,24 @@
+Kalender Puasa berisi jadwal puasa wajib dan sunnah selama setahun penuh, lengkap dengan tanggal Hijriyah di setiap hari. Aplikasi ini sudah membantu umat muslim Indonesia sejak 2013, dan kini hadir untuk Android.
+
+Jadwal puasa yang ditampilkan:
+• Puasa Senin & Kamis
+• Puasa Ayyamul Bidh (13, 14, 15 bulan Hijriyah)
+• Puasa Ramadhan
+• Puasa Arafah (9 Dzulhijjah)
+• Puasa Tasu'a & Asyura (9 & 10 Muharram)
+• Hari yang diharamkan berpuasa: Idul Fitri, Idul Adha, dan hari Tasyrik
+
+Fitur:
+• Kalender Masehi 2027 dan Hijriyah 1448 - 1449 H dalam satu tampilan
+• Warna berbeda untuk setiap jenis puasa, beserta keterangannya
+• Notifikasi pengingat sehari sebelum hari puasa berikutnya
+• Jadwal puasa otomatis ditambahkan ke aplikasi kalender di HP
+• Tampilan khusus untuk tablet
+• Gratis, tanpa iklan
+
+Catatan:
+• Kalender Hijriyah dan jadwal puasa mengikuti Kalender Hijriyah Indonesia 2027 rilisan Kemenag RI (Bimas Islam).
+• Tanggal 1 Ramadhan, 1 Syawal, dan 1 Dzulhijjah bisa berubah sesuai hasil sidang isbat pemerintah. Jika ada perubahan, aplikasi akan segera diperbarui.
+• Jadwal tahun berikutnya hadir lewat update setiap akhir tahun.
+
+Kritik dan saran: hello@novalagung.com

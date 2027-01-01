@@ -1,0 +1,26 @@
+Fasting Calendar (Kalender Puasa) shows every obligatory and sunnah fasting day of the year, with the Hijri date on each day. The app has helped Muslims in Indonesia since 2013, and is now available on Android.
+
+Fasting days shown:
+• Monday & Thursday fasting
+• Ayyamul Bidh (13th, 14th and 15th of each Hijri month)
+• Ramadan
+• Arafah (9 Dhul Hijjah)
+• Tasu'a & Ashura (9 & 10 Muharram)
+• Days when fasting is forbidden: Eid al-Fitr, Eid al-Adha and the days of Tashreeq
+
+Features:
+• The 2027 Gregorian calendar and the 1448 - 1449 AH Hijri calendar in one view
+• A different colour for each type of fast, with a legend explaining them
+• A reminder notification the day before your next fast
+• Fasting days added automatically to your phone's calendar app
+• A dedicated tablet layout
+• Free, with no ads
+
+Notes:
+• Hijri dates and fasting days follow the Indonesian Hijri Calendar 2027 published by the Indonesian Ministry of Religious Affairs (Kemenag, Bimas Islam).
+• 1 Ramadan, 1 Shawwal and 1 Dhul Hijjah may change after the government's isbat session. If they do, the app will be updated promptly.
+• Next year's calendar arrives as an update at the end of each year.
+
+The app is in Indonesian.
+
+Feedback: hello@novalagung.com

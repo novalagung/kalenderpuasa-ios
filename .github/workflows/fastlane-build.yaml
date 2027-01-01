@@ -17,15 +17,17 @@ jobs:
         with:
           ruby-version: '3.2'
           bundler-cache: true
+          working-directory: ios
       - name: Resolve Swift packages
-        run: xcodebuild -resolvePackageDependencies -project "Kalender Puasa.xcodeproj"
+        run: xcodebuild -resolvePackageDependencies -project "ios/Kalender Puasa.xcodeproj"
       - name: Create GoogleService-Info.plist
         env:
           GOOGLE_SERVICE_INFO: ${{ secrets.GOOGLE_SERVICE_INFO }}
-        run: printf '%s' "$GOOGLE_SERVICE_INFO" > "./Kalender Puasa/GoogleService-Info.plist"
+        run: printf '%s' "$GOOGLE_SERVICE_INFO" > "./ios/Kalender Puasa/GoogleService-Info.plist"
       - uses: maierj/fastlane-action@v2.3.0
         with:
           lane: 'build'
+          subdirectory: ios
           verbose: true
         env:
           APPLE_KEY_ID: '${{ secrets.APPLE_KEY_ID }}'

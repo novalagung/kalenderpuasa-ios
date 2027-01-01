@@ -1,6 +1,6 @@
 """Builds public/assets/calendar-<year>.js from the app's calendar JSON.
 
-Usage: python3 -I website/scripts/build-calendar-data.py "Kalender Puasa/Data/calendar/2027.json"
+Usage: python3 -I website/scripts/build-calendar-data.py "ios/Kalender Puasa/Data/calendar/2027.json"
 
 Each day gets the same fasting type the app shows. The app checks the types in the order
 below and the first match wins; a two-number list is a date range, as in ViewController.m.
